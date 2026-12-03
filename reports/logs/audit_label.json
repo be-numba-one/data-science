@@ -1,18 +1,22 @@
 {
-  "seed": 20261203,
   "sampel_per_kelas": 20,
   "total_sampel": 160,
-  "sesuai_aturan_kata_kunci": 132,
-  "persentase": 82.5,
-  "sesuai_per_kelas": {
-    "harga": 16,
-    "jam_operasional": 18,
-    "komplain": 16,
-    "layanan": 17,
-    "lokasi": 10,
-    "pemesanan": 19,
-    "sapaan_umum": 17,
-    "status_pesanan": 19
+  "diperiksa": 160,
+  "benar": 151,
+  "salah": 0,
+  "ragu": 9,
+  "tingkat_kesalahan_persen": 0.0,
+  "batas_kelayakan_persen": 5.0,
+  "layak_dipakai": true,
+  "per_kelas_benar_salah_ragu": {
+    "harga": "17/0/3",
+    "jam_operasional": "18/0/2",
+    "komplain": "19/0/1",
+    "layanan": "20/0/0",
+    "lokasi": "19/0/1",
+    "pemesanan": "20/0/0",
+    "sapaan_umum": "19/0/1",
+    "status_pesanan": "19/0/1"
   },
-  "catatan": "Pemeriksaan otomatis berbasis kata kunci. Keputusan akhir tetap manual."
+  "catatan": "Keputusan diisi manual oleh pemilik data; ragu berarti batas antar kelas belum tegas."
 }

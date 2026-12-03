@@ -111,6 +111,21 @@ src/                    generator data mentah + agregat dari xlsx PIC
 
 Mengikuti format transaksi PIC: `CIN` + 11 digit (14 karakter), contoh `CIN26091603137`.
 
+### 2.2 Aturan Batas Antar Kelas
+
+Hasil audit 160 baris menunjukkan sembilan kalimat yang menyentuh dua kebutuhan sekaligus. Aturan
+berikut dipakai agar anotasi konsisten:
+
+| Pasangan | Aturan |
+|---|---|
+| harga vs pemesanan | Pertanyaan tarif, biaya tambahan, atau admin fee masuk `harga`; pertanyaan cara pesan, syarat order, atau metode bayar masuk `pemesanan` |
+| jam_operasional vs pemesanan | Pertanyaan jam buka, jam tutup, hari libur, batas order same day masuk `jam_operasional`; permintaan penjemputan pada jam tertentu masuk `pemesanan` |
+| komplain vs status_pesanan | Keluhan atas hasil kerja atau keterlambatan masuk `komplain`; pertanyaan posisi pesanan tanpa keluhan masuk `status_pesanan` |
+| lokasi vs harga | Pertanyaan alamat, patokan, jangkauan masuk `lokasi`; pertanyaan tarif ongkir masuk `harga` |
+| sapaan_umum vs lokasi | Sapaan, terima kasih, dan konfirmasi identitas nomor masuk `sapaan_umum`; konfirmasi alamat masuk `lokasi` |
+
+Aturan ini juga dipakai saat meninjau baris bertanda `ragu` pada `reports/logs/audit_label.md`.
+
 ## 3. Metode Pembuatan Data Mentah
 
 1. Data mentah dibangkitkan skrip `src/generate_dataset.py` dari 273 pola kalimat yang

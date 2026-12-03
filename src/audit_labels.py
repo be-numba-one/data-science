@@ -64,6 +64,7 @@ def main() -> None:
             })
 
     hasil = pd.DataFrame(samples)
+    hasil.to_csv(OUT / "audit_sample.csv", index=False)
     total = len(hasil)
     sesuai = int((hasil["status"] == "sesuai").sum())
     per_kelas = hasil.groupby("intent")["status"].apply(lambda s: int((s == "sesuai").sum()))

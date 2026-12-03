@@ -164,11 +164,10 @@ menambal hasil latih.
 
 ## Audit Label
 
-`src/audit_labels.py` mengambil 20 pesan acak per intent lalu memeriksa dukungan kata kunci:
-tabel sampel, status per baris, dan kolom keputusan untuk dibaca manual ada di
-`reports/logs/audit_label.md`. Hasil awal: 132 dari 160 sampel punya kata kunci pendukung;
-`lokasi` paling rendah karena banyak berisi pertanyaan jangkauan jemput yang beririsan dengan
-`pemesanan`.
+`src/audit_labels.py` mengambil 20 pesan acak per intent, `src/summarize_audit.py` menggabungkan
+keputusan manual dan menghitung tingkat kesalahan. Hasil: 151 benar, 0 salah, 9 ragu dari 160
+sampel (tingkat kesalahan 0%). Baris `ragu` muncul karena satu kalimat menyentuh dua kebutuhan;
+aturannya ditegaskan pada `docs/dataset.md` §2.2. Ringkasan: `reports/logs/audit_label.md`.
 
 ## Dokumen
 
