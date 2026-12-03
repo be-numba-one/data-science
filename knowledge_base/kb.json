@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "dataset": "knowledge base chatbot Cinta Laundry",
+    "version": "0.2",
+    "status": "terisi sebagian dari form PIC, ada field kosong",
+    "catatan": "Nilai null berarti PIC belum menjawab. Jangan diisi tebakan. Sumber utama: Response_CintaLaundry.xlsx.",
+    "sumber_belum_terisi": "pertanyaan susulan ke PIC (lihat instruksi/KB_FORM_RESULT.md)",
+    "terakhir_diperbarui": "2026-12-03"
+  },
+  "profil_usaha": {
+    "nama": "Cinta Laundry",
+    "bidang": "Jasa laundry",
+    "alamat_lengkap": "Jl. H. M. Tohir 002/001, seberang Wisma Agung Tohir",
+    "patokan_lokasi": "Seberang Wisma Agung Tohir",
+    "kota": null,
+    "whatsapp": "082318072723",
+    "jam_operasional": {
+      "senin_jumat": "08:00-22:00",
+      "sabtu": "08:00-22:00",
+      "minggu": "tutup",
+      "hari_libur_nasional": "tutup (tanggal merah)"
+    },
+    "batas_order_same_day": "13:00",
+    "kapasitas_per_hari_kg": null
+  },
+  "layanan": [
+    {"nama": "Cuci setrika kiloan 3 hari", "satuan": "kg", "harga": 6000, "durasi_hari": 3, "aktif": true},
+    {"nama": "Cuci setrika kiloan 2 hari", "satuan": "kg", "harga": 7000, "durasi_hari": 2, "aktif": true},
+    {"nama": "Cuci setrika kiloan 1 hari", "satuan": "kg", "harga": 9000, "durasi_hari": 1, "aktif": true},
+    {"nama": "Same day kiloan", "satuan": "kg", "harga": 12000, "durasi_hari": 1, "aktif": true},
+    {"nama": "Cuci lipat", "satuan": "kg", "harga": null, "durasi_hari": null, "aktif": true},
+    {"nama": "Setrika saja", "satuan": "kg", "harga": null, "durasi_hari": null, "aktif": true},
+    {"nama": "Baju satuan 3 hari", "satuan": "pcs", "harga": 12000, "durasi_hari": 3, "aktif": true},
+    {"nama": "Kemeja 1 hari", "satuan": "pcs", "harga": 16000, "durasi_hari": 1, "aktif": true},
+    {"nama": "Kemeja 2 hari", "satuan": "pcs", "harga": 14000, "durasi_hari": 2, "aktif": true},
+    {"nama": "Kemeja 3 hari", "satuan": "pcs", "harga": 12000, "durasi_hari": 3, "aktif": true},
+    {"nama": "Jaket/hoodie/sweater 1 hari", "satuan": "pcs", "harga": 17000, "durasi_hari": 1, "aktif": true},
+    {"nama": "Jaket/hoodie/sweater 2 hari", "satuan": "pcs", "harga": 15000, "durasi_hari": 2, "aktif": true},
+    {"nama": "Jaket/hoodie/sweater 3 hari", "satuan": "pcs", "harga": 13000, "durasi_hari": 3, "aktif": true},
+    {"nama": "Jas/almamater 3 hari", "satuan": "pcs", "harga": 13000, "durasi_hari": 3, "aktif": true},
+    {"nama": "Paket baju profesi 3 hari", "satuan": "set", "harga": 13000, "durasi_hari": 3, "aktif": true},
+    {"nama": "Jas tebal/jas pengantin 4 hari", "satuan": "pcs", "harga": 20000, "durasi_hari": 4, "aktif": true},
+    {"nama": "Celana bahan/jeans 3 hari", "satuan": "pcs", "harga": 12000, "durasi_hari": 3, "aktif": true}
+  ],
+  "layanan_belum_dijawab": [
+    "kaos", "kebaya/dress", "bedcover", "selimut", "sprei", "handuk", "karpet", "gorden", "sepatu", "tas", "boneka", "seragam kerja/lab"
+  ],
+  "antar_jemput": {
+    "tersedia": true,
+    "gratis": true,
+    "biaya": "gratis dalam radius 500 m; di luar itu Rp5.000 dan dapat disesuaikan dengan jarak tujuan",
+    "minimal_order": "2 kg",
+    "area_jangkauan": "sekitar 500 m dari laundry untuk gratis ongkir",
+    "jam_penjemputan_terakhir": null,
+    "cara_minta": "konfirmasi langsung ke admin laundry"
+  },
+  "pembayaran": {
+    "metode": ["cash", "QRIS"],
+    "waktu_bayar": null,
+    "perlu_bukti_transfer": null,
+    "dp": null
+  },
+  "alur_pesanan": {
+    "cara_pesan": "hubungi WhatsApp 0823-1807-2723",
+    "cara_booking_pickup": "konfirmasi ke admin laundry",
+    "format_nomor_nota": "CIN + 11 digit (dari laporan transaksi PIC)",
+    "status_pesanan": null,
+    "cara_cek_status": null
+  },
+  "promosi": {
+    "diskon": null,
+    "promo_aktif": null
+  },
+  "kebijakan": {
+    "garansi_luntur": "Pelanggan wajib memberi tahu pakaian baru berwarna atau pakaian yang pernah luntur. Laundry tidak bertanggung jawab atas pakaian luntur yang tidak diberitahukan, bahan susut, kusut, atau kerusakan akibat sifat bahan.",
+    "barang_hilang_tertukar": null,
+    "keterlambatan": null,
+    "prosedur_komplain": "Komplain diajukan ke admin, maksimal 24 jam setelah cucian diterima",
+    "batas_waktu_komplain": "24 jam setelah cucian diterima",
+    "permintaan_tidak_dilayani": null
+  },
+  "faq": [],
+  "batasan_chatbot": {
+    "topik_diteruskan_ke_admin": "komplain, cek status pesanan, booking antar-jemput, permintaan khusus",
+    "gaya_bahasa_balasan": "Indonesia santai, singkat, pakai \"kak\"",
+    "jam_aktif_admin": null
+  },
+  "sumber": {
+    "wawancara_pic": "14 Oktober 2026",
+    "form_pic": "Response_CintaLaundry.xlsx, 3 Desember 2026 09:51, nafisjauhari@gmail.com",
+    "laporan_omset": "1-31 Oktober 2026",
+    "daftar_pelanggan": "2 November 2026"
+  }
+}

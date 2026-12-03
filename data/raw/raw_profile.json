@@ -1,0 +1,44 @@
+{
+  "rows": 16000,
+  "exact_duplicate_texts": 4250,
+  "near_duplicate_normalized": 5242,
+  "empty_or_under_5_chars": 366,
+  "has_leading_or_trailing_space": 4495,
+  "has_double_space": 1881,
+  "has_tab_newline_or_nbsp": 1211,
+  "has_zero_width": 506,
+  "has_emoji": 1650,
+  "has_html_entity_or_tag": 688,
+  "all_caps_rows": 721,
+  "labels_empty": 524,
+  "labels_not_canonical": 2346,
+  "distinct_label_strings": 72,
+  "distinct_channels": 8,
+  "distinct_date_formats": 4,
+  "top_label_strings": [
+    [
+      "sapaan_umum",
+      1818
+    ],
+    [
+      "harga",
+      1722
+    ],
+    [
+      "lokasi",
+      1710
+    ],
+    [
+      "pemesanan",
+      1709
+    ],
+    [
+      "status_pesanan",
+      1705
+    ],
+    [
+      "layanan",
+      1674
+    ]
+  ]
+}

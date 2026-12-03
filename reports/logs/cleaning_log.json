@@ -1,0 +1,65 @@
+{
+  "source": "data\\raw\\dataset_intent_laundry_raw_16k.csv",
+  "steps": [
+    {
+      "step": "mulai: data mentah",
+      "rows_in": 16000,
+      "rows_out": 16000,
+      "note": "sumber data/raw"
+    },
+    {
+      "step": "buang teks < 5 karakter",
+      "rows_in": 16000,
+      "rows_out": 15634,
+      "note": "teks kosong, tanda baca saja, atau tidak bermakna"
+    },
+    {
+      "step": "perbaiki label ke 8 kanonik",
+      "rows_in": 15634,
+      "rows_out": 15221,
+      "note": "label kosong / tidak dikenal dibuang"
+    },
+    {
+      "step": "case folding",
+      "rows_in": 15221,
+      "rows_out": 15221,
+      "note": "kolom text_original disimpan untuk audit"
+    },
+    {
+      "step": "hapus duplikat persis",
+      "rows_in": 15221,
+      "rows_out": 10565,
+      "note": "subset kolom text setelah pembersihan"
+    },
+    {
+      "step": "hapus duplikat ternormalisasi",
+      "rows_in": 10565,
+      "rows_out": 10434,
+      "note": "huruf, tanda baca, dan spasi diabaikan"
+    },
+    {
+      "step": "buang teks < 5 karakter setelah normalisasi",
+      "rows_in": 10434,
+      "rows_out": 10433,
+      "note": "sisa tanda baca atau potongan kata"
+    },
+    {
+      "step": "parse tanggal dan kanal",
+      "rows_in": 10433,
+      "rows_out": 10433,
+      "note": "0 tanggal gagal diparse"
+    }
+  ],
+  "final_rows": 10433,
+  "final_class_counts": {
+    "pemesanan": 1301,
+    "jam_operasional": 1295,
+    "harga": 1303,
+    "sapaan_umum": 1305,
+    "layanan": 1304,
+    "lokasi": 1316,
+    "status_pesanan": 1303,
+    "komplain": 1306
+  },
+  "imbalance_ratio_max_min": 1.016
+}

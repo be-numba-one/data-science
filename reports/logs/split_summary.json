@@ -1,0 +1,58 @@
+{
+  "source": "data\\processed\\dataset_clean.csv",
+  "seed": 20261014,
+  "policy": "grouped by template_id (template test tidak muncul di train)",
+  "sizes": {
+    "train": 8336,
+    "val": 1055,
+    "test": 1042
+  },
+  "class_counts": {
+    "train": {
+      "pemesanan": 1051,
+      "jam_operasional": 1080,
+      "harga": 1031,
+      "sapaan_umum": 1137,
+      "layanan": 933,
+      "lokasi": 1024,
+      "status_pesanan": 1126,
+      "komplain": 954
+    },
+    "val": {
+      "pemesanan": 77,
+      "harga": 173,
+      "komplain": 145,
+      "status_pesanan": 118,
+      "lokasi": 143,
+      "layanan": 230,
+      "jam_operasional": 126,
+      "sapaan_umum": 43
+    },
+    "test": {
+      "lokasi": 149,
+      "layanan": 141,
+      "harga": 99,
+      "pemesanan": 173,
+      "komplain": 207,
+      "jam_operasional": 89,
+      "status_pesanan": 59,
+      "sapaan_umum": 125
+    }
+  },
+  "template_overlap": {
+    "train_val_templates": 0,
+    "train_test_templates": 0,
+    "val_test_templates": 0
+  },
+  "text_overlap": {
+    "train_test": 0,
+    "train_val": 0,
+    "val_test": 0
+  },
+  "templates": {
+    "total": 288,
+    "test": 29,
+    "val": 29
+  },
+  "rows_without_template": 0
+}

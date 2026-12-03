@@ -1,0 +1,178 @@
+{
+  "file": "data\\raw\\dataset_intent_laundry_raw_16k.csv",
+  "rows": 16000,
+  "columns": [
+    "id",
+    "text",
+    "intent",
+    "channel",
+    "created_at",
+    "template_id",
+    "text_norm",
+    "label_norm",
+    "len_raw",
+    "len_norm"
+  ],
+  "missing_per_column": {
+    "text": 32,
+    "intent": 524,
+    "channel": 2001,
+    "text_norm": 164,
+    "label_norm": 525
+  },
+  "duplicate_text_exact": 4250,
+  "duplicate_text_normalized": 5325,
+  "unique_text_exact": 11750,
+  "unique_text_normalized": 10675,
+  "text_under_5_chars_after_normalize": 403,
+  "length_raw": {
+    "min": 0,
+    "median": 49.0,
+    "max": 96
+  },
+  "whitespace_issues": {
+    "leading_or_trailing": 4495,
+    "double_space": 1881,
+    "tab_newline_nbsp": 1211,
+    "zero_width": 506
+  },
+  "markup_and_symbols": {
+    "emoji": 1650,
+    "html_entity_or_tag": 688,
+    "all_caps": 721
+  },
+  "label_audit": {
+    "distinct_strings": 72,
+    "distinct_after_normalize": 35,
+    "empty": 525,
+    "not_canonical": 895,
+    "unknown_values": [
+      "",
+      "hargaa",
+      "hargan",
+      "hargas",
+      "jam_operasionala",
+      "jam_operasionaln",
+      "jam_operasionals",
+      "komplaina",
+      "komplainn",
+      "komplains",
+      "lainnya",
+      "layanana",
+      "layanann",
+      "layanans",
+      "lokasia",
+      "lokasin",
+      "lokasis",
+      "n",
+      "pemesanana",
+      "pemesanann",
+      "pemesanans",
+      "sapaan_umuma",
+      "sapaan_umumn",
+      "sapaan_umums",
+      "status_pesanana",
+      "status_pesanann",
+      "status_pesanans"
+    ],
+    "top_10": [
+      [
+        "sapaan_umum",
+        1818
+      ],
+      [
+        "harga",
+        1722
+      ],
+      [
+        "lokasi",
+        1710
+      ],
+      [
+        "pemesanan",
+        1709
+      ],
+      [
+        "status_pesanan",
+        1705
+      ],
+      [
+        "layanan",
+        1674
+      ],
+      [
+        "komplain",
+        1664
+      ],
+      [
+        "jam_operasional",
+        1652
+      ],
+      [
+        "",
+        524
+      ],
+      [
+        "lainnya",
+        131
+      ]
+    ]
+  },
+  "channel_values": [
+    [
+      "wa",
+      2041
+    ],
+    [
+      "wa business",
+      2034
+    ],
+    [
+      "Whatsapp",
+      2028
+    ],
+    [
+      "",
+      2001
+    ],
+    [
+      "WhatsApp",
+      1999
+    ],
+    [
+      "WhatsApp Business",
+      1976
+    ],
+    [
+      "chat",
+      1964
+    ],
+    [
+      "WA",
+      1957
+    ]
+  ],
+  "date_formats": [
+    [
+      "ISO 8601",
+      4060
+    ],
+    [
+      "dd-mm-yyyy",
+      4035
+    ],
+    [
+      "yyyy-mm-dd hh:mm:ss",
+      3999
+    ],
+    [
+      "dd/mm/yyyy hh:mm",
+      3906
+    ]
+  ],
+  "template_id": {
+    "min": -1,
+    "max": 36,
+    "missing_records": 400
+  }
+}

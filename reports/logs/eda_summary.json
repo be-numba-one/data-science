@@ -1,0 +1,43 @@
+{
+  "rows": 10433,
+  "class_counts": {
+    "lokasi": 1316,
+    "komplain": 1306,
+    "sapaan_umum": 1305,
+    "layanan": 1304,
+    "harga": 1303,
+    "status_pesanan": 1303,
+    "pemesanan": 1301,
+    "jam_operasional": 1295
+  },
+  "words": {
+    "mean": 8.98,
+    "median": 9,
+    "max": 17
+  },
+  "vocabulary_size": 750,
+  "question_mark_share": 0.13,
+  "all_lowercase_share": 1.0,
+  "most_overlapping_pairs": [
+    {
+      "pair": "layanan~harga",
+      "jaccard": 0.412
+    },
+    {
+      "pair": "lokasi~harga",
+      "jaccard": 0.263
+    },
+    {
+      "pair": "lokasi~pemesanan",
+      "jaccard": 0.263
+    },
+    {
+      "pair": "komplain~layanan",
+      "jaccard": 0.263
+    },
+    {
+      "pair": "lokasi~komplain",
+      "jaccard": 0.2
+    }
+  ]
+}

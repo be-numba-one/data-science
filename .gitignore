@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# data pelanggan dan transaksi dari PIC tidak boleh masuk repositori
+*.xlsx
+CINTA_LAUNDRY*
+Response_CintaLaundry*
+
+.DS_Store
+.env

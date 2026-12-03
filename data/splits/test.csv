@@ -1,0 +1,1083 @@
+id,text,text_original,intent,template_id,channel,created_at
+msg_000011,mba jangauan antar jemput sampai mana dong mimin ya,mba jangauan antar jemput sampai mana dong mimin ya 👍,lokasi,26,chat,2026-11-25 14:15:10+00:00
+msg_000016,halo min detergennya aman buat baju bayi gak min, halo min detergennya aman buat baju bayi gak min ,layanan,5,wa,2026-09-28 00:00:00+00:00
+msg_000018,kalau cuci gorden sekalian pasang berapa!,Kalau cuci gorden sekalian pasang berapa!,harga,24,whatsapp,2026-10-15 10:10:26+00:00
+msg_000036,mba mau pesan buat sepatu yang 5 buah ya kak!, mba mau pesan buat sepatu yang 5 buah ya kak!,pemesanan,34,tidak diketahui,2026-11-19 16:18:00+00:00
+msg_000039,"cucian saia telat dianter, padahal ambil express min?","cucian saia telat dianter, padahal ambil express min? ",komplain,4,whatsapp business,2026-09-23 14:33:00+00:00
+msg_000047,"ada boneka bukan punya saya, kayaknya ketuker kak yak ~","Ada​ boneka bukan punya saya, kayaknya ketuker kak yak ~
+😊",komplain,6,whatsapp business,2026-11-14 09:49:17+00:00
+msg_000063,"halo kak alamatnya jl h m tohir ya, seberang wisma agung dong min","halo kak alamatnya jl h m tohir ya, seberang wisma agung dong min",lokasi,32,tidak diketahui,2026-11-28 04:13:33+00:00
+msg_000069,kak batas order same day jam brapa kak,kak batas order same day jam brapa kak 👍,jam_operasional,3,whatsapp,2026-10-27 14:12:00+00:00
+msg_000098,hallo kak ya jangkauan antar anter jemput sampai mana kak,hallo kak ya jangkauan antar anter jemput sampai mana kak,lokasi,26,whatsapp,2026-07-10 09:52:14+00:00
+msg_000100,hallo kak kalau saya datang jam 4 sore masih dilayani gak kak,hallo kak kalau saya datang jam 4 sore masih dilayani gak kak ,jam_operasional,11,wa,2026-12-09 02:57:05+00:00
+msg_000118,"halo min mau pesen buat selasa jam 8, slotnya masih ada ya","halo min mau pesen buat selasa jam 8, slotnya masih ada ya 😅",pemesanan,20,wa,2026-09-15 09:06:29+00:00
+msg_000120,malem kak gratis ongkir kalau jaraknya 500 meter ya nih,malem kak gratis ongkir kalau jaraknya 500 meter ya nih,lokasi,33,tidak diketahui,2026-10-24 10:20:18+00:00
+msg_000137,permisi ka cucian celana saya sudah masuk proses setrika belum min,permisi ka cucian celana saya sudah masuk proses setrika belum min,status_pesanan,13,whatsapp business,2026-09-22 20:53:00+00:00
+msg_000148,sore admin kena ongkir 5.000 padahal rumah saya deket nih,sore admin kena ongkir 5.000 padahal rumah saya deket nih,komplain,36,wa business,2026-10-28 02:10:55+00:00
+msg_000149,"hallo kak alamatnya jl h m tohir ya, seberang wisma agung","hallo kak alamatnya jl h m tohir ya, seberang wisma agung",lokasi,32,tidak diketahui,2026-05-09 07:28:05+00:00
+msg_000157,sore mimin ini kenapa rok saya jadi mengkerut nih,sore mimin ini kenapa rok saya jadi mengkerut nih ✨,komplain,20,wa,2026-10-22 00:00:00+00:00
+msg_000164,"permisi kak halo, saya pelanggan baru mau kenalan dulu"," permisi kak halo, saya pelanggan baru mau kenalan dulu",sapaan_umum,20,chat,2026-09-05 00:00:00+00:00
+msg_000165,"kak berarti same day 12rb ya, bukan yang lain min?","kak berarti same day 12rb ya, bukan yang lain min?",harga,35,tidak diketahui,2026-10-23 11:53:11+00:00
+msg_000189,pengen booking buat baju yang 10 buah ya kak,PENGEN BOOKING BUAT BAJU YANG 10 BUAH YA KAK,pemesanan,34,whatsapp,2026-09-09 11:54:00+00:00
+msg_000190,mau order buat sarung yang 2 buah ya kak,mau  order buat sarung yang 2 buah ya kak,pemesanan,34,whatsapp business,2026-09-23 00:00:00+00:00
+msg_000192,permisi kakak kalau saya datang jam 9 masih dilayani gak min,permisi kakak kalau saya datang jam 9 masih dilayani gak min,jam_operasional,11,wa,2026-10-17 00:00:00+00:00
+msg_000193,"permisi admin pingin booking tas satuan, minimal berapa min","permisi admin pingin booking tas satuan, minimal berapa min<br>",pemesanan,18,tidak diketahui,2026-12-10 05:27:31+00:00
+msg_000195,assalamualaikum mink berapa minimal order biar gratis jemput ya min,assalamualaikum mink berapa minimal order biar gratis jemput ya min,harga,20,wa business,2026-09-28 12:30:00+00:00
+msg_000209,"siang kak ya ada sepatu bukan punya saya, kayaknya ketuker dong admin","Siang kak ya ada sepatu bukan punya saya, kayaknya ketuker dong admin ",komplain,6,chat,2026-02-11 09:00:29+00:00
+msg_000231,"hallo kak order same day buat jaket masih keburu gak nih ,","hallo  kak order same day buat jaket masih keburu gak nih  ,",pemesanan,13,wa,2026-11-07 16:23:00+00:00
+msg_000252,"halo kakk kapan cucian saya selesai, dari besok belom dianter dong min","halo kakk kapan cucian saya selesai, dari besok belom dianter dong min 🙏🏻",status_pesanan,16,whatsapp,2026-09-21 09:06:00+00:00
+msg_000262,halo min setrikaannya ada bekas gosong nih,halo min setrikaannya ada bekas gosong nih 😭,komplain,19,whatsapp business,2026-10-26 04:32:17+00:00
+msg_000277,permisi kak tokonya dekat perumahan griya asri ya min,permisi kak tokonya dekat perumahan griya asri ya min<br>,lokasi,12,wa,2026-11-02 00:00:00+00:00
+msg_000278,selamat pagi kakak batas order same day jam berapa kak?,selamat pagi kakak batas order same day jam berapa kak?,jam_operasional,3,tidak diketahui,2026-09-10 04:51:17+00:00
+msg_000299,permisi kak tokonya dekat kalibata ya kak,Permisi  Kak Tokonya Dekat Kalibata Ya Kak,lokasi,12,whatsapp,2026-10-16 15:53:51+00:00
+msg_000309,"malem kak ada gorden bukan punia saya, kayaknya ketuker min ,","malem kak ada gorden bukan punia saya, kayaknya ketuker min ,",komplain,6,whatsapp,2026-11-19 00:00:00+00:00
+msg_000349,mas kalau cuci gorden sekalian pasang berapa ya mink,mas kalau cuci gorden sekalian pasang berapa ya mink,harga,24,whatsapp,2026-11-12 00:00:00+00:00
+msg_000353,"assalamualaikum min pengen minta antar pickup sepatu satuan, minimal berapa kak?","ASSALAMUALAIKUM MIN PENGEN MINTA ANTAR PICKUP SEPATU SATUAN, MINIMAL BERAPA KAK?",pemesanan,18,tidak diketahui,2026-11-20 12:30:11+00:00
+msg_000359,siang kak gratis ongkir kalau jaraknya setengah kilo ya kak?,siang kak gratis ongkir kalau jaraknya setengah kilo ya kak?,lokasi,33,whatsapp,2026-09-16 00:00:00+00:00
+msg_000388,"permisi mimin ada handuk bukan punya gue, kayaknya ketuker ya kak ya","permisi mimin ada handuk bukan punya gue, kayaknya ketuker ya kak ya",komplain,6,whatsapp business,2026-09-12 09:07:00+00:00
+msg_000390,hallo kak ya ada layanan khusus buat sepatu putih gak min,hallo kak ya ada layanan khusus buat sepatu putih gak min,layanan,30,whatsapp business,2026-08-11 12:01:52+00:00
+msg_000405,sore min batas order same day jam berapa ya min, sore min batas order same day jam berapa ya min 🙏🏻,jam_operasional,3,wa,2026-11-13 00:00:00+00:00
+msg_000407,mba kena ongkir lima ribu padahal rumah saya deket ya, mba kena ongkir lima ribu padahal rumah saya deket ya,komplain,36,whatsapp,2026-01-11 01:35:17+00:00
+msg_000412,pagi min berapa minimal order biar gratis jemput min,pagi min berapa minimal order biar gratis jemput min,harga,20,whatsapp,2026-01-11 11:23:29+00:00
+msg_000415,permisi min oke kak makasih banyak ya min,per​misi min oke kak makasih banyak ya min,sapaan_umum,26,wa business,2026-01-09 11:09:49+00:00
+msg_000445,bang detergennya aman buat pakaian bayi ga ya,"bang detergennya  aman buat pakaian bayi ga
+ya",layanan,5,whatsapp,2026-03-10 07:35:52+00:00
+msg_000458,selamat pagi kak kalau saya datang jam siang masih dilayani gak kak?,Selamat pagi kak kalau saya datang jam siang masih dilayani gak kak? 😭,jam_operasional,11,whatsapp,2026-10-25 12:40:44+00:00
+msg_000469,permisi kak oke kak makasih banyak dong mink,permisi kak oke kak makasih banyak dong mink,sapaan_umum,26,wa business,2026-09-07 08:29:00+00:00
+msg_000506,"mas alamatnya jl h m tohir ya, seberang wisma agung kak?","Mas​  alamatnya jl h m tohir ya, seberang wisma agung kak?",lokasi,32,wa business,2026-09-24 10:01:58+00:00
+msg_000518,"hallo kak mau pesen buat rabu jam 2 siang, slotnya masih ada ya min","Hallo kak mau pesen buat rabu jam 2 siang, slotnya masih ada ya min",pemesanan,20,wa,2026-09-13 00:00:00+00:00
+msg_000543,"mba mau order kaos satuan, minimal brpa nih","Mba mau order kaos satuan, minimal brpa nih",pemesanan,18,wa,2026-09-10 02:33:25+00:00
+msg_000565,permisi kak jangkauan antar jemput sampai mana min,Permisi kak jangkauan antar jemput sampai mana min,lokasi,26,chat,2026-03-11 05:56:23+00:00
+msg_000566,kalau sy datang jam 1 siang masih dilayani gak ya,kalau sy datang jam 1 siang masih dilayani gak ya,jam_operasional,11,wa business,2026-10-10 07:34:00+00:00
+msg_000573,"kek mau pesen buat selasa jam 3 sore, slotnya masih ada min?","kek mau pesen buat selasa jam 3 sore, slotnya masih ada min? ",pemesanan,20,whatsapp,2026-11-04 11:15:00+00:00
+msg_000575,"mba ada gorden bukan punya saya, kayaknya ketuker","Mba Ada Gorden Bukan Punya Saya, Kayaknya Ketuker",komplain,6,wa,2026-11-10 11:41:21+00:00
+msg_000584,halo ka cucian baju bayi saya sudah masuk proses setrika belum ya min,Halo  ka cucian baju bayi saya sudah masuk proses setrika belum ya min,status_pesanan,13,whatsapp,2026-07-10 09:32:14+00:00
+msg_000598,"mas mau pesen buat rabu jam 4 sore, slotnya masih ada kak?","mas mau pesen buat rabu jam 4 sore, slotnya masih ada kak?",pemesanan,20,wa,2026-09-24 13:18:01+00:00
+msg_000633,"halo kak ada gorden bukan punya saya, kayaknya ketuker ya","halo kak ada gorden bukan punya saya, kayaknya ketuker ya",komplain,6,wa business,2026-09-20 06:09:53+00:00
+msg_000642,mas order same day buat celemek masih keburu gak kak, mas order same day buat celemek masih keburu gak kak,pemesanan,13,wa,2026-09-20 12:10:55+00:00
+msg_000669,min ini kenapa seragam kerja aq jadi mengkerut ya kak,min ini kenapa seragam kerja aq jadi mengkerut ya kak,komplain,20,whatsapp,2026-11-14 00:00:00+00:00
+msg_000670,kak klo saya datang jam siang masih dilayani gak dong mimin,Kak klo saya datang jam siang masih dilayani gak dong mimin 🥺,jam_operasional,11,wa,2026-11-03 00:00:00+00:00
+msg_000675,permisi min jangkauan antar jemput sampai mana kak,permisi min jangkauan antar jemput sampai mana kak 👍,lokasi,26,wa business,2026-09-23 06:06:10+00:00
+msg_000680,malem kak oke kak makasih banyak ya kak,Malem kak oke kak makasih banyak ya kak,sapaan_umum,26,tidak diketahui,2026-10-27 00:00:00+00:00
+msg_000685,"pagi min oke sip, makasih infonya","Pagi min oke sip, makasih infonya",sapaan_umum,11,wa,2026-10-28 00:00:00+00:00
+msg_000690,"permisi mimin berarti kiloan 3 hari 6rb ya, bukan yang lain min","Permisi mimin berarti kiloan 3 hari 6rb ya, bukan yang lain min",harga,35,wa business,2026-10-21 00:00:00+00:00
+msg_000693,"bang kapan cucian saia selesai, dari lusa belum dianter dong","bang kapan cucian saia selesai, dari lusa belum dianter dong",status_pesanan,16,chat,2026-04-09 13:21:08+00:00
+msg_000703,halo kak kalau saya datang jam 3 sore masih dilayani nggak dong ~, halo kak kalau saya datang jam 3 sore masih dilayani nggak dong ~,jam_operasional,11,whatsapp,2026-09-18 15:44:00+00:00
+msg_000720,"permisi kak alamatnya jl h m tohir ya, seberan wisma agung dong","  permisi kak alamatnya jl h m tohir ya, seberan wisma agung dong",lokasi,32,whatsapp,2026-11-26 03:16:56+00:00
+msg_000728,"assalamualaikum mimin ada sprei bukan punya saya, kayaknya ketuker ya min","assalamualaikum mimin ada sprei bukan punya saya, kayaknya ketuker ya min 👍",komplain,6,tidak diketahui,2026-09-21 18:04:00+00:00
+msg_000736,assalamualaikum min batas order same day jam brp ya kak ya,assalamualaikum min batas order same day jam brp ya kak ya 🙏,jam_operasional,3,wa business,2026-01-09 05:54:03+00:00
+msg_000763,oke kak makasih banyak dong min,OKE KAK MAKASIH BANYAK DONG MIN ,sapaan_umum,26,tidak diketahui,2026-11-14 11:57:24+00:00
+msg_000765,"halo kak ada jeans bukan punya saya, kayaknya ketuker ya","halo kak ada jeans bukan punya saya, kayaknya ketuker ya",komplain,6,wa business,2026-09-22 07:05:46+00:00
+msg_000768,"selamat pagi kakak saya baru komplain besoknya, masih bisa ga ya min","selamat pagi kakak saya baru komplain besoknya, masih bisa ga ya min",komplain,35,whatsapp,2026-05-09 12:45:13+00:00
+msg_000785,mau pesen buat kemeja yang 12 buah kak, mau pesen buat kemeja yang 12 buah kak 😅,pemesanan,34,wa,2026-10-14 00:00:00+00:00
+msg_000787,"halo min alamatnya jl h m tohir ya, seberang wisma agung dong","halo min alamatnya jl h m tohir ya, seberang wisma agung dong 👍",lokasi,32,wa,2026-10-18 09:09:56+00:00
+msg_000821,siang kak oke kak makasih banyak min?,siang kak oke kak makasih banyak min?,sapaan_umum,26,whatsapp business,2026-09-04 00:00:00+00:00
+msg_000848,mba pesanan atas nama adit mau dijemput skrng bisa kak,Mba pesanan atas nama adit mau dijemput skrng bisa kak,pemesanan,8,whatsapp business,2026-11-11 12:29:15+00:00
+msg_000905,pagi min kalau cuci gorden sekalian pasang berapa dong min,pagi min kalau cuci gorden sekalian pasang berapa dong min,harga,24,tidak diketahui,2026-12-10 05:16:06+00:00
+msg_000908,bang kalau saya datang jam siang masih dilayani gak,Bang Kalau Saya Datang Jam Siang Masih Dilayani Gak,jam_operasional,11,whatsapp,2026-07-11 08:12:09+00:00
+msg_000909,"permisi min kapan cucian gw selesai, dari kemarin blom dianter","permisi min kapan cucian gw selesai, dari kemarin blom dianter",status_pesanan,16,whatsapp business,2026-09-04 00:00:00+00:00
+msg_000923,hallo kak tokonya dekat srengseng sawah ya kak?,hal​lo kak tokonya dekat srengseng sawah ya kak?,lokasi,12,wa,2026-11-23 00:52:49+00:00
+msg_000928,halo min oke kak makasih banyak min, halo min oke kak makasih banyak min,sapaan_umum,26,whatsapp,2026-11-17 00:00:00+00:00
+msg_000939,"bang ada kemeja bukan punya saya, kayaknya ketuker","bang  ada kemeja bukan punya saya, kayaknya ketuker",komplain,6,whatsapp,2026-09-16 20:27:00+00:00
+msg_000944,klo saya datang jam 4 sore masih dilayani gak ya mink,klo saya datang jam 4 sore masih dilayani gak ya mink,jam_operasional,11,whatsapp business,2026-10-18 00:00:00+00:00
+msg_000946,halo min ini kenapa jeans aku jadi mengkerut,halo min ini kenapa jeans aku jadi mengkerut,komplain,20,wa,2026-09-21 00:00:00+00:00
+msg_000953,sian kak ya oke kak makasih banyak,sian kak ya oke kak makasih banyak ✨,sapaan_umum,26,tidak diketahui,2026-01-10 07:38:03+00:00
+msg_000955,pagi min melayani cuci sarung tebal gak ya kak," pagi min melayani cuci sarung tebal gak ya
+kak",layanan,1,whatsapp business,2026-06-09 07:40:22+00:00
+msg_000956,"malem kak oke kak makasih banyak ya min ,","malem kak oke kak makasih banyak ya min ,<br>",sapaan_umum,26,chat,2026-09-10 04:43:17+00:00
+msg_000971,mau booking buat tas yang 5 buah ka, Mau booking buat tas yang 5 buah ka,pemesanan,34,wa,2026-09-21 14:57:00+00:00
+msg_001007,"bang ada gorden bukan punya saya, kayaknya ketuker min","bang ada gorden bukan punya saya, kayaknya ketuker min",komplain,6,wa,2026-06-09 16:14:08+00:00
+msg_001012,"assalamualaikum min oke sip, makasih infonya kak?"," assalamualaikum min oke sip, makasih infonya kak?",sapaan_umum,11,whatsapp,2026-11-19 07:38:39+00:00
+msg_001014,selamat pagi kak order same day buat sajadah masih keburu gak ya,selamat pagi kak order same day buat sajadah masih keburu gak ya ,pemesanan,13,chat,2026-11-17 06:32:43+00:00
+msg_001019,hallo kakk setrikaannya ada bekas gosong dong .,Hallo Kakk Setrikaannya Ada Bekas Gosong Dong  .,komplain,19,whatsapp,2026-11-10 08:32:53+00:00
+msg_001025,min kena ongkir 5 ribu padahal rumah saya deket dong min, min kena ongkir 5 ribu padahal rumah saya deket dong min ,komplain,36,whatsapp business,2026-09-10 01:33:14+00:00
+msg_001034,permisi kak ya oke kak makasih banyak ya kak,permisi kak ya oke kak makasih banyak ya kak,sapaan_umum,26,whatsapp business,2026-10-01 00:00:00+00:00
+msg_001074,"permisi min mau request jemput mukena satuan, minimal berapa ya nih ya","PERMISI MIN MAU REQUEST JEMPUT MUKENA SATUAN, MINIMAL BERAPA YA NIH YA 😅",pemesanan,18,tidak diketahui,2026-09-02 14:39:00+00:00
+msg_001083,permisi min detergennya aman buat baju bayi gak min, permisi min detergennya aman buat baju bayi gak min,layanan,5,wa business,2026-08-10 08:15:13+00:00
+msg_001096,"kak ada jaket bukan punya saya, kayaknya ketuker ya","kak  ada jaket bukan punya saya, kayaknya ketuker ya",komplain,6,whatsapp business,2026-09-13 03:16:16+00:00
+msg_001102,halo min kalau saya datang jam 10 masih dilayani gak ya,HALO MIN KALAU SAYA DATANG JAM 10 MASIH DILAYANI GAK YA,jam_operasional,11,chat,2026-11-24 00:00:00+00:00
+msg_001107,halo kak oke kak makasih banyak nih,halo kak oke kak makasih banyak nih ,sapaan_umum,26,whatsapp,2026-11-10 18:10:34+00:00
+msg_001139,permisi min gratis ongkir kalau jaraknia setengah kilo ya,permisi min gratis ongkir kalau jaraknia setengah kilo ya,lokasi,33,chat,2026-10-11 16:28:00+00:00
+msg_001167,"assalamualaikum min mau pesan baju satuan, minimal brpa dong min","assalamualaikum min mau pesan baju satuan, minimal brpa dong min",pemesanan,18,tidak diketahui,2026-11-21 08:25:00+00:00
+msg_001188,"siang kak ya saya baru komplain besoknya, masih bisa gak ya min","siang kak ya saya baru komplain besoknya, masih bisa gak ya min ",komplain,35,wa business,2026-09-07 00:00:00+00:00
+msg_001192,gratis ongkir kalau jaraknya 500m ya,gratis ongkir kalau jaraknya 500m ya,lokasi,33,chat,2026-09-25 00:00:00+00:00
+msg_001197,"mas oke sip, makasih infonya min?","mas oke sip, makasih infonya min?",sapaan_umum,11,tidak diketahui,2026-09-04 17:16:00+00:00
+msg_001204,batas order same day jam berapa ya min,batas order same day jam berapa ya min,jam_operasional,3,wa,2026-10-25 15:06:36+00:00
+msg_001208,permisi min ada layanan khusus buat bedcover putih gak dong min, permisi min ada layanan khusus buat bedcover putih gak dong min,layanan,30,whatsapp,2026-06-11 11:18:14+00:00
+msg_001223,asselamualaikum min setrikaannya ada bekas gosong ya kakak,Asselamualaikum min setrikaannya ada bekas gosong ya kakak,komplain,19,chat,2026-02-10 02:00:27+00:00
+msg_001224,"permisi min berarti same day 12rb ya, bokan yang lain min","permisi min berarti same day 12rb ya, bokan yang lain min",harga,35,tidak diketahui,2026-11-24 07:25:16+00:00
+msg_001229,"hallo kak kapan cucian gue selesai, dari kamis belum dianter ya kak","Hallo kak kapan cucian gue selesai, dari kamis belum dianter ya kak",status_pesanan,16,whatsapp,2026-10-09 08:21:00+00:00
+msg_001232,"mau pesen buat minggu siang, slotnya masih ada admin","mau pesen buat minggu siang, slotnya masih ada admin",pemesanan,20,wa,2026-09-21 11:59:21+00:00
+msg_001236,pagi mink ada layanan khusus buat mukena putih gak min,Pagi Mink Ada Layanan Khusus Buat Mukena Putih Gak Min ,layanan,30,wa business,2026-05-10 12:32:50+00:00
+msg_001290,mba pesanan atas nama maya mau dijemput sekarang bisa ya kak ya, mba pesanan atas nama maya mau dijemput sekarang bisa ya kak ya 🥺,pemesanan,8,whatsapp business,2026-12-09 08:44:32+00:00
+msg_001291,"mbe oke sip, makasih infonya dong","mbe oke sip, makasih infonya dong",sapaan_umum,11,tidak diketahui,2026-12-10 11:11:55+00:00
+msg_001297,mba batas order same day jam berapa kak,mba batas order same day jam berapa kak,jam_operasional,3,wa,2026-09-23 09:14:55+00:00
+msg_001300,sore min ada layanan khusus buat kaos putih gak ya min,sore min ada layanan khusus buat kaos putih gak ya min<br>,layanan,30,wa,2026-11-18 00:00:00+00:00
+msg_001322,pesanan atas nama hendra pingin dijemput sekarang boleh, Pesanan atas nama hendra pingin dijemput sekarang boleh<br>,pemesanan,8,chat,2026-10-03 00:00:00+00:00
+msg_001338,oke kak makasih banyak,Oke  Kak Makasih Banyak<Br>,sapaan_umum,26,chat,2026-01-09 16:22:03+00:00
+msg_001345,halo kakak melayani cuci handuk tebal gak ya kak??,Halo  Kakak Melayani Cuci Handuk Tebal Gak Ya Kak??  🥺,layanan,1,wa,2026-10-18 07:46:25+00:00
+msg_001357,"mba oke sip, makasih infonya dong min","  MBA OKE SIP, MAKASIH INFONYA DONG MIN ",sapaan_umum,11,whatsapp,2026-09-15 00:00:00+00:00
+msg_001363,"sore mink cucian saya telat dianter, padahal ambil express ya min","Sore Mink Cucian Saya Telat Dianter, Padahal Ambil Express Ya Min  🙏",komplain,4,whatsapp,2026-11-13 15:41:50+00:00
+msg_001364,malem kak pesanan atas nama maya pingin dijemput sekarang bisa,malem kak pesanan atas nama maya pingin dijemput sekarang bisa,pemesanan,8,whatsapp business,2026-10-10 10:36:00+00:00
+msg_001369,mas mau pesen buat jaket yang 3 buah admin, Mas mau pesen buat jaket yang 3 buah admin ,pemesanan,34,whatsapp,2026-11-03 11:39:00+00:00
+msg_001372,halo min order same day buat sajadah masih keburu nggak nih,Halo min order same day buat sajadah masih keburu nggak nih ,pemesanan,13,whatsapp,2026-11-18 00:00:00+00:00
+msg_001425,"permisi min ada dress bukan punya saya, kayaknya ketuker dong min","  permisi min ada dress bukan punya saya, kayaknya ketuker dong min",komplain,6,whatsapp,2026-12-10 19:33:44+00:00
+msg_001442,"pagi min mau minta antar jemputin bedcover satuan, minimal berapa min?","Pagi min mau minta antar jemputin bedcover satuan, minimal berapa min? ",pemesanan,18,whatsapp,2026-10-10 12:34:00+00:00
+msg_001446,pagi min pesanan atas nama gita mau dijemput sekarang bisa kak?,Pagi min pesanan atas nama gita mau dijemput sekarang bisa kak?,pemesanan,8,wa,2026-09-25 16:00:00+00:00
+msg_001473,"mas oke sip, makasih infonya dong","mas oke sip, makasih infonya dong ",sapaan_umum,11,chat,2026-07-10 07:39:17+00:00
+msg_001486,hallo kak jangkauan antar pickup sampai mana nih,hallo  kak jangkauan antar pickup sampai mana nih,lokasi,26,wa,2026-11-06 00:00:00+00:00
+msg_001492,assalamualaikum min kena ongkir 5 ribu padahal rumah saya deket ya kakk, assalamualaikum min kena ongkir 5 ribu padahal rumah saya deket ya kakk,komplain,36,whatsapp business,2026-09-04 08:34:00+00:00
+msg_001500,"pagi mink alamatnya jl h m tohir ya, seberang wisma agung nih","pagi mink alamatnya jl h m tohir ya, seberang wisma agung nih 🔥",lokasi,32,wa,2026-09-18 00:00:00+00:00
+msg_001531,min brp minimal order biar gratis jemput dong,min brp minimal order biar gratis jemput dong ,harga,20,whatsapp,2026-07-09 12:01:44+00:00
+msg_001534,sore admin melayani cuci rok tebal gak ya,sore admin melayani cuci rok tebal gak ya,layanan,1,whatsapp business,2026-09-13 00:00:00+00:00
+msg_001535,permisi kak gratis ongkir kalau jaraknya 500m ya kak,Permisi Kak Gratis Ongkir Kalau Jaraknya 500M Ya Kak 🙏🏻,lokasi,33,wa business,2026-11-28 14:27:00+00:00
+msg_001548,"halo, saya pelanggan baru mau kenalan dulu","halo, saya pelanggan baru mau kenalan dulu<br>",sapaan_umum,20,whatsapp business,2026-10-27 08:07:26+00:00
+msg_001549,kak cuci tas pakai air hangat bisa ga ya min,Kak Cuci Tas Pakai Air Hangat Bisa Ga Ya Min,layanan,29,wa,2026-02-11 10:47:38+00:00
+msg_001552,malem kak jangkauan antar jemput sampai mana kak?,Malem kak jangkauan antar jemput sampai mana kak?,lokasi,26,wa,2026-10-21 20:23:57+00:00
+msg_001566,"min ada mukena bukan punya saya, kayaknya ketuker dong min","min ada mukena bukan punya saya, kayaknya ketuker dong min  😊",komplain,6,wa business,2026-11-27 00:00:00+00:00
+msg_001583,"bang ada baju bayi bukan punya aku, kayaknya ketuker ~","bang ada baju bayi bukan punya aku, kayaknya ketuker ~",komplain,6,whatsapp,2026-09-09 17:11:00+00:00
+msg_001602,gretis ongkir kalo jaraknya setengah kilo ya mimin, gretis ongkir kalo jaraknya setengah kilo ya mimin,lokasi,33,chat,2026-11-26 11:41:00+00:00
+msg_001611,"admin halo, saya pelanggan baru mau kenalan dulu","ADMIN HALO, SAYA PELANGGAN BARU MAU KENALAN DULU",sapaan_umum,20,whatsapp business,2026-10-21 09:53:35+00:00
+msg_001620,siang kak melayani cuci mukena tebal gak ya!,siang kak melayani cuci mukena tebal gak ya!,layanan,1,wa,2026-09-11 13:03:00+00:00
+msg_001624,sore min kalau saya datang jam 12 masih dilayani gak nih,Sore min kalau saya datang jam 12 masih dilayani gak nih,jam_operasional,11,chat,2026-10-28 17:14:00+00:00
+msg_001625,assalamualaikum admin tokonya dekat kalibata ya dong,Assalamualaikum admin tokonya dekat kalibata ya dong  🥺,lokasi,12,wa,2026-10-18 12:38:53+00:00
+msg_001688,"alamatnya jl h m tohir ya, seberang wisma agung min?","ALAMATNYA JL H M TOHIR YA, SEBERANG WISMA AGUNG MIN?",lokasi,32,tidak diketahui,2026-08-09 11:03:09+00:00
+msg_001721,"order same day buat karpet masih keburu gak ya kak ,","order same day buat karpet masih keburu gak ya kak ,",pemesanan,13,wa,2026-10-23 00:00:00+00:00
+msg_001735,selamat pagi kak cuci handuk pakai air hangat bisa gak ya min,selamat pagi kak cuci handuk pakai air hangat bisa gak ya min,layanan,29,chat,2026-10-21 16:10:21+00:00
+msg_001744,selamat pagi kak ini kenapa selimut saya jadi mengkerut, selamat pagi kak ini kenapa selimut saya jadi mengkerut,komplain,20,tidak diketahui,2026-10-25 15:28:00+00:00
+msg_001749,kalau gue datang jam 8 masih dilayani gak dong mink??,Kalau gue datang jam 8 masih dilayani gak dong mink??,jam_operasional,11,whatsapp business,2026-09-28 12:39:27+00:00
+msg_001757,kalau cuci gorden sekalian pasang berapa dong ya, kalau cuci gorden sekalian pasang berapa dong ya,harga,24,wa,2026-10-02 10:33:00+00:00
+msg_001765,"aq baru komplain besoknya, masih bisa gak ya","aq baru komplain besoknya, masih bisa gak ya <br>",komplain,35,whatsapp business,2026-09-05 08:52:00+00:00
+msg_001779,pagi min ini kenapa selimut saya jadi mengkerut kak,pagi min ini kenapa selimut saya jadi mengkerut kak<br>,komplain,20,wa,2026-10-19 02:46:03+00:00
+msg_001826,helo min oke kak makasih banyak kak?,helo min oke kak makasih banyak kak?,sapaan_umum,26,wa,2026-10-07 20:03:00+00:00
+msg_001827,halo kak setrikaannya ada bekas gosong min,Halo kak setrikaannya ada bekas gosong min,komplain,19,tidak diketahui,2026-08-11 19:23:42+00:00
+msg_001841,order same day buat celana masih keburu gak dong,Order  Same Day Buat Celana Masih Keburu Gak Dong,pemesanan,13,wa,2026-11-16 12:20:00+00:00
+msg_001858,"mau booking tas satuan, minimal berapa mink?","mau booking tas satuan, minimal berapa mink? 🙏🏻",pemesanan,18,whatsapp business,2026-09-02 17:38:00+00:00
+msg_001875,hallo kak ya kena ongkir lima ribu padahal rumah saya deket ya min,hallo kak ya kena ongkir lima ribu padahal rumah saya deket ya min,komplain,36,chat,2026-10-26 08:41:00+00:00
+msg_001894,assalamualaikum min setrikaannya ada bekas gosong min?,assalamualaikum min setrikaannya ada bekas gosong min?,komplain,19,wa,2026-10-13 02:18:45+00:00
+msg_001897,hallo kak kalao cuci gorden sekalian pasang berapa dong, hallo kak kalao cuci gorden sekalian pasang berapa dong,harga,24,chat,2026-11-02 14:17:00+00:00
+msg_001902,"assalamualaikum min mau pesen buat kamis malam, slotnya masih ada min?"," assalamualaikum min mau pesen buat kamis malam, slotnya masih ada min?",pemesanan,20,whatsapp business,2026-11-24 10:00:35+00:00
+msg_001911,sore min oke kak makasih banyak,sore min oke kak makasih banyak 🙏,sapaan_umum,26,whatsapp business,2026-11-22 00:00:00+00:00
+msg_001920,"halo min cucian saya telat dianter, padahal ambil express kak","halo min cucian saya telat dianter, padahal ambil express kak<br>",komplain,4,chat,2026-11-04 00:00:00+00:00
+msg_001927,bang melayani cuci gorden tebal ga ya dong min ya,  bang melayani cuci gorden tebal ga ya dong min ya ,layanan,1,wa,2026-11-19 03:59:04+00:00
+msg_001948,assalamualaikum min oke ka makasih banyak min,assalamualaikum min oke ka makasih banyak min,sapaan_umum,26,wa business,2026-10-15 01:38:48+00:00
+msg_001955,mba ada layanan khusus buat karpet putih gak ya kak,mba ada layanan khusus buat karpet putih gak ya kak,layanan,30,wa,2026-10-23 16:55:00+00:00
+msg_001979,"halo min saya baru komplain besoknya, masih bisa gk","halo min saya baru komplain besoknya, masih bisa gk",komplain,35,wa business,2026-10-26 15:14:00+00:00
+msg_001990,"permisi kak halo, saya pelanggan baru mau kenalan dulu dong","permisi kak halo, saya pelanggan baru mau kenalan dulu dong",sapaan_umum,20,whatsapp business,2026-09-27 00:00:00+00:00
+msg_001999,halo ka gratis ongkir kalau jaraknya setengah kilo ya admin..,halo ka gratis ongkir kalau jaraknya setengah kilo ya admin..,lokasi,33,wa,2026-09-10 07:34:38+00:00
+msg_002023,"berarti kiloan 2 hari 7rb ya, bukan yang lain min ya"," Berarti Kiloan 2 Hari 7Rb Ya, Bukan Yang Lain Min Ya",harga,35,whatsapp business,2026-10-15 20:26:52+00:00
+msg_002030,kak batas order same day jam berapa ya,kak  batas order same day jam berapa ya,jam_operasional,3,wa,2026-09-28 07:19:14+00:00
+msg_002039,"halo min oke sip, makasih infonya ya min","halo min oke sip, makasih infonya ya min",sapaan_umum,11,whatsapp,2026-11-20 03:10:53+00:00
+msg_002051,mas batas order same day jam berapa ya kak,mas batas order same day jam berapa ya kak ,jam_operasional,3,wa,2026-10-13 00:54:06+00:00
+msg_002069,permisi min gratis ongkir kalau jaraknya setengah kilo ya min?,per​misi min gratis ongkir kalau jaraknya setengah kilo ya min?,lokasi,33,whatsapp,2026-09-10 08:08:00+00:00
+msg_002085,"sore mimin alamatnya jl h m tohir ya, seberang wisma agung kak?","Sore  Mimin Alamatnya Jl H M Tohir Ya, Seberang Wisma Agung Kak?",lokasi,32,wa business,2026-09-21 00:00:00+00:00
+msg_002090,halo kak ya mau order buat gorden yang 8 buah dong admin,halo kak ya mau order buat gorden yang 8 buah dong admin,pemesanan,34,chat,2026-10-19 20:56:00+00:00
+msg_002125,"halo, saya pelanggan baru mau kenalan dulu dong","Halo, saya pelanggan baru mau kenalan dulu dong<br>",sapaan_umum,20,tidak diketahui,2026-02-09 16:33:31+00:00
+msg_002129,ada layanan khusus buat karpet putih gak min?,Ada layanan khusus buat karpet putih gak min?,layanan,30,whatsapp,2026-09-10 07:57:48+00:00
+msg_002133,"permisi kak mau request jemput kaos satuan, minimal berapa kak","permisi kak mau request jemput kaos satuan, minimal berapa kak<br>",pemesanan,18,wa,2026-08-10 09:28:47+00:00
+msg_002143,halo min kalau gw datang jam 4 sore masih dilayani gak ya, halo  min kalau gw datang jam 4 sore masih dilayani gak ya ,jam_operasional,11,whatsapp,2026-10-26 00:00:00+00:00
+msg_002152,selamat pagi kak melayani cuci sarung tebal gak ya min?..,selamat pagi kak melayani cuci sarung tebal gak ya min?..,layanan,1,whatsapp,2026-10-27 00:00:00+00:00
+msg_002188,"selamat pagi kakk oke sip, makasih infonya dong min","Selamat pagi kakk oke sip, makasih infonya dong min",sapaan_umum,11,wa,2026-09-09 00:00:00+00:00
+msg_002201,"min berarti kiloan 2 hari 7rb ya, bukan yang lain kakak","min berarti kiloan 2 hari 7rb ya, bukan yang lain kakak 😭",harga,35,wa,2026-10-07 14:12:00+00:00
+msg_002227,selamat pagi kakk kena ongkir lima ribu padahal rumah saia deket,Selamat pagi kakk kena ongkir lima ribu padahal rumah saia deket,komplain,36,chat,2026-09-06 00:00:00+00:00
+msg_002228,pesanan atas nama rina mau dijemput sekarang bisa admin, Pesanan atas nama rina mau dijemput sekarang bisa admin,pemesanan,8,wa business,2026-11-20 13:15:41+00:00
+msg_002244,"mba halo, gw pelanggan baru pingin kenalan dulu"," mba halo, gw pelanggan baru pingin kenalan dulu",sapaan_umum,20,whatsapp,2026-05-11 10:40:12+00:00
+msg_002261,"kak halo, ako pelanggan baru mau kenalan dulu min ya","kak halo, ako pelanggan baru mau kenalan dulu min ya",sapaan_umum,20,whatsapp business,2026-11-25 06:46:43+00:00
+msg_002280,"cucian gw telat dianter, padahal ambil express kak???","Cucian gw telat dianter, padahal ambil express kak???",komplain,4,whatsapp business,2026-08-10 13:51:36+00:00
+msg_002285,bang pesanan atas nama dewi mau dijemput skrng bisa kak?, bang pesanan atas nama dewi mau dijemput skrng bisa kak?,pemesanan,8,chat,2026-10-13 11:14:56+00:00
+msg_002294,selamat pagi kakak order same day buat kebaya masih keburu gak mink,selamat pagi kakak order same day buat kebaya masih keburu gak mink ,pemesanan,13,wa business,2026-08-11 16:32:25+00:00
+msg_002295,"permisi admin halo, saya pelanggan baru mau kenalan dulu nih","permisi admin halo, saya pelanggan baru mau kenalan dulu nih",sapaan_umum,20,tidak diketahui,2026-04-09 08:34:51+00:00
+msg_002299,"alamatnya jl h m tohir ya, seberang wisma agung ya","alamatnya jl h m tohir ya, seberang wisma agung ya<br>",lokasi,32,wa,2026-09-06 09:28:00+00:00
+msg_002308,permisi min ada layanan khusus buat pakaian bayi putih gak kak,PERMISI MIN ADA LAYANAN KHUSUS BUAT PAKAIAN BAYI PUTIH GAK KAK,layanan,30,whatsapp business,2026-09-23 11:22:00+00:00
+msg_002309,permisi min melayani cuci tas tebal gak ya kakk,Permisi  min melayani cuci tas tebal gak ya kakk<br>,layanan,1,tidak diketahui,2026-11-17 03:11:25+00:00
+msg_002318,permisi min setrikaannya ada bekas gosong,permisi min setrikaannya ada bekas gosong,komplain,19,whatsapp,2026-11-17 09:27:00+00:00
+msg_002319,pagi min cucianku tas saya sudah masuk proses setrika belum nih,pagi min cucianku tas saya sudah masuk proses setrika belum nih,status_pesanan,13,whatsapp business,2026-01-10 16:04:36+00:00
+msg_002329,"min halo, saya pelanggan baru mau kenalan dulu ,","min halo, saya pelanggan baru mau kenalan dulu ,",sapaan_umum,20,wa,2026-11-12 00:00:00+00:00
+msg_002347,assalamualaikum mimin kena ongkir 5rb padahal rumah saya deket dong,assalamualaikum mimin kena ongkir 5rb padahal rumah saya deket dong,komplain,36,wa business,2026-12-09 08:38:40+00:00
+msg_002391,"hallo kak cucian saya telat dianter, padahal ambil express nih","hallo kak cucian saya telat dianter, padahal ambil express nih",komplain,4,whatsapp,2026-09-17 00:00:00+00:00
+msg_002434,permisi min ada layanan khusus buat dress putih ngga ya min, permisi min ada layanan khusus buat dress putih ngga ya min,layanan,30,wa,2026-10-17 00:00:00+00:00
+msg_002455,"pagi min cucian saya telat dianter, padahal ambil express ya","  PAGI MIN CUCIAN SAYA TELAT DIANTER, PADAHAL AMBIL EXPRESS YA ",komplain,4,whatsapp,2026-09-27 00:27:57+00:00
+msg_002456,siang ka kena ongkir lima ribu padahal rumah saya deket,Siang Ka Kena Ongkir Lima Ribu Padahal Rumah Saya Deket,komplain,36,whatsapp,2026-10-15 12:43:14+00:00
+msg_002475,mas cuci jas pakai air hangat bisa gak ya min ya,mas  cuci jas pakai air hangat bisa gak ya min ya ,layanan,29,wa,2026-11-28 18:32:40+00:00
+msg_002477,mas ada layanan khusus buat karpet putih gak ya min,Mas ada layanan khusus buat karpet putih gak ya min<br>,layanan,30,whatsapp,2026-03-10 14:25:07+00:00
+msg_002487,"saya baru komplain besoknya, masih bisa ngga nih"," saya baru komplain besoknya, masih bisa ngga nih",komplain,35,chat,2026-11-04 18:13:00+00:00
+msg_002492,selamat pagi kak cucian kemeja saya sudah masuk proses setrika belum dong min,selamat pagi kak cucian kemeja saya sudah masuk proses setrika belum dong min,status_pesanan,13,chat,2026-09-11 12:20:00+00:00
+msg_002514,"permisi kak mau pesen buat sabtu jam 10, slotnya masih ada","permisi kak mau pesen buat sabtu jam 10, slotnya masih ada",pemesanan,20,whatsapp business,2026-03-11 20:31:07+00:00
+msg_002525,bang batas order same day jam brapa dong min ya,bang batas order same day jam brapa dong min ya<br> ,jam_operasional,3,wa,2026-10-28 07:39:00+00:00
+msg_002526,malem kakk mau pesen buat selimut yang 4 buah,MAL​EM KAKK MAU PESEN BUAT SELIMUT YANG 4 BUAH<BR>,pemesanan,34,chat,2026-10-27 11:48:00+00:00
+msg_002529,mba ada layanan khusus buat kebaya putih ngga min,mba ada layanan khusus buat kebaya putih ngga min,layanan,30,whatsapp,2026-10-15 16:19:00+00:00
+msg_002564,kak detergennya aman buat baju bayi gak, kak detergennya aman buat baju bayi gak,layanan,5,wa business,2026-10-26 00:21:47+00:00
+msg_002565,hallo kak oke kak makasih banyak min, Hallo Kak Oke Kak Makasih Banyak Min,sapaan_umum,26,wa business,2026-10-17 03:24:05+00:00
+msg_002574,permisi kak ada layanan khusus buat jas putih gak min,"permisi kak ada layanan khusus buat jas putih gak min
+✨",layanan,30,whatsapp,2026-10-12 07:34:00+00:00
+msg_002587,permisi kak oke kak makasih banyak dong,permisi kak oke kak makasih banyak dong ,sapaan_umum,26,wa,2026-09-05 00:00:00+00:00
+msg_002639,"min mau minta antar jemput boneka satuan, minimal berapa dong min"," min mau minta antar jemput boneka satuan, minimal berapa dong min",pemesanan,18,wa business,2026-11-15 00:00:00+00:00
+msg_002649,malem kak jangkauan antar jemput sampai mana nih,malem  kak jangkauan antar jemput sampai mana nih 🔥,lokasi,26,whatsapp,2026-09-16 00:00:00+00:00
+msg_002682,"halo kak halo, saya pelanggan baru mau kenalan dulu nih","halo kak halo, saya pelanggan baru mau kenalan dulu nih",sapaan_umum,20,chat,2026-05-09 16:10:07+00:00
+msg_002685,halo kak gratis ongkir kalau jaraknya 500 meter ya kak,Halo kak gratis ongkir kalau jaraknya 500 meter ya kak,lokasi,33,whatsapp,2026-11-17 00:00:00+00:00
+msg_002694,assalamualaikum min melayani cuci rok tebal gak ya,assalamualaikum min melayani cuci rok tebal gak ya,layanan,1,tidak diketahui,2026-11-09 15:50:36+00:00
+msg_002698,assalamualaikum min jangkauan antar jemput sampai mana ya min,assalamualaikum min jangkauan antar jemput sampai mana ya min,lokasi,26,wa,2026-01-10 17:55:16+00:00
+msg_002705,"admin mau orderin celemek satuan, minimal berapa ya min"," admin mau orderin celemek satuan, minimal berapa ya min",pemesanan,18,wa,2026-09-15 16:09:00+00:00
+msg_002706,mba cuci gorden pakai air hangat bisa nggak ya,mba cuci gorden pakai air hangat bisa nggak ya,layanan,29,tidak diketahui,2026-09-09 08:30:00+00:00
+msg_002735,selamat pagi kak ini kenapa baju saya jadi mengkerut ya,selamat pagi kak ini kenapa baju saya jadi mengkerut ya,komplain,20,wa business,2026-11-09 07:25:00+00:00
+msg_002737,sore mink tokonya dekat cinere ya min?,sore mink tokonya dekat cinere ya min?<br>,lokasi,12,wa business,2026-11-26 00:00:00+00:00
+msg_002765,bang setrikaannya ada bekas gosong ya min,Bang setrikaannya ada bekas gosong ya min ,komplain,19,wa business,2026-09-03 00:00:00+00:00
+msg_002781,mba kena ongkir lima ribu padahal rumah aku deket ya min,mba kena ongkir lima ribu padahal rumah aku deket ya min,komplain,36,chat,2026-11-19 17:51:00+00:00
+msg_002782,"mas mau pesan tas satuan, minimal brpa","mas mau pesan tas satuan, minimal brpa",pemesanan,18,chat,2026-06-09 13:48:50+00:00
+msg_002810,kak oke kak makasih banyak,kak oke kak makasih banyak,sapaan_umum,26,chat,2026-09-26 10:12:19+00:00
+msg_002820,"halo kak alamatnya jl h m tohir ya, seberang wisma agung","halo kak alamatnya jl h m tohir ya, seberang wisma agung",lokasi,32,tidak diketahui,2026-11-12 00:00:00+00:00
+msg_002858,mba tokonya dekat kalibata ya,mba tokonya dekat kalibata ya 👍,lokasi,12,whatsapp business,2026-10-10 07:46:52+00:00
+msg_002864,"bang kapan cucian saya selesai, dari jumat belum dianter ya kak","bang kapan cucian saya selesai, dari jumat belum dianter ya kak<br>",status_pesanan,16,whatsapp,2026-07-09 08:22:23+00:00
+msg_002886,"permisi kak oke sip, makasih infonya dong","permisi kak oke sip, makasih infonya dong ",sapaan_umum,11,chat,2026-10-08 00:00:00+00:00
+msg_002892,assalamualaikum admin brpa minimal order biar gratis jemput ya,"assalamualaikum admin brpa minimal order biar gratis jemput
+ya",harga,20,wa,2026-04-11 02:48:17+00:00
+msg_002893,"permisi kak yak berarti kiloan 3 hari 6rb ya, bukan yang lain ya kak","permisi  kak yak berarti kiloan 3 hari 6rb ya, bukan yang lain ya kak",harga,35,wa,2026-03-10 14:30:21+00:00
+msg_002897,sore min gratis ongkir kl jaraknya 500 meter ya, sore min gratis ongkir kl jaraknya 500 meter ya ,lokasi,33,wa,2026-11-17 00:00:00+00:00
+msg_002920,mau orderin buat tas yang 3 buah dong,mau orderin buat tas yang 3 buah dong 😭,pemesanan,34,wa,2026-10-26 08:23:00+00:00
+msg_002921,kena ongkir 5.000 padahal rumah saya deket ya min,kena ongkir 5.000 padahal rumah saya deket ya min,komplain,36,chat,2026-05-11 13:21:12+00:00
+msg_002927,"kak ada sepatu bukan punya saya, kayaknya ketuker ya kak","kak ada sepatu bukan punya saya, kayaknya ketuker ya kak",komplain,6,whatsapp,2026-10-22 00:00:00+00:00
+msg_002939,mas setrikaannya ada bekas gosong mink,Mas Setrikaannya Ada Bekas Gosong Mink,komplain,19,wa business,2026-11-21 13:30:53+00:00
+msg_002950,"berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya","berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya",harga,35,wa,2026-11-01 00:00:00+00:00
+msg_002961,assalamualaikum min kalau cuci gorden sekalian pasang berapa nih,Assalamualaikum Min Kalau Cuci Gorden Sekalian Pasang Berapa Nih,harga,24,whatsapp,2026-11-28 15:00:00+00:00
+msg_002977,hallo kak ya setrikaannya ada bekas gosong dong min,hallo  kak ya setrikaannya ada bekas gosong dong min,komplain,19,wa,2026-09-26 19:04:00+00:00
+msg_002979,"hallo kakak pingin order tas satuan, minimal berapa ya kak"," hallo kakak pingin order tas satuan, minimal berapa ya kak",pemesanan,18,chat,2026-10-15 00:02:21+00:00
+msg_002980,siang kakak batas order same day jam berapa kak,Siang Kakak Batas Order Same Day Jam Berapa Kak,jam_operasional,3,wa,2026-09-21 04:43:16+00:00
+msg_002994,ban kena ongkir lima ribu padahal rumah gw deket ya kak, ban kena ongkir lima ribu padahal rumah gw deket ya kak,komplain,36,wa,2026-09-03 00:00:00+00:00
+msg_002998,"permisi kak oke sip, makasih infonya kak..","permisi kak oke sip, makasih infonya kak..",sapaan_umum,11,whatsapp,2026-11-03 13:56:00+00:00
+msg_003023,pesanan atas nama salma pengen dijemput sekarang boleh dong min,pesanan  atas nama salma pengen dijemput sekarang boleh dong min,pemesanan,8,whatsapp business,2026-09-11 07:44:51+00:00
+msg_003033,selamat pagi kak setrikaannya ada bekas gosong,Selamat pagi kak setrikaannya ada bekas gosong,komplain,19,tidak diketahui,2026-09-27 11:48:11+00:00
+msg_003050,siang kak kalau cuci gorden sekalian pasang berapa kak, siang kak kalau cuci gorden sekalian pasang berapa kak,harga,24,wa,2026-11-23 19:31:46+00:00
+msg_003061,"berarti same day 12rb ya, bokan yan lain kak ya","berarti same day 12rb ya, bokan yan lain kak ya 💚",harga,35,whatsapp business,2026-09-02 08:47:00+00:00
+msg_003075,"mas mau booking sajadah satuan, minimal berapa","mas mau booking sajadah satuan, minimal berapa",pemesanan,18,whatsapp,2026-09-11 09:40:51+00:00
+msg_003086,"hallo kak berarti cuci setrika 2 hari 7rb ya, bukan yang lain dong","hallo kak berarti cuci setrika 2 hari 7rb ya, bukan yang lain dong",harga,35,wa,2026-02-11 11:20:17+00:00
+msg_003099,malem kakak ada layanan khusus buat boneka putih gk ya,  malem kakak ada layanan khusus buat boneka putih gk ya,layanan,30,whatsapp,2026-11-15 07:54:34+00:00
+msg_003122,pagi admin pingin minta antar jemput buat celana yang 6 buah min, pagi admin pingin minta antar jemput buat celana yang 6 buah min,pemesanan,34,chat,2026-09-26 10:13:00+00:00
+msg_003123,assalamualaikum min tokonya dekat depok baru ya dong.,assalamualaikum min tokonya dekat depok baru ya dong.,lokasi,12,whatsapp business,2026-11-09 00:00:00+00:00
+msg_003131,"bang oke sip, makasih infonya ka?"," bang oke sip, makasih infonya ka?<br>",sapaan_umum,11,wa,2026-10-14 05:25:20+00:00
+msg_003154,"hallo kak saya baru komplain besoknya, masih bisa gak dong","HALLO KAK SAYA BARU KOMPLAIN BESOKNYA, MASIH BISA GAK DONG",komplain,35,chat,2026-11-19 00:00:00+00:00
+msg_003156,mbe ini kenapa boneka saya jadi mengkerut ya mimin,MBE INI KENAPA BONEKA SAYA JADI MENGKERUT YA MIMIN,komplain,20,chat,2026-09-11 05:24:51+00:00
+msg_003190,"assalamualaikum mimin oke sip, makasih infonya kak ya","assalamualaikum mimin oke sip, makasih infonya kak ya 😅 ",sapaan_umum,11,wa,2026-11-25 06:18:49+00:00
+msg_003201,detergennya aman buat baju bayi gak ya min,detergennya aman buat baju bayi gak ya min,layanan,5,wa,2026-06-09 06:02:11+00:00
+msg_003246,order same day buat jeans masih keburu gak ya,Order Same Day Buat Jeans Masih Keburu Gak Ya,pemesanan,13,whatsapp,2026-11-22 00:00:00+00:00
+msg_003270,siang kak cuci baju pakai air hangat bisa ngga min,Siang kak cuci baju pakai air hangat bisa ngga min,layanan,29,whatsapp,2026-11-11 00:00:00+00:00
+msg_003273,melayani cuci selimut tebal gak ya,melayani cuci selimut tebal gak ya,layanan,1,wa,2026-10-15 00:00:00+00:00
+msg_003281,mas kalau cuci gorden sekalian pasang berapa min?, mas kalau cuci gorden sekalian pasang berapa min?,harga,24,whatsapp,2026-11-10 00:00:00+00:00
+msg_003285,berapa ya minimal order biar gratis jemput nih,berapa ya minimal order biar gratis jemput nih,harga,20,tidak diketahui,2026-10-26 11:26:53+00:00
+msg_003315,kakak detergennya aman buat baju bayi gak ya,kakak detergennya aman buat baju bayi gak ya,layanan,5,whatsapp,2026-01-09 14:43:32+00:00
+msg_003321,ada laianan khusus buat jeans putih gak min?, ada laianan khusus buat jeans putih gak min?,layanan,30,whatsapp,2026-09-27 19:55:33+00:00
+msg_003322,"mas aku baru komplain besoknya, masih boleh nggak kak","mas aku baru komplain besoknya, masih boleh nggak kak",komplain,35,chat,2026-09-09 12:07:34+00:00
+msg_003344,melayani cuci jas tebal gk ya dong,melayani  cuci jas tebal gk ya dong  😭,layanan,1,whatsapp,2026-06-11 19:55:59+00:00
+msg_003353,malem kk ya ada layanan khusus buat gorden putih gak kak,malem kk ya ada layanan khusus buat gorden putih gak kak,layanan,30,chat,2026-09-03 08:57:00+00:00
+msg_003365,halo min kena ongkir 5 ribu padahal rumah saya deket ya min,halo min kena ongkir 5 ribu padahal rumah saya deket ya min 🙏🏻 ,komplain,36,wa,2026-09-28 07:08:00+00:00
+msg_003366,permisi kakk setrikaannya ada bekas gosong ya min,Permisi Kakk Setrikaannya Ada Bekas Gosong Ya Min,komplain,19,wa,2026-03-09 09:48:50+00:00
+msg_003384,assalamualaikum mimin oke ka makasih banyak ya.,assalamualaikum mimin oke ka makasih banyak ya.,sapaan_umum,26,wa,2026-10-01 10:40:00+00:00
+msg_003386,permisi kak melayani cuci sarung tebal gak ya,permisi kak melayani cuci sarung tebal gak ya,layanan,1,tidak diketahui,2026-11-18 11:41:00+00:00
+msg_003404,"cucian gue telat dianter, padahal ambil express ya min","Cucian   Gue Telat Dianter, Padahal Ambil Express Ya Min",komplain,4,whatsapp,2026-11-20 08:55:00+00:00
+msg_003440,bang berapa minimal order biar gratis pickup dong min,Bang Berapa Minimal Order Biar Gratis Pickup Dong Min,harga,20,whatsapp business,2026-11-13 10:23:10+00:00
+msg_003472,halo min kl saya datang jam 13.00 masih dilayani gak dong, halo  min kl saya datang jam 13.00 masih dilayani gak dong 👍,jam_operasional,11,chat,2026-11-17 00:45:12+00:00
+msg_003514,mba jangkauan antar jemput sampai mana ya,  Mba jangkauan antar jemput sampai mana ya,lokasi,26,chat,2026-09-15 00:00:00+00:00
+msg_003539,gratis ongkir kalau jaraknya 500m ya kak?,gratis ongkir kalau jaraknya 500m ya kak? 😊,lokasi,33,wa,2026-07-09 07:35:47+00:00
+msg_003542,malem kakak detergennya aman buat baju-baju bayi gak ya,Malem kakak detergennya aman buat baju-baju bayi gak ya<br>,layanan,5,whatsapp business,2026-11-19 00:00:00+00:00
+msg_003548,hallo kakk mau order buat seragam kerja yang 8 buah,Hallo kakk mau order buat seragam kerja yang 8 buah,pemesanan,34,wa business,2026-10-01 00:00:00+00:00
+msg_003578,malem kak kena ongkir 5rb padahal rumah aq deket nih,"  MALEM KAK KENA ONGKIR 5RB PADAHAL RUMAH AQ DEKET
+NIH",komplain,36,chat,2026-09-17 14:12:51+00:00
+msg_003596,mba detergennya aman buat baju bayi gak kak, mba detergennya aman buat baju bayi gak kak,layanan,5,whatsapp business,2026-11-05 00:00:00+00:00
+msg_003610,order same day buat bedcover masih keburu gak ka, order same day buat bedcover masih keburu gak ka,pemesanan,13,wa,2026-09-19 02:55:51+00:00
+msg_003614,sieng kak detergennya aman buat pakaian bayi gak ya kak,sieng kak detergennya aman buat pakaian bayi gak ya kak,layanan,5,wa,2026-09-20 13:33:08+00:00
+msg_003624,"halo, saya pelanggan baru mau kenalan dulu ya","halo, saya pelanggan baru mau kenalan dulu ya<br>",sapaan_umum,20,whatsapp,2026-09-15 00:00:00+00:00
+msg_003626,assalamualaikum mimin cucian sarung saya sudah masuk proses setrika belum kak ya,Assalamualaikum mimin cucian sarung saya sudah masuk proses setrika belum kak ya,status_pesanan,13,whatsapp,2026-09-17 14:18:58+00:00
+msg_003634,halo kak cucian boneka saya sudah masuk proses setrika belom ya kak,halo kak cucian boneka saya sudah masuk proses setrika belom ya kak  😊,status_pesanan,13,whatsapp,2026-09-06 00:00:00+00:00
+msg_003646,"siang kkak alamatnya jl h m tohir ya, seberang wisma agung ya kak"," siang kkak alamatnya jl h m tohir ya, seberang wisma agung ya kak",lokasi,32,tidak diketahui,2026-06-09 20:29:49+00:00
+msg_003648,mas detergennya aman buat baju bayi gak ya,mas detergennya aman buat baju bayi gak ya,layanan,5,wa,2026-10-23 11:25:55+00:00
+msg_003653,permisi kak berapa minimal order biar gratis jemput kak,permisi kak berapa minimal order biar gratis jemput kak 🙏,harga,20,tidak diketahui,2026-09-24 00:08:13+00:00
+msg_003654,malem kk jangkauan antar jemput sampai mana kak? !, Ma​lem kk jangkauan antar jemput sampai mana kak?<br>!,lokasi,26,whatsapp,2026-10-10 12:31:06+00:00
+msg_003660,assalamualaikum min pesanan atas nama yusuf mau dijemput sekarang bisa ya ka,assalamualaikum min pesanan atas nama yusuf mau dijemput sekarang bisa ya ka,pemesanan,8,chat,2026-11-13 10:06:53+00:00
+msg_003672,"pagi min halo, saya pelanggan baru mau kenalan dulu min"," pagi min halo, saya pelanggan baru mau kenalan dulu min<br>",sapaan_umum,20,whatsapp,2026-09-25 18:04:48+00:00
+msg_003676,"pagi min cucian sy telat dianter, padahal ambil express ya min","PAGI MIN CUCIAN SY TELAT DIANTER, PADAHAL AMBIL EXPRESS YA MIN",komplain,4,wa,2026-10-21 14:45:44+00:00
+msg_003679,"hallo kak halo, saya pelanggan baru mau kenalan dulu nih"," hallo kak halo, saya pelanggan baru mau kenalan dulu nih<br>",sapaan_umum,20,wa,2026-09-10 07:49:27+00:00
+msg_003682,"permisi min saya baru komplain besoknya, masih bisa gak min??","permisi min saya baru komplain besoknya, masih bisa gak min??",komplain,35,chat,2026-11-14 00:00:00+00:00
+msg_003691,"permisi min mau pesen buat rabu malam, slotnya masih ada kk"," permisi min mau pesen buat rabu malam, slotnya masih ada kk",pemesanan,20,whatsapp business,2026-09-06 18:21:00+00:00
+msg_003704,malem kak brpa minimal order biar gratis jemput ya min,malem  kak brpa minimal order biar gratis jemput ya min,harga,20,whatsapp,2026-09-27 03:56:27+00:00
+msg_003731,"malem kak berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya"," Malem Kak Berarti Cuci Setrika 1 Hari 9Rb Ya, Bukan Yang Lain Ya",harga,35,whatsapp,2026-02-11 06:52:01+00:00
+msg_003735,jangkauan antar jemput sampai mana nih,Jangkauan Antar Jemput Sampai Mana Nih ,lokasi,26,whatsapp,2026-09-14 18:42:41+00:00
+msg_003785,min pesanan atas nama yusuf mau dijemput sekarang bisa, min pesanan atas nama yusuf mau dijemput sekarang bisa 😅,pemesanan,8,whatsapp,2026-11-10 16:07:40+00:00
+msg_003794,cuci mukena pakai air hangat bisa nggak ia,cuci mukena pakai air hangat bisa nggak ia,layanan,29,tidak diketahui,2026-10-13 19:14:53+00:00
+msg_003796,pagi min kena ongkir 5.000 padahal rumah saya deket min,Pagi min kena ongkir 5.000 padahal rumah saya deket min,komplain,36,chat,2026-09-11 00:00:00+00:00
+msg_003811,kak ada layanan khusus buat bedcover putih gak kak?, kak ada layanan khusus buat bedcover putih gak kak?,layanan,30,wa,2026-04-09 18:32:48+00:00
+msg_003851,assalamualaikum min gratis ongkir kalau jaraknya 500m ya kak?,assalamualaikum min gratis ongkir kalau jaraknya 500m ya kak?,lokasi,33,tidak diketahui,2026-09-18 02:13:09+00:00
+msg_003858,sore min order same day buat kaos masih keburu gak ya min, sore min order same day buat kaos masih keburu gak ya min,pemesanan,13,tidak diketahui,2026-09-17 12:49:00+00:00
+msg_003868,mas ini kenapa gorden saya jadi mengkerut nih,mas ini kenapa gorden saya jadi mengkerut nih,komplain,20,wa,2026-11-17 11:57:00+00:00
+msg_003883,"mba alamatnya jl h m tohir ya, seberang wisma agung nih","Mba  alamatnya jl h m tohir ya, seberang wisma agung nih",lokasi,32,wa business,2026-10-20 15:36:31+00:00
+msg_003887,"mau pesan pakaian satuan, minimal brp ya min ya","mau pesan pakaian satuan, minimal brp ya min ya",pemesanan,18,whatsapp,2026-05-11 14:14:53+00:00
+msg_003892,"permisi min alamatnya jl h m tohir ya, seberang wisma agung kak","permisi min alamatnya jl h m tohir ya, seberang wisma agung kak",lokasi,32,chat,2026-09-18 00:00:00+00:00
+msg_003900,selamat pagi kak pesanan atas nama mira mau dijemput sekarang bisa dong,"selamat pagi kak pesanan atas nama mira mau dijemput sekarang bisa
+dong",pemesanan,8,whatsapp business,2026-11-04 00:00:00+00:00
+msg_003912,selamat pagi kakk kalau sy datang jam 1 siang masih dilayani gak kak,Selamat Pagi Kakk Kalau Sy Datang Jam 1 Siang Masih Dilayani Gak Kak,jam_operasional,11,whatsapp business,2026-11-10 19:45:00+00:00
+msg_003919,"pagi mimin berarti cuci setrika 3 hari 6rb ya, bukan yang lain nih","PAGI MIMIN BERARTI CUCI SETRIKA 3 HARI 6RB YA, BUKAN YANG LAIN NIH",harga,35,wa,2026-09-09 13:45:00+00:00
+msg_003928,sore min ada layanan khusus buat gorden putih gak ya min,sore min ada layanan khusus buat gorden putih gak ya min,layanan,30,chat,2026-11-19 00:00:00+00:00
+msg_003937,selamat pagi kak cucian sarung gue sudah masuk proses setrika belum ya min,sel​amat pagi kak cucian sarung gue sudah masuk proses setrika belum ya min,status_pesanan,13,wa,2026-11-13 12:21:36+00:00
+msg_003950,"sore min kapan cucian saya selesai, dari senin belum dianter","sore min kapan cucian saya selesai, dari senin belum dianter",status_pesanan,16,wa,2026-11-24 14:00:00+00:00
+msg_003964,"kak cucian saya telat dianter, padahal ambil express nih","kak cucian saya telat dianter, padahal ambil express nih",komplain,4,tidak diketahui,2026-11-03 09:54:00+00:00
+msg_003981,sore min order same day buat sprei masih keburu nggak nih,sore min order same day buat sprei masih keburu nggak nih ✨,pemesanan,13,chat,2026-11-16 18:35:02+00:00
+msg_004017,bang order same day buat celana masih keburu gk dong min,bang order same day buat celana masih keburu gk dong min,pemesanan,13,wa,2026-10-10 12:05:00+00:00
+msg_004018,pagi admin oke kak ya makasih banyak nih,Pagi admin oke kak ya makasih banyak nih,sapaan_umum,26,wa,2026-09-28 08:28:04+00:00
+msg_004044,kak kena ongkir 5.000 padahal rumah saya deket kak?,kak kena ongkir 5.000 padahal rumah saya deket kak? 😭,komplain,36,whatsapp,2026-10-25 02:44:52+00:00
+msg_004063,halo mimin order same day buat celemek masih keburu gak dong,halo mimin order same day buat celemek masih keburu gak dong,pemesanan,13,wa business,2026-04-11 08:13:57+00:00
+msg_004082,mba mau pesen buat sepatu yang 8 buah mink,mba mau pesen buat sepatu yang 8 buah mink,pemesanan,34,wa,2026-01-09 12:16:55+00:00
+msg_004083,"mau pesen buat kamis jam 10, slotnya masih ada kak","mau pesen buat kamis jam 10, slotnya masih ada kak",pemesanan,20,whatsapp business,2026-11-14 00:00:00+00:00
+msg_004093,permisi kak berapa minimal order biar gratis jemput nih,permisi kak berapa minimal order biar gratis jemput nih <br>,harga,20,wa,2026-01-11 15:26:30+00:00
+msg_004099,"kak kapan cucian saya selesai, dari senin belum dianter nih","Kak kapan cucian saya selesai, dari senin belum dianter nih",status_pesanan,16,wa,2026-09-18 17:07:00+00:00
+msg_004115,hallo kak kl cuci gorden sekalian pasang berapa min?,"Hallo  kak kl cuci gorden sekalian pasang berapa
+min?",harga,24,wa business,2026-09-03 00:00:00+00:00
+msg_004132,"hallo kak ada baju bukan punya saya, kayaknya ketuker ya","hallo kak ada baju bukan punya saya, kayaknya ketuker ya",komplain,6,whatsapp business,2026-11-16 11:16:23+00:00
+msg_004137,min mau request pickup buat gorden yan 5 buah dong min,min mau request pickup buat gorden yan 5 buah dong min,pemesanan,34,wa,2026-09-11 00:00:00+00:00
+msg_004153,mba order same day buat jaket masih keburu nggak ya..,mba order same day buat jaket masih keburu nggak ya..,pemesanan,13,wa,2026-05-11 13:28:38+00:00
+msg_004166,bang kena ongkir lima ribu padahal rumah gw deket ya kak, bang kena ongkir lima ribu padahal rumah gw deket ya kak,komplain,36,wa,2026-09-11 08:18:03+00:00
+msg_004175,halo kak oke kak makasih banyak min?,Halo kak oke kak makasih banyak min?,sapaan_umum,26,tidak diketahui,2026-09-26 11:33:28+00:00
+msg_004180,"selamat pagi kak halo, saya pelanggan baru pengen kenalan dulu min","selamat pagi kak halo, saya pelanggan baru pengen kenalan dulu min",sapaan_umum,20,chat,2026-11-27 09:37:00+00:00
+msg_004192,kak kalao cuci gorden sekalian pasang brapa ya,kak kalao cuci gorden sekalian pasang brapa ya,harga,24,wa,2026-09-16 00:00:00+00:00
+msg_004194,batas order same day jam berapa admin?,batas order same day jam berapa admin?,jam_operasional,3,wa,2026-06-11 18:05:55+00:00
+msg_004201,kalau saya datang jam 10 masih dilayani ga min,kalau  saya datang jam 10 masih dilayani ga min 💚,jam_operasional,11,whatsapp,2026-11-25 16:47:58+00:00
+msg_004218,permisi admin ini kenapa bedcover saya jadi mengkerut dong,permisi admin ini kenapa bedcover saya jadi mengkerut dong,komplain,20,wa,2026-09-18 08:12:26+00:00
+msg_004219,"mas cucian gw telat dianter, padahal ambil express kakk"," mas cucian gw telat dianter, padahal ambil express kakk",komplain,4,whatsapp business,2026-11-20 19:26:50+00:00
+msg_004224,selamat pagi kak gratis ongkir kl jaraknya setengah kilo ya dong min,selamat pagi kak gratis ongkir kl jaraknya setengah kilo ya dong min,lokasi,33,chat,2026-11-24 06:27:11+00:00
+msg_004226,mas ada layanan khusus buat kaos putih gak min? ya, mas ada layanan khusus buat kaos putih gak min? ya,layanan,30,chat,2026-08-09 00:35:18+00:00
+msg_004236,malem kak ada layanan khusus buat sepatu putih gak kak,malem kak ada layanan khusus buat sepatu putih gak kak,layanan,30,wa,2026-06-10 11:50:20+00:00
+msg_004247,"admin oke sip, makasih infonya nih","admin oke sip, makasih infonya nih",sapaan_umum,11,wa,2026-11-17 20:28:22+00:00
+msg_004253,pagi min kalau gw datang jam 12 masih dilayani gak,pagi min kalau gw datang jam 12 masih dilayani gak<br>,jam_operasional,11,whatsapp business,2026-11-03 13:50:00+00:00
+msg_004258,cuci handuk pakai air hangat boleh gak min,cuci handuk pakai air hangat boleh gak min,layanan,29,wa,2026-09-22 00:00:00+00:00
+msg_004259,permisi min ada layanan khusus buat kemeja putih gak, permisi min ada layanan khusus buat kemeja putih gak,layanan,30,wa business,2026-11-12 14:36:00+00:00
+msg_004264,"hallo kak kapan cucian saya selesai, dari jumat belum dianter min","Hallo kak kapan cucian saya selesai, dari jumat belum dianter min",status_pesanan,16,whatsapp,2026-09-20 16:12:00+00:00
+msg_004315,berapa minimal order biar gratis jemput ya min,berapa minimal order biar gratis jemput ya min 💚,harga,20,wa business,2026-10-25 11:13:00+00:00
+msg_004322,kene ongkir lima ribu padahal rumah saya deket kak,"kene ongkir lima ribu padahal rumah saya deket
+kak",komplain,36,wa,2026-11-16 12:32:20+00:00
+msg_004343,halo admin oke kakak makasih banyak ya kak,halo admin oke kakak makasih banyak ya kak ,sapaan_umum,26,whatsapp,2026-10-24 10:20:00+00:00
+msg_004357,"hallo kak oke sip, makasih infonya dong min","hallo kak oke sip, makasih infonya dong min",sapaan_umum,11,chat,2026-10-13 11:35:00+00:00
+msg_004375,halo min pesanan atas nama eko mau dijemput sekarang bisa dong,halo min pesanan atas nama eko mau dijemput sekarang bisa dong ✨,pemesanan,8,whatsapp,2026-11-18 09:24:54+00:00
+msg_004378,mas gratis ongkir kalau jaraknya setengah kilo ya dong min,Mas  gratis ongkir kalau jaraknya setengah kilo ya dong min,lokasi,33,tidak diketahui,2026-10-05 00:00:00+00:00
+msg_004386,hallo kak oke kak makasih banyak dong min,Hallo kak oke kak makasih banyak dong min,sapaan_umum,26,wa,2026-07-09 13:05:29+00:00
+msg_004395,jangkauan antar jemput sampai mana mimin,Jangkauan Antar Jemput Sampai Mana Mimin,lokasi,26,tidak diketahui,2026-10-20 19:41:31+00:00
+msg_004397,bang kalau sy datang jam 10 masih dilayani gak nih,Bang Kalau Sy Datang Jam 10 Masih Dilayani Gak Nih,jam_operasional,11,whatsapp,2026-11-25 13:19:00+00:00
+msg_004411,siang kak gratis ongkir kalao jaraknya 500 meter ya min,siang kak gratis ongkir kalao jaraknya 500 meter ya min,lokasi,33,wa business,2026-10-26 18:35:02+00:00
+msg_004433,pagi min melayani cuci boneka tebal gak ya dong min ya,pagi min melayani cuci boneka tebal gak ya dong min ya,layanan,1,tidak diketahui,2026-09-11 07:38:53+00:00
+msg_004448,malem kak ya cuci baju bayi pakai air hangat bisa nggak,Malem kak ya cuci baju bayi pakai air hangat bisa nggak,layanan,29,tidak diketahui,2026-10-28 11:07:38+00:00
+msg_004468,"selamat pagi kak halo, saya pelanggan baru mau kenalan dulu min?","Selamat pagi kak halo, saya pelanggan baru mau kenalan dulu min?",sapaan_umum,20,whatsapp business,2026-09-15 08:26:00+00:00
+msg_004470,batas order same day jam berapa nih ya,BATAS  ORDER SAME DAY JAM BERAPA NIH YA,jam_operasional,3,tidak diketahui,2026-05-10 09:07:42+00:00
+msg_004475,min cuci bedcover pakai air hangat bisa gak ya,min cuci bedcover pakai air hangat bisa gak ya ,layanan,29,wa business,2026-11-27 03:04:04+00:00
+msg_004508,admin detergennya aman buat baju bayi gak nih,admin detergennya aman buat baju bayi gak nih,layanan,5,whatsapp business,2026-05-10 09:59:20+00:00
+msg_004509,kl gw datang jam 11 masih dilayani gk kak,Kl gw datang jam 11 masih dilayani gk kak,jam_operasional,11,whatsapp,2026-09-17 11:37:00+00:00
+msg_004511,permisi kak order same day buat gorden masih keburu gak dong admin,permisi kak order same day buat gorden masih keburu gak dong admin ,pemesanan,13,wa business,2026-09-16 00:00:00+00:00
+msg_004518,"siang kak alamatnya jl h m tohir ya, seberang wisma agung dong admin","siang kak alamatnya jl h m tohir ya, seberang wisma agung dong admin",lokasi,32,whatsapp,2026-12-10 13:58:46+00:00
+msg_004535,"permisi admin alamatnya jl h m tohir ya, seberang wisma agung nih","Permisi admin alamatnya jl h m tohir ya, seberang wisma agung nih",lokasi,32,chat,2026-06-11 15:47:55+00:00
+msg_004563,"hallo kak mau pesen buat sabtu sore, slotnya masih ada kak?","Hallo Kak Mau Pesen Buat Sabtu Sore, Slotnya Masih Ada Kak?",pemesanan,20,wa,2026-03-10 08:51:37+00:00
+msg_004576,cuci jas pakai air hangat bisa gak kak,"cuci jas pakai air hangat bisa gak
+kak  😅",layanan,29,whatsapp business,2026-10-05 00:00:00+00:00
+msg_004602,selamat pagi kak ya batas order same day jam berapa kak?,selamat pagi kak ya batas order same day jam berapa kak?,jam_operasional,3,chat,2026-10-10 00:00:00+00:00
+msg_004614,malem kak jangkauan antar jemput sampai mana min,malem kak jangkauan antar jemput sampai mana min,lokasi,26,tidak diketahui,2026-11-15 19:09:39+00:00
+msg_004636,mba melayani cuci kemeja tebal gak ya kak,mba melayani cuci kemeja tebal gak ya kak,layanan,1,tidak diketahui,2026-11-10 09:45:16+00:00
+msg_004652,"sore min saya baru komplain besoknya, masih bisa gak kak","sore min saya baru komplain besoknya, masih bisa gak kak",komplain,35,wa business,2026-09-26 20:04:00+00:00
+msg_004657,kak detergennya aman buat baju bayi gak nih ya,kak detergennya aman buat baju bayi gak nih ya,layanan,5,chat,2026-10-15 11:48:45+00:00
+msg_004661,"saya baru komplain besoknya, masih bisa nggak nih??","Saya Baru Komplain Besoknya, Masih Bisa Nggak Nih??",komplain,35,whatsapp,2026-11-18 08:53:00+00:00
+msg_004666,"hallo kak halo, saya pelanggan baru pingin kenalan dulu kak?"," Hallo Kak Halo, Saya Pelanggan Baru Pingin Kenalan Dulu Kak?",sapaan_umum,20,wa business,2026-09-28 16:43:08+00:00
+msg_004679,"sore min alamatnya jl h m tohir ya, seberang wisma agung dong min"," sore min alamatnya jl h m tohir ya, seberang wisma agung dong min",lokasi,32,chat,2026-11-12 11:54:00+00:00
+msg_004734,gratis ongkir kalao jaraknya 500m ya admin,gratis ongkir kalao jaraknya 500m ya admin,lokasi,33,whatsapp business,2026-11-19 12:02:34+00:00
+msg_004757,malem kak batas order same dai jam berapa dong mink,Malem kak batas order same dai jam berapa dong mink,jam_operasional,3,wa,2026-09-15 09:37:20+00:00
+msg_004769,pagi min jangkauan antar pickup sampai mana ya kak,"Pagi min jangkauan antar pickup sampai mana ya
+kak",lokasi,26,chat,2026-05-11 08:14:00+00:00
+msg_004777,hallo kak ada layanan khusus buat selimut putih gak ya min,Hallo kak ada layanan khusus buat selimut putih gak ya min ,layanan,30,whatsapp business,2026-09-22 20:12:33+00:00
+msg_004778,ka berapa minimal order biar gratis jempot ya,ka berapa minimal order biar gratis jempot ya,harga,20,whatsapp,2026-09-23 11:51:47+00:00
+msg_004780,halo min berapa minimal order biar gratis jemput kak,halo min berapa minimal order biar gratis jemput kak ,harga,20,tidak diketahui,2026-11-09 20:59:12+00:00
+msg_004794,"permisi ka oke sip, makasih infonya nih","permisi ka oke sip, makasih infonya nih",sapaan_umum,11,whatsapp business,2026-09-14 07:39:37+00:00
+msg_004803,bang pengen pesan buat kaos yang 12 buah ka,bang pengen pesan buat kaos yang 12 buah ka,pemesanan,34,chat,2026-09-18 00:00:00+00:00
+msg_004816,selamat pagi kak detergennya aman buat baju bayi gak ??, Se​lamat  pagi kak detergennya aman buat baju bayi gak ?? ,layanan,5,tidak diketahui,2026-11-25 16:06:00+00:00
+msg_004836,mas tokonya dekat gang musang ya min? ya,mas  tokonya dekat gang musang ya min? ya,lokasi,12,wa business,2026-11-03 00:00:00+00:00
+msg_004855,"hallo kak ya halo, saya pelanggan baru mau kenalan dulu ya kak","hallo kak ya halo, saya pelanggan baru mau kenalan dulu ya kak ",sapaan_umum,20,chat,2026-10-21 00:05:44+00:00
+msg_004859,"min batas order same day jam berapa dong min ,","  min batas order same day jam berapa dong min ,",jam_operasional,3,wa,2026-09-19 09:45:05+00:00
+msg_004870,sore min order same day buat tas masih keburu ngga dong min, sore min order same day buat tas masih keburu ngga dong min  😅,pemesanan,13,chat,2026-11-02 00:00:00+00:00
+msg_004905,hallo kak batas order same day jam berapa kak,Hallo kak batas order same day jam berapa kak 🔥,jam_operasional,3,wa,2026-09-21 14:14:00+00:00
+msg_004908,halo admin mau pesan buat rok yang 4 buah ya,"halo  admin mau pesan buat rok yang 4 buah
+ya",pemesanan,34,whatsapp business,2026-10-09 09:59:23+00:00
+msg_004910,tokonya dekat pancoran mas ya dong,Tokonya dekat pancoran mas ya dong,lokasi,12,whatsapp business,2026-10-09 08:17:34+00:00
+msg_004927,permisi kak mau minta antar jemput buat sepatu yang 2 buah," permisi kak mau minta antar jemput buat sepatu yang 2 buah
+",pemesanan,34,wa business,2026-10-04 00:00:00+00:00
+msg_004930,sore min kalau saya datang jam 3 sore masih dilayani gak ya,sore min kalau saya datang jam 3 sore masih dilayani gak ya,jam_operasional,11,wa business,2026-10-06 00:00:00+00:00
+msg_004936,"mba saya baru komplain besoknya, masih bisa gk kak","mba saya baru komplain besoknya, masih bisa gk kak",komplain,35,whatsapp,2026-04-09 08:29:27+00:00
+msg_004946,hallo kak kalau cuci gorden sekalian pasang berapa dong,hallo kak kalau cuci gorden sekalian pasang berapa dong,harga,24,wa,2026-05-10 01:30:14+00:00
+msg_004951,assalamualaikum min oke kak makasih banyak kak??,assalamualaikum  min oke kak makasih banyak kak??,sapaan_umum,26,wa business,2026-07-09 08:42:30+00:00
+msg_004955,"selamat pagi kakak alamatnya jl h m tohir ya, seberang wisma agung nih","selamat pagi kakak alamatnya jl h m tohir ya, seberang wisma agung nih",lokasi,32,whatsapp business,2026-11-21 17:28:47+00:00
+msg_005007,permisi min oke kk makasih banyak ya,permisi min oke kk makasih banyak ya,sapaan_umum,26,tidak diketahui,2026-05-10 02:56:53+00:00
+msg_005014,pagi min kalau saya datang jam siang masih dilayani gak dong,pagi min kalau saya datang jam siang masih dilayani gak dong,jam_operasional,11,wa,2026-07-11 05:49:03+00:00
+msg_005026,mba ini kenapa kemeja saya jadi mengkerut nih,mba ini kenapa kemeja saya jadi mengkerut nih,komplain,20,chat,2026-09-25 00:00:00+00:00
+msg_005046,bang order same day buat seragam kerja masih keburu gk dong,bang order same day buat seragam kerja masih keburu gk dong,pemesanan,13,chat,2026-10-24 17:59:00+00:00
+msg_005061,"assalamualaikum min berarti kiloan 3 hari 6rb ya, bukan yang lain ya kk","Assalamualaikum Min Berarti Kiloan 3 Hari 6Rb Ya, Bukan Yang Lain Ya Kk",harga,35,tidak diketahui,2026-10-13 00:00:00+00:00
+msg_005069,min brapa minimal order biar gratis jemput,Min brapa minimal order biar gratis jemput<br>,harga,20,whatsapp,2026-11-07 00:00:00+00:00
+msg_005079,mimin ini kenapa bedcover gw jadi mengkerut kak,mimin ini kenapa bedcover gw jadi mengkerut kak,komplain,20,wa,2026-10-17 00:00:00+00:00
+msg_005089,mas cuci sepatu pakai air hangat bs gk,mas​ cuci sepatu pakai air hangat bs gk 💚,layanan,29,wa business,2026-09-10 00:04:53+00:00
+msg_005093,assalamualaikum min pesanan atas nama agus mau dijemput sekarang dapet min,Assalamualaikum  min pesanan atas nama agus mau dijemput sekarang dapet min 🙏,pemesanan,8,wa,2026-10-21 00:00:00+00:00
+msg_005096,ini kenapa celana gue jadi mengerut mink, Ini kenapa celana gue jadi mengerut mink,komplain,20,whatsapp,2026-09-24 11:07:19+00:00
+msg_005120,"halo min mau pesen buat besok siang, slotnya masih ada kak","halo min mau pesen buat besok siang, slotnya masih ada kak",pemesanan,20,wa business,2026-11-21 08:21:01+00:00
+msg_005150,malem kak gratis ongkir kalau jaraknya 500m ya min, malem kak gratis ongkir kalau jaraknya 500m ya min,lokasi,33,wa,2026-10-18 10:16:00+00:00
+msg_005163,"sore mink alamatnya jl h m tohir ya, seberang wisma agung ya kak","Sore Mink Alamatnya Jl H M Tohir Ya, Seberang Wisma Agung Ya Kak",lokasi,32,wa,2026-11-28 00:00:00+00:00
+msg_005183,ka gratis ongkir kalau jaraknya setengah kilo ya min, ka gratis ongkir kalau jaraknya setengah kilo ya min,lokasi,33,whatsapp,2026-09-19 20:03:00+00:00
+msg_005234,"kapan cucian saya selesai, dari selasa belum dianter dong min","kapan cucian saya selesai, dari selasa belum dianter dong min ",status_pesanan,16,whatsapp,2026-10-21 08:13:36+00:00
+msg_005249,assalamualaikum min kena ongkir lima ribu padahal rumah saya deket ya min,assalamualaikum min kena ongkir lima ribu padahal rumah saya deket ya min,komplain,36,whatsapp business,2026-10-28 00:00:00+00:00
+msg_005250,"malem kakk cucian saya telat dianter, padahal ambil express ya","malem kakk cucian saya telat dianter, padahal ambil express ya<br>",komplain,4,whatsapp business,2026-11-20 00:00:00+00:00
+msg_005251,sore min pesanan atas nama eko mau dijemput sekarang bisa ya min, Sore Min Pesanan Atas Nama Eko Mau Dijemput Sekarang Bisa Ya Min,pemesanan,8,wa,2026-01-11 05:04:29+00:00
+msg_005277,assalamualaikum min cucian sprei saya sudah masuk proses setrika belum ya kak,assalamualaikum min cucian sprei saya sudah masuk proses setrika belum ya kak,status_pesanan,13,wa,2026-09-20 07:15:00+00:00
+msg_005291,malem kakak brapa minimal order biar gratis anter jemput kak,malem kakak brapa minimal order biar gratis anter jemput kak,harga,20,wa business,2026-09-22 13:14:09+00:00
+msg_005294,"kak berarti cuci setrika 1 hari 9rb ya, bukan yang lain nih","kak berarti cuci setrika 1 hari 9rb ya, bukan yang lain nih",harga,35,wa,2026-08-09 06:36:04+00:00
+msg_005296,permisi mimin melayani cuci celana tebal gak ya,PERMISI MIMIN MELAYANI CUCI CELANA TEBAL GAK YA,layanan,1,chat,2026-11-26 00:00:00+00:00
+msg_005306,selamat pagi kak order same day buat sepatu masih keburu ngga,selamat pagi kak order same day buat sepatu masih keburu ngga,pemesanan,13,wa,2026-10-28 00:00:00+00:00
+msg_005365,oke kak makasih banyak kak,  oke kak makasih banyak kak,sapaan_umum,26,whatsapp,2026-08-11 20:11:22+00:00
+msg_005368,oke kak makasih banyak min ??,Oke kak makasih banyak min ??<br>,sapaan_umum,26,chat,2026-09-21 00:00:00+00:00
+msg_005372,min mau order buat sarung yang 4 buah dong min,Min mau order buat sarung yang 4 buah dong min ,pemesanan,34,whatsapp business,2026-07-10 15:20:26+00:00
+msg_005379,assalamualaikum min order same day buat jas masih keburu gak min?,assalamualaikum min order same day buat jas masih keburu gak min?,pemesanan,13,chat,2026-11-15 00:00:00+00:00
+msg_005385,halo min cucian sajadah saya sudah masuk proses setrika belum ya,Halo Min Cucian Sajadah Saya Sudah Masuk Proses Setrika Belum Ya,status_pesanan,13,wa,2026-09-01 00:00:00+00:00
+msg_005407,halo admin detergennya aman buat baju bayi ngga min, halo admin detergennya aman buat baju bayi ngga min,layanan,5,wa business,2026-11-26 12:21:00+00:00
+msg_005408,"mba oke sip, makasih infonya kak?","mba oke sip, makasih infonya kak? 🙏",sapaan_umum,11,wa business,2026-10-15 00:00:00+00:00
+msg_005419,mau request jemput buat rok yang 6 buah kak,mau request jemput buat rok yang 6 buah kak,pemesanan,34,whatsapp,2026-03-11 09:29:39+00:00
+msg_005436,"kakk saya baru komplain besoknya, masih bisa gak ya??","kakk saya baru komplain besoknya, masih bisa gak ya??",komplain,35,whatsapp business,2026-10-28 00:00:00+00:00
+msg_005460,permisi min kalau cuci gorden sekalian pasang brapa,permisi min kalau cuci gorden sekalian pasang brapa,harga,24,tidak diketahui,2026-09-25 14:46:07+00:00
+msg_005468,halo kak ini kenapa jaket saya jadi mengkerut dong,halo kak ini kenapa jaket saya jadi mengkerut dong,komplain,20,chat,2026-11-16 10:16:00+00:00
+msg_005478,permisi kak ini kenapa kaos saya jadi mengkerut kak,permisi kak ini kenapa kaos saya jadi mengkerut kak,komplain,20,chat,2026-07-09 17:02:21+00:00
+msg_005489,"bang halo, saya pelanggan baru mau kenalan dulu ya"," bang halo, saya pelanggan baru mau kenalan dulu ya",sapaan_umum,20,whatsapp business,2026-11-20 19:14:00+00:00
+msg_005503,"mas mau pesen buat minggu jam 13.00, slotnya masih ada kak","Mas mau pesen buat minggu jam 13.00, slotnya masih ada kak ",pemesanan,20,whatsapp,2026-09-24 03:47:57+00:00
+msg_005509,permisi kak tokonya dekat depok baru ya min,permisi kak tokonya dekat depok baru ya min,lokasi,12,wa,2026-09-11 14:34:00+00:00
+msg_005534,"halo mink alamatnya jl h m tohir ya, seberang wisma agung","halo mink alamatnya jl h m tohir ya, seberang wisma agung",lokasi,32,whatsapp,2026-09-09 12:25:00+00:00
+msg_005542,sore min cuci tas pakai air hangat bisa gk min?,sore min cuci tas pakai air hangat bisa gk min?,layanan,29,wa business,2026-10-25 07:13:55+00:00
+msg_005554,kena ongkir 5rb padahal rumah saya deket ya kak,Kena ongkir 5rb padahal rumah saya deket ya kak,komplain,36,wa,2026-10-20 16:37:50+00:00
+msg_005555,bang kalau saia datang jam malam masih dilayani gak ya min,bang kalau saia datang jam malam masih dilayani gak ya min,jam_operasional,11,whatsapp business,2026-10-17 07:27:00+00:00
+msg_005558,"pagi min berarti cuci setrika 3 hari 6rb ya, bukan yang lain kak","pagi min berarti cuci setrika 3 hari 6rb ya, bukan yang lain kak",harga,35,whatsapp business,2026-08-09 13:46:07+00:00
+msg_005586,malem kak setrikaannya ada bekas gosong dong min,malem kak setrikaannya ada bekas gosong dong min,komplain,19,whatsapp business,2026-10-26 12:40:00+00:00
+msg_005604,halo min melayani cuci boneka tebal gak ya nih!,Halo min melayani cuci boneka tebal gak ya nih!,layanan,1,whatsapp,2026-01-11 08:37:58+00:00
+msg_005613,"hallo kak kapan cucian saya selesai, dari kemarin belum dianter dong min","hallo kak kapan cucian saya selesai, dari kemarin belum dianter dong min",status_pesanan,16,wa business,2026-09-01 00:00:00+00:00
+msg_005616,kak jangkauan antar jemput sampai mana mimin?,kak jangkauan antar jemput sampai mana mimin?,lokasi,26,wa business,2026-10-15 20:22:00+00:00
+msg_005632,permisi min oke kakk makasih banyak .., permisi min oke kakk makasih banyak ..,sapaan_umum,26,whatsapp business,2026-11-09 19:29:00+00:00
+msg_005642,siang ka ada layanan khusus buat celemek putih gak dong admin,siang ka ada layanan khusus buat celemek putih gak dong admin,layanan,30,wa business,2026-03-09 10:18:48+00:00
+msg_005645,"permisi kakak ada dress bukan punya gue, kayaknya ketuker dong min","PERMISI KAKAK ADA DRESS BUKAN PUNYA GUE, KAYAKNYA KETUKER DONG MIN 😅",komplain,6,wa,2026-09-17 20:00:44+00:00
+msg_005657,cucian kemeja saya sudah masuk proses setrika blom!,Cucian  Kemeja Saya Sudah Masuk Proses Setrika Blom! 👍,status_pesanan,13,chat,2026-09-15 07:23:51+00:00
+msg_005664,"min saya baru komplain besoknya, masih bisa ga ya","min saya baru komplain besoknya, masih bisa ga ya",komplain,35,wa business,2026-11-27 05:55:28+00:00
+msg_005671,malem kak mau order buat boneka yang 12 buah ya,Malem kak mau order buat boneka yang 12 buah ya,pemesanan,34,tidak diketahui,2026-11-02 00:00:00+00:00
+msg_005691,"malem kak pingin orderin kaos satuan, minimal berapa","malem kak pingin orderin kaos satuan, minimal berapa",pemesanan,18,wa,2026-10-15 00:00:00+00:00
+msg_005728,pagi min tokonya dekat tanjung duren ya dong, pagi min tokonya dekat tanjung duren ya dong,lokasi,12,chat,2026-10-05 00:00:00+00:00
+msg_005734,kak setrikaannya ada bekas gosong ya,kak setrikaannya ada bekas gosong ya,komplain,19,wa,2026-11-17 00:00:00+00:00
+msg_005753,pagi min pesanan atas nama lia mau dijemput sekarang bisa kak ya?,pagi  min pesanan atas nama lia mau dijemput sekarang bisa kak ya? ,pemesanan,8,wa business,2026-11-16 17:34:34+00:00
+msg_005769,hallo kak detergennya aman buat baju bayi ngga ya,"Hallo  kak detergennya aman buat baju bayi ngga
+ya",layanan,5,wa,2026-04-10 11:18:16+00:00
+msg_005777,"malem kak saya baru komplain besoknya, masih bisa gak ya admin!","malem kak saya baru komplain besoknya, masih bisa gak ya admin!",komplain,35,chat,2026-11-18 05:04:34+00:00
+msg_005795,sore min gratis ongkir kalau jaraknya 500m ya min,sore min gratis ongkir kalau jaraknya 500m ya min,lokasi,33,whatsapp business,2026-09-10 08:02:29+00:00
+msg_005843,mba order same day buat jaket masih keburu g kak, mba order same day buat jaket masih keburu g kak,pemesanan,13,whatsapp,2026-09-25 00:00:00+00:00
+msg_005847,mba klo saya datang jam 10 masih dilayani gak ~,Mba klo saya datang jam 10 masih dilayani gak ~,jam_operasional,11,whatsapp,2026-10-14 11:07:00+00:00
+msg_005870,kalau saya datang jam siang masih dilayani nggak kak?,kalau saya datang jam siang masih dilayani nggak kak?,jam_operasional,11,wa,2026-10-16 11:06:38+00:00
+msg_005889,halo kak ada layanan khusus buat bedcover putih gak min,halo kak ada layanan khusus buat bedcover putih gak min,layanan,30,whatsapp,2026-10-20 10:05:26+00:00
+msg_005915,"permisi min berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya"," Permisi Min Berarti Cuci Setrika 1 Hari 9Rb Ya, Bukan Yang Lain Ya",harga,35,wa,2026-09-13 07:01:59+00:00
+msg_005942,tokonya dekat pancoran mas ya kak, tokonya dekat pancoran mas ya kak ,lokasi,12,wa,2026-09-25 00:00:00+00:00
+msg_005963,malem kak setrikaannya ada bekas gosong,Malem  Kak Setrikaannya Ada Bekas Gosong ,komplain,19,wa,2026-09-20 11:33:44+00:00
+msg_005964,"kk cucian saya telat dianter, padahal ambil express dong min","Kk cucian saya telat dianter, padahal ambil express dong min",komplain,4,chat,2026-10-20 18:29:00+00:00
+msg_005966,"oke sip, makasih infonya"," oke sip, makasih infonya",sapaan_umum,11,whatsapp,2026-09-03 12:21:00+00:00
+msg_005967,min detergennya aman buat baju bayi gak ya kak,min detergennya aman buat baju bayi gak ya kak ,layanan,5,wa,2026-09-02 00:00:00+00:00
+msg_005987,"halo kak kapan cucian aku selesai, dari selasa belum dianter min","halo kak kapan cucian aku selesai, dari selasa belum dianter min",status_pesanan,16,whatsapp,2026-10-09 00:00:00+00:00
+msg_005999,"selamat pagi kak oke sip, makasih infonya nih","selamat pagi kak oke sip, makasih infonya nih",sapaan_umum,11,whatsapp business,2026-09-20 08:32:16+00:00
+msg_006003,selamat pagi kak pengen pesen buat jaket yang 5 buah dong admin,selamat pagi kak pengen pesen buat jaket yang 5 buah dong admin<br>,pemesanan,34,chat,2026-09-23 00:00:00+00:00
+msg_006015,mba setrikaannya ada bekas gosong ya,mba​ setrikaannya ada bekas gosong ya,komplain,19,whatsapp,2026-11-12 00:00:00+00:00
+msg_006045,halo mink gratis ongkir kalau jaraknya 500m ya min,Halo mink gratis ongkir kalau jaraknya 500m ya min,lokasi,33,whatsapp,2026-10-15 19:22:00+00:00
+msg_006048,"hallo kak pingin pesen buat sabtu sore, slotnya masih ada ya kak","hallo kak pingin pesen buat sabtu sore, slotnya masih ada ya kak ",pemesanan,20,whatsapp,2026-11-09 16:49:00+00:00
+msg_006059,"mas order same day buat jas masih keburu gak kak? ,"," mas order same day buat jas masih keburu gak kak? 💚 , ",pemesanan,13,wa business,2026-06-09 01:23:27+00:00
+msg_006097,"selamat pagi kak berarti cuci setrika 3 hari 6rb ya, bukan yang lain","selamat pagi kak berarti cuci setrika 3 hari 6rb ya, bukan yang lain",harga,35,wa business,2026-09-10 18:31:00+00:00
+msg_006108,oke ka makasih banyak dong min.,oke ka makasih banyak dong min.,sapaan_umum,26,whatsapp business,2026-09-28 00:00:00+00:00
+msg_006114,setrikaannya ada bekas gosong ya, Setrikaannya Ada Bekas Gosong Ya<Br>,komplain,19,wa,2026-09-24 10:10:00+00:00
+msg_006115,hallo kak pesanan atas nama hafiz mau dijemput sekarang bisa nih,hallo kak pesanan atas nama hafiz mau dijemput sekarang bisa nih,pemesanan,8,whatsapp,2026-11-09 04:02:09+00:00
+msg_006119,malem kak cucian dress saya sudah masuk proses setrika belum ya min,malem kak cucian dress saya sudah masuk proses setrika belum ya min ,status_pesanan,13,wa,2026-09-08 10:36:00+00:00
+msg_006145,halo min setrikaannya ada bekas gosong ya min,halo min setrikaannya ada bekas gosong ya min,komplain,19,chat,2026-10-24 18:43:21+00:00
+msg_006150,"mba saya baru komplain besoknya, masih boleh gak nih","Mba Saya Baru Komplain Besoknya, Masih Boleh Gak Nih",komplain,35,whatsapp business,2026-11-17 00:00:00+00:00
+msg_006155,detergennya aman buat baju bayi gak min?, detergennya aman buat baju bayi gak min?,layanan,5,tidak diketahui,2026-10-01 00:00:00+00:00
+msg_006160,sore min cuci baju pakai air hangat bisa gak ya min,sore min cuci baju pakai air hangat bisa gak ya min,layanan,29,wa,2026-09-13 12:11:00+00:00
+msg_006177,ada layanan khusus buat sepatu putih gak ya admin,ada layanan khusus buat sepatu putih gak ya admin ,layanan,30,tidak diketahui,2026-09-27 13:06:20+00:00
+msg_006192,hallo kak ya order same day buat kaos masih keburu gk ya kak,"Hallo kak ya order same day buat kaos masih keburu gk ya kak
+👍<br>",pemesanan,13,tidak diketahui,2026-10-07 10:30:00+00:00
+msg_006204,"hallo kak mau request jemput rok satuan, minimal berapa","hallo kak mau request jemput rok satuan, minimal berapa",pemesanan,18,wa business,2026-10-17 06:12:13+00:00
+msg_006205,tokonya dekat cinere ya,Tokonya dekat cinere ya,lokasi,12,whatsapp,2026-11-18 11:46:00+00:00
+msg_006207,permisi min eda layanan khusus buat sajadah putih gak,permisi min eda layanan khusus buat sajadah putih gak ,layanan,30,wa,2026-09-15 15:08:00+00:00
+msg_006220,mba kalau cuci gorden sekalian pasang berapa kak ~,"Mba kalau cuci gorden sekalian pasang berapa kak
+~<br>",harga,24,whatsapp,2026-11-06 17:57:00+00:00
+msg_006242,"pengen minta antar jemput pakaian satuan, minimal berapa nih ya","pengen minta antar jemput pakaian satuan, minimal berapa nih ya 👍",pemesanan,18,chat,2026-11-26 13:47:18+00:00
+msg_006244,mba cuci baju pakai air hangat bisa ngga ya min, mba  cuci baju pakai air hangat bisa ngga ya min,layanan,29,wa,2026-03-09 09:47:02+00:00
+msg_006281,siang ka gratis ongkir kalau jaraknya setengah kilo ya kak ya," siang ka gratis ongkir kalau jaraknya setengah kilo ya kak ya
+",lokasi,33,wa,2026-09-19 08:43:00+00:00
+msg_006290,"mau pesen buat kamis jam 12, slotnya masih ada","mau pesen buat kamis jam 12, slotnya masih ada",pemesanan,20,whatsapp,2026-11-09 00:00:00+00:00
+msg_006300,"pagi min halo, gue pelanggan baru mau kenalan dulu ya","pagi min halo, gue pelanggan baru mau kenalan dulu ya",sapaan_umum,20,wa,2026-11-13 18:50:00+00:00
+msg_006304,mas mau minta antar anter jemput buat pakaian yang 5 buah dong min,mas mau minta antar anter jemput buat pakaian yang 5 buah dong min,pemesanan,34,whatsapp,2026-10-14 10:37:00+00:00
+msg_006322,"halo min saya baru komplain besoknya, masih bisa gak min","hal​o min saya baru komplain besoknya, masih bisa gak min",komplain,35,whatsapp,2026-10-19 08:45:00+00:00
+msg_006373,cuci bedcover pakai air hangat bisa gak,cuci bedcover pakai air hangat bisa gak ,layanan,29,whatsapp,2026-09-11 00:49:13+00:00
+msg_006375,"hallo kak kapan laundry saya selesai, dari minggu belum dianter min"," hallo kak kapan laundry saya selesai, dari minggu belum dianter min",status_pesanan,16,whatsapp business,2026-11-04 20:28:00+00:00
+msg_006424,"kak ada sepatu bukan punya saya, kayaknya ketuker","kak ada sepatu bukan punya saya, kayaknya ketuker",komplain,6,whatsapp business,2026-01-11 15:32:42+00:00
+msg_006436,bang ada layanan khusus buat jas putih gak??,bang ada layanan khusus buat jas putih gak??,layanan,30,wa,2026-04-10 05:07:31+00:00
+msg_006457,beng ada layanan khusus buat tas putih nggak nih,Beng ada layanan khusus buat tas putih nggak nih,layanan,30,whatsapp,2026-11-01 19:04:00+00:00
+msg_006467,"halo kak kapan laundry saya selesai, dari rabu belum dianter nih","halo kak kapan laundry saya selesai, dari rabu belum dianter nih
+",status_pesanan,16,tidak diketahui,2026-11-19 11:33:00+00:00
+msg_006473,permisi kak detergennya aman buat baju bayi gak min,permisi kak detergennya aman buat baju bayi gak min,layanan,5,whatsapp business,2026-11-09 09:33:00+00:00
+msg_006480,mas melayani cuci kebaya tebal gak ya kak,mas melayani cuci kebaya tebal gak ya kak,layanan,1,wa,2026-05-09 10:33:21+00:00
+msg_006485,"kak mau order kebaya satuan, minimal berapa nih"," Kak Mau Order Kebaya Satuan, Minimal Berapa Nih",pemesanan,18,tidak diketahui,2026-11-18 01:14:55+00:00
+msg_006486,hallo kak berapa minimal order biar gratis jemput min,"hallo kak berapa minimal order biar gratis jemput
+min<br>",harga,20,wa business,2026-09-18 08:25:00+00:00
+msg_006507,"halo min cucian saya telat dianter, padahal ambil express min","HALO MIN CUCIAN SAYA TELAT DIANTER, PADAHAL AMBIL EXPRESS MIN",komplain,4,wa business,2026-11-21 13:05:40+00:00
+msg_006520,mas ada layanan khusus buat boneka putih gak min,Mas ada layanan khusus buat boneka putih gak min,layanan,30,wa business,2026-09-11 09:50:55+00:00
+msg_006523,detergennya aman buat baju bayi gak, Detergennya aman buat baju bayi gak,layanan,5,wa business,2026-11-28 20:20:00+00:00
+msg_006529,"bang oke sip, makasih infonya ya kak","bang oke sip, makasih infonya ya kak",sapaan_umum,11,tidak diketahui,2026-11-26 10:33:00+00:00
+msg_006533,"mau orderin sepatu satuan, minimal berapa ya kak"," mau orderin sepatu satuan, minimal berapa ya kak 🙏",pemesanan,18,whatsapp,2026-12-10 19:52:13+00:00
+msg_006582,sore min melayani cuci sarung tebal gak ya ka?,SORE MIN MELAYANI CUCI SARUNG TEBAL GAK YA KA?,layanan,1,tidak diketahui,2026-09-13 00:00:00+00:00
+msg_006660,bang tokonya dekat pancoran mas ya nih,Bang Tokonya Dekat Pancoran Mas Ya Nih  😅,lokasi,12,chat,2026-12-11 11:04:04+00:00
+msg_006677,halo min kena ongkir lima ribu padahal rumah saya deket ya, halo min kena ongkir lima ribu padahal rumah saya deket ya ,komplain,36,whatsapp business,2026-09-08 00:00:00+00:00
+msg_006694,"hallo kak cucian aku telat dianter, padahal ambil express","HALLO KAK CUCIAN AKU TELAT DIANTER, PADAHAL AMBIL EXPRESS",komplain,4,whatsapp,2026-11-15 10:37:00+00:00
+msg_006697,"bang mau pesan karpet satuan, minimal brapa","BANG MAU PESAN KARPET SATUAN, MINIMAL BRAPA
+😊",pemesanan,18,wa business,2026-10-10 00:00:00+00:00
+msg_006703,essalamualaikum min jangkauan antar jemput sampai mana dong, essalamualaikum min jangkauan antar jemput sampai mana dong,lokasi,26,wa business,2026-11-14 00:00:00+00:00
+msg_006721,"pagi min berarti cuci setrika 2 hari 7rb ya, bukan yang lain dong","pagi min berarti cuci setrika 2 hari 7rb ya, bukan yang lain dong<br>",harga,35,whatsapp business,2026-10-11 04:34:10+00:00
+msg_006750,cuci sajadah pakai air hangat bisa gak ya mink,Cuci sajadah pakai air hangat bisa gak ya mink,layanan,29,whatsapp business,2026-09-15 00:36:32+00:00
+msg_006770,halo kak jangkauan antar jemput sampai mana nih.," Halo kak jangkauan antar jemput sampai
+mana
+nih.",lokasi,26,tidak diketahui,2026-10-06 00:00:00+00:00
+msg_006805,permisi mimin detergennya aman buat baju bayi gak nih ya, permisi mimin detergennya aman buat baju bayi gak nih ya,layanan,5,whatsapp,2026-04-10 06:23:20+00:00
+msg_006821,order same day buat kebaya masih keburu gak ya,order same day buat kebaya masih keburu gak ya,pemesanan,13,chat,2026-11-01 00:00:00+00:00
+msg_006848,siang ka melayani cuci boneka tebal gk ya dong,siang ka melayani cuci boneka tebal gk ya dong ,layanan,1,chat,2026-09-22 00:00:00+00:00
+msg_006854,"halo kak kapan cucian saya selesai, dari sabtu belum dianter ya kak"," halo kak kapan cucian saya selesai, dari sabtu belum dianter ya kak",status_pesanan,16,whatsapp,2026-09-15 16:28:07+00:00
+msg_006872,jangkauan antar jemput sampai mana min?,jangkauan antar jemput sampai mana min?,lokasi,26,whatsapp,2026-10-03 17:40:00+00:00
+msg_006891,kak melayani cuci jeans tebal ga ya nih, kak melayani cuci jeans tebal ga ya nih,layanan,1,whatsapp,2026-07-09 10:40:06+00:00
+msg_006908,min ini kenapa mukena saya jadi mengkerut ya min ya,Min Ini Kenapa Mukena Saya Jadi Mengkerut Ya Min Ya 👍,komplain,20,whatsapp,2026-09-21 04:54:59+00:00
+msg_006937,"malem ka kapan cucian gw selesai, dari lusa blm dianter ya kak"," malem ka kapan cucian gw selesai, dari lusa blm dianter ya kak<br>",status_pesanan,16,wa business,2026-06-09 15:12:25+00:00
+msg_006939,hallo kak melayani cuci jaket tebal gak ya dong,Hallo Kak Melayani Cuci Jaket Tebal Gak Ya Dong,layanan,1,wa,2026-09-12 00:00:00+00:00
+msg_006949,assalamualaikum min detergennya aman buat baju bayi gak ya,assalamualaikum min detergennya aman buat baju bayi gak ya,layanan,5,wa,2026-04-10 12:09:37+00:00
+msg_006956,"siang kakak mau booking kaos satuan, minimal berapa ya admin","Siang  kakak mau booking kaos satuan, minimal berapa ya admin",pemesanan,18,tidak diketahui,2026-11-08 10:33:00+00:00
+msg_006974,ada layanan khusus buat rok putih gak ya min ya,ADA LAYANAN KHUSUS BUAT ROK PUTIH GAK YA MIN YA,layanan,30,whatsapp,2026-11-09 06:56:41+00:00
+msg_006983,"siang kak mau pesan jeans satuan, minimal berapa","siang kak mau pesan jeans satuan, minimal berapa",pemesanan,18,wa business,2026-09-16 11:16:43+00:00
+msg_006989,hello kak berapa minimal order biar gratis jemput min,"hello kak berapa minimal order biar gratis jemput
+min<br>",harga,20,tidak diketahui,2026-09-26 00:29:24+00:00
+msg_007018,halo mimin cuci selimut pakai air hangat bisa gk, halo mimin cuci selimut pakai air hangat bisa gk,layanan,29,whatsapp,2026-11-03 17:42:00+00:00
+msg_007024,hallo kak batas order same day jam berapa,hallo  kak batas order same day jam berapa,jam_operasional,3,tidak diketahui,2026-04-11 10:09:07+00:00
+msg_007026,mba cucian boneka gw sudah masuk proses setrika belum ia min ya, mba cucian boneka gw sudah masuk proses setrika belum ia min ya ,status_pesanan,13,wa business,2026-09-03 10:59:00+00:00
+msg_007027,melayani coci rok tebal gak ya kak.., melayani coci rok tebal gak ya kak..,layanan,1,tidak diketahui,2026-09-24 14:30:00+00:00
+msg_007040,pesanan atas nama salsa mau dijemput now bisa ya.,pesanan atas nama salsa mau dijemput now bisa ya.,pemesanan,8,whatsapp business,2026-11-12 00:00:00+00:00
+msg_007044,permisi kak pesanan atas nama bima mau dijemput sekarang bisa nih,Permisi kak pesanan atas nama bima mau dijemput sekarang bisa nih 😭,pemesanan,8,whatsapp business,2026-10-20 12:11:23+00:00
+msg_007049,"siang kak mau booking selimut satuan, minimal berapa min","Siang Kak Mau Booking Selimut Satuan, Minimal Berapa Min",pemesanan,18,wa,2026-09-23 13:19:00+00:00
+msg_007075,"hallo kak saya baru komplain besoknya, masih bisa gak min","hallo kak saya baru komplain besoknya, masih bisa gak min",komplain,35,wa business,2026-10-24 08:55:50+00:00
+msg_007095,halo min oke kak makasih banyak ya min,halo min oke kak makasih banyak ya min,sapaan_umum,26,wa,2026-11-25 11:24:13+00:00
+msg_007125,"min halo, saya pelanggan baru pengen kenalan dulu kak?","min halo, saya pelanggan baru pengen kenalan dulu kak?",sapaan_umum,20,chat,2026-10-26 09:24:49+00:00
+msg_007145,kalau saya datang jam 10 masih dilayani gak dong min,  kalau saya datang jam 10 masih dilayani gak dong min,jam_operasional,11,wa,2026-10-15 00:24:58+00:00
+msg_007146,bang tokonya dekat kemiri muka ya,bang tokonya dekat kemiri muka ya,lokasi,12,wa,2026-08-10 10:58:30+00:00
+msg_007151,min ini kenapa baju baii saya jadi mengkerut kak,min ini kenapa baju baii saya jadi mengkerut kak,komplain,20,tidak diketahui,2026-09-21 14:12:00+00:00
+msg_007153,"sore min mau pesen buat tadi pagi jam 12, slotnya masih ada"," sore min mau pesen buat tadi pagi jam 12, slotnya masih ada",pemesanan,20,wa,2026-11-22 03:20:42+00:00
+msg_007175,permisi kak ya kalau saya datang jam 4 sore masih dilayani ngga dong min,permisi kak ya kalau saya datang jam 4 sore masih dilayani ngga dong min,jam_operasional,11,wa business,2026-09-08 10:12:00+00:00
+msg_007180,"oke sip, makasih infonya dong","oke sip, makasih infonya dong",sapaan_umum,11,wa,2026-09-14 07:26:48+00:00
+msg_007196,selamat pagi kak berapa minimal order biar gratis jemputin kak,  Selamat Pagi Kak Berapa Minimal Order Biar Gratis Jemputin Kak,harga,20,wa business,2026-10-24 11:10:18+00:00
+msg_007198,ini kenapa gorden saya jadi mengkerut ya min,ini kenapa gorden saya jadi mengkerut ya min,komplain,20,tidak diketahui,2026-09-13 07:21:53+00:00
+msg_007202,kak mau pesan buat kaos yang 12 buah ya,kak mau pesan buat kaos yang 12 buah ya,pemesanan,34,whatsapp,2026-06-09 14:42:05+00:00
+msg_007210,permisi min tokonya dekat jagakarsa ya dong min,permisi min tokonya dekat jagakarsa ya dong min,lokasi,12,whatsapp business,2026-10-13 00:00:00+00:00
+msg_007213,halo kak cuci tas pakai air hangat bisa gak ya,halo kak cuci tas pakai air hangat bisa gak ya,layanan,29,whatsapp,2026-11-01 00:00:00+00:00
+msg_007215,permisi kak ini kenapa celana saya jadi mengkerut dong min,Permisi kak ini kenapa celana saya jadi mengkerut dong min,komplain,20,whatsapp business,2026-10-22 10:45:00+00:00
+msg_007220,pagi admin kalau saya datang jam pagi masih dilayani gak dong min,pagi admin kalau saya datang jam pagi masih dilayani gak dong min,jam_operasional,11,whatsapp business,2026-11-19 00:00:00+00:00
+msg_007239,halo kak setrikaannya ada bekas gosong kak?, Halo Kak Setrikaannya Ada Bekas Gosong Kak?,komplain,19,wa,2026-10-15 12:15:03+00:00
+msg_007242,"min oke sip, makasih infonya nih"," min oke sip, makasih infonya nih<br>",sapaan_umum,11,wa business,2026-07-11 16:16:28+00:00
+msg_007244,bang kalao aku datang jam 10 masih dilayani gak dong!,bang kalao aku datang jam 10 masih dilayani gak dong!,jam_operasional,11,wa,2026-11-11 19:51:15+00:00
+msg_007255,permisi min pesanan atas nama zaki mau dijemput sekarang bisa min?,Permisi  min pesanan atas nama zaki mau dijemput sekarang bisa min?,pemesanan,8,tidak diketahui,2026-08-09 07:41:53+00:00
+msg_007256,"permisi kak mau order tas satuan, minimal brpa dong ~","permisi kak mau order tas satuan, minimal brpa dong ~",pemesanan,18,whatsapp,2026-11-05 00:00:00+00:00
+msg_007292,bang cuci jaket pakai air hangat bisa gak,bang  cuci jaket pakai air hangat bisa gak,layanan,29,whatsapp,2026-10-21 00:00:00+00:00
+msg_007325,"kk berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya","kk berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya 🥺",harga,35,tidak diketahui,2026-04-09 13:06:39+00:00
+msg_007329,"berarti same day 12rb ya, bokan yang lain kak ya","Berarti  Same Day 12Rb Ya, Bokan Yang Lain Kak Ya 💚  😭",harga,35,chat,2026-10-01 14:36:00+00:00
+msg_007331,"bang pengen order jaket satuan, minimal berapa nih"," bang pengen order jaket satuan, minimal berapa nih 😊",pemesanan,18,wa business,2026-10-21 15:08:05+00:00
+msg_007342,"permisi kak alamatnya jl h m tohir ya, seberang wisma agung kak? ..","Permisi kak alamatnya jl h m tohir ya, seberang wisma agung kak? ..",lokasi,32,wa,2026-09-20 09:08:00+00:00
+msg_007362,"pagi min tokonya dekat pondok cina ya ,","Pagi min tokonya dekat pondok cina ya ,",lokasi,12,wa,2026-10-05 14:03:00+00:00
+msg_007375,"assalamualaikum min pingin pesen buat kamis jam 11, slotnya masih ada ya","Assalamualaikum min pingin pesen buat kamis jam 11, slotnya masih ada ya ",pemesanan,20,whatsapp,2026-01-10 05:07:40+00:00
+msg_007388,"min kapan cucian saya selesai, dari kamis blm dianter kak ya","min kapan cucian saya selesai, dari kamis blm dianter kak ya",status_pesanan,16,whatsapp,2026-10-06 00:00:00+00:00
+msg_007397,min gratis ongkir kalau jaraknya setengah kilo ya,min gratis ongkir kalau jaraknya setengah kilo ya<br>,lokasi,33,wa business,2026-10-10 10:31:57+00:00
+msg_007401,assalamualaikum admin cuci jaket pakai air hangat bisa gak kak.,assalamualaikum admin cuci jaket pakai air hangat bisa gak kak.,layanan,29,whatsapp,2026-10-14 10:30:15+00:00
+msg_007403,"selamat pagi kakak saya baru komplain besoknya, masih bisa gak dong","selamat pagi kakak saya baru komplain besoknya, masih bisa gak dong",komplain,35,whatsapp,2026-10-09 20:18:00+00:00
+msg_007438,gratis ongkir klo jaraknya 500 meter ya, gratis ongkir klo jaraknya 500 meter ya,lokasi,33,chat,2026-10-27 00:00:00+00:00
+msg_007453,"ada celemek bukan punya saya, kayaknya ketuker min","ada celemek bukan punya saya, kayaknya ketuker min",komplain,6,tidak diketahui,2026-09-25 02:50:47+00:00
+msg_007488,"hallo kak gue baru komplain besoknya, masih bisa gak nih","hallo kak gue baru komplain besoknya, masih bisa gak nih",komplain,35,wa business,2026-11-11 09:26:45+00:00
+msg_007505,siang kak ya kena ongkir 5rb padahal rumah saya deket kak?,  siang kak ya kena ongkir 5rb padahal rumah saya deket kak?,komplain,36,whatsapp,2026-09-24 19:30:34+00:00
+msg_007507,selamat pagi kak kena ongkir 5rb padahal rumah saya deket min,selamat  pagi kak kena ongkir 5rb padahal rumah saya deket min ,komplain,36,whatsapp business,2026-09-10 12:52:58+00:00
+msg_007515,"assalamualaikum min halo, aku pelanggan baru mau kenalan dulu kakak","assalamualaikum min halo, aku pelanggan baru mau kenalan dulu kakak",sapaan_umum,20,whatsapp,2026-09-17 04:57:17+00:00
+msg_007525,hallo kak ini kenapa jeans saya jadi mengkerut dong min,hallo kak ini kenapa jeans saya jadi mengkerut dong min <br>,komplain,20,whatsapp,2026-12-11 12:16:37+00:00
+msg_007564,"bang halo, saya pelanggan baru pingin kenalan dulu ya min"," Bang Halo, Saya Pelanggan Baru Pingin Kenalan Dulu Ya Min",sapaan_umum,20,chat,2026-09-05 16:01:00+00:00
+msg_007576,permisi kak pesanan atas nama ilham pengen dijemput sekarang bsa min?, permisi kak pesanan atas nama ilham pengen dijemput sekarang bsa min?,pemesanan,8,whatsapp business,2026-10-14 07:09:41+00:00
+msg_007596,"halo min berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya min","halo min berarti cuci setrika 1 hari 9rb ya, bukan yang lain ya min",harga,35,chat,2026-11-21 00:00:00+00:00
+msg_007636,permisi kak ada layanan khusus buat celana putih nggak kak,permisi kak ada layanan khusus buat celana putih nggak kak,layanan,30,wa business,2026-09-05 19:54:00+00:00
+msg_007700,kena ongkir 5rb padahal rumah gw deket dong ~,Kena Ongkir 5Rb Padahal Rumah Gw Deket Dong ~,komplain,36,chat,2026-09-09 05:39:01+00:00
+msg_007745,sore min detergennya aman buat baju bayi gak min,sore min detergennya aman buat baju bayi gak min<br>,layanan,5,whatsapp business,2026-09-13 00:00:00+00:00
+msg_007747,sore min gratis ongkir klo jaraknya 500m ya min,"sore min gratis ongkir klo jaraknya 500m ya
+min",lokasi,33,whatsapp,2026-10-16 00:00:00+00:00
+msg_007753,min kalau saya datang jam 1 siang masih dilayani gak ya min,min kalau saya datang jam 1 siang masih dilayani gak ya min,jam_operasional,11,chat,2026-09-15 20:17:00+00:00
+msg_007804,malem kak detergennya aman buat baju bayi gak kak?.,malem kak detergennya aman buat baju bayi gak kak?.,layanan,5,wa,2026-11-19 00:00:00+00:00
+msg_007811,kalau saya datang jam 3 sore masih dilayani gak ya,KALAU SAYA DATANG JAM 3 SORE MASIH DILAYANI GAK YA 🥺,jam_operasional,11,wa,2026-11-26 00:00:00+00:00
+msg_007829,tokonya dekat cinere ya kakak,tokonya  dekat cinere ya kakak,lokasi,12,wa,2026-02-11 10:06:01+00:00
+msg_007852,sore min pesanan atas nama shinta mau dijemput sekarang bisa dong ~,sore min pesanan atas nama shinta mau dijemput sekarang bisa dong ~,pemesanan,8,wa,2026-09-18 12:21:14+00:00
+msg_007885,kalau saya datang jam 13.00 masih dilayani gak,Kalau saya datang jam 13.00 masih dilayani gak,jam_operasional,11,whatsapp,2026-11-24 14:22:00+00:00
+msg_007887,kalau cuci gorden sekalian pasang berapa dong, KALAU CUCI GORDEN SEKALIAN PASANG BERAPA DONG,harga,24,whatsapp,2026-11-16 10:38:51+00:00
+msg_007896,"permisi mimin berarti kiloan 3 hari 6rb ya, bukan yang lain dong min","permisi  mimin berarti kiloan 3 hari 6rb ya, bukan yang lain dong min",harga,35,whatsapp business,2026-11-27 00:00:00+00:00
+msg_007899,hallo kak kena ongkir 5rb padahal rumah saya deket ya,hallo kak kena ongkir 5rb padahal rumah saya deket ya,komplain,36,whatsapp,2026-09-23 09:13:14+00:00
+msg_007934,assalamualaikum mink gratis ongkir kalau jaraknya 500m ya dong,assalamualaikum mink gratis ongkir kalau jaraknya 500m ya dong,lokasi,33,wa business,2026-06-09 12:47:06+00:00
+msg_007951,pagi min batas order same day jam brapa kak,  pagi min batas order same day jam brapa kak,jam_operasional,3,tidak diketahui,2026-09-19 00:00:00+00:00
+msg_007952,bang cuci karpet pakai air hangat boleh gak dong, bang cuci karpet pakai air hangat boleh gak dong ,layanan,29,whatsapp,2026-12-11 10:18:31+00:00
+msg_007968,bang klo cuci gorden sekalian pasang berapa ka, Bang Klo Cuci Gorden Sekalian Pasang Berapa Ka ,harga,24,tidak diketahui,2026-09-15 20:19:15+00:00
+msg_008055,bang gratis ongkir klo jaraknya 500m ya,bang  gratis ongkir klo jaraknya 500m ya,lokasi,33,wa,2026-03-10 17:47:13+00:00
+msg_008067,siang kak brp minimal order biar gratis jemputin dong min," siang kak brp minimal order biar gratis jemputin dong
+min",harga,20,wa,2026-10-11 19:00:49+00:00
+msg_008071,malem kak melayani cuci kebaya tebal gak ya,malem  kak melayani cuci kebaya tebal gak ya 👍,layanan,1,tidak diketahui,2026-10-13 00:00:00+00:00
+msg_008072,"pagi min alamatnya jl h m tohir ya, seberang wisma agung kak?","Pagi Min Alamatnya Jl H M Tohir Ya, Seberang Wisma Agung Kak?",lokasi,32,whatsapp,2026-09-22 04:19:22+00:00
+msg_008096,"bang berarti kiloan 2 hari 7rb ya, bukan yang lain kakk?","bang berarti kiloan 2 hari 7rb ya, bukan yang lain kakk? ",harga,35,whatsapp,2026-09-27 00:00:00+00:00
+msg_008112,"hallo kak ya cucian saya telat dianter, padahal ambil express dong min","hallo kak ya cucian saya telat dianter, padahal ambil express dong min",komplain,4,wa,2026-10-03 15:48:00+00:00
+msg_008119,mba jangkauan antar jemput sampai mana dong mimin ya,mba jangkauan antar jemput sampai mana dong mimin ya 👍,lokasi,26,chat,2026-11-20 16:20:00+00:00
+msg_008122,mba pesanan atas nama adit mau dijemput sekarang bisa nih??,mba pesanan atas nama adit mau dijemput sekarang bisa nih??,pemesanan,8,whatsapp,2026-09-20 17:07:00+00:00
+msg_008127,siang kak kalau saya datang jam 8 masih dilayani gak min,"siang kak kalau saya datang jam 8 masih dilayani gak
+min",jam_operasional,11,wa business,2026-09-08 00:00:00+00:00
+msg_008131,pagi min detergennya aman buat baju bayi gk kak?, pagi min detergennya aman buat baju bayi gk kak?,layanan,5,wa,2026-11-19 09:03:14+00:00
+msg_008154,cuci gorden pakai air hangat bs ngga dong min,cuc​i gorden pakai air hangat bs ngga dong min ,layanan,29,wa,2026-11-02 00:00:00+00:00
+msg_008182,kak cucian handuk sy sudah masuk proses setrika belum,Kak Cucian Handuk Sy Sudah Masuk Proses Setrika Belum,status_pesanan,13,chat,2026-10-05 19:55:00+00:00
+msg_008194,halo kak pesanan atas nama intan mau dijemput sekarang bisa dong min..,halo kak pesanan atas nama intan mau dijemput sekarang bisa dong min.. ✨,pemesanan,8,wa,2026-11-12 09:25:00+00:00
+msg_008207,assalamualaikum min batas order same day jam berapa,assalamualaikum min batas order same day jam berapa 🥺,jam_operasional,3,wa,2026-10-21 08:41:55+00:00
+msg_008245,selamat pagi kakk jangkauan antar jemput sampai mana dong min,selamat pagi kakk jangkauan antar jemput sampai mana dong min,lokasi,26,chat,2026-06-11 10:54:26+00:00
+msg_008252,"cucian aku sy telat dianter, padahal ambil express ya","Cucian aku sy telat dianter, padahal ambil express ya",komplain,4,wa,2026-10-07 13:58:00+00:00
+msg_008256,"assalamualaikum min saya baru komplain besoknya, masih bisa gak ya kak","assalamualaikum min saya baru komplain besoknya, masih bisa gak ya kak ",komplain,35,chat,2026-07-11 04:30:08+00:00
+msg_008274,halo kakk kena ongkir 5 ribu padahal rumah saya deket ya,Halo kakk kena ongkir 5 ribu padahal rumah saya deket ya,komplain,36,chat,2026-09-09 10:47:00+00:00
+msg_008279,"berarti cuci setrika 1 hari 9rb ya, bukan yang lain dong mimin","berarti cuci setrika 1 hari 9rb ya, bukan yang lain dong mimin",harga,35,wa,2026-11-24 08:45:00+00:00
+msg_008291,"permisi mink order same day buat celana masih keburu gak kak ,","per​misi mink order same day buat celana masih keburu gak kak ,",pemesanan,13,wa,2026-09-26 08:50:00+00:00
+msg_008293,min setrikaannya ada bekas gosong min, min setrikaannya ada bekas gosong min,komplain,19,whatsapp,2026-08-09 09:14:55+00:00
+msg_008310,mas oke kak makasih banyak,mas oke kak makasih banyak,sapaan_umum,26,wa business,2026-10-20 12:54:25+00:00
+msg_008311,selamat pagi kak mau order buat jeans yang 3 buah min,selamat pagi kak mau order buat jeans yang 3 buah min,pemesanan,34,wa business,2026-09-09 17:57:47+00:00
+msg_008324,"permisi min kapan cocian saya selesai, dari kamis blom dianter ya min"," permisi min kapan cocian saya selesai, dari kamis blom dianter ya min",status_pesanan,16,wa business,2026-09-14 00:00:00+00:00
+msg_008330,halo min batas order same day jam berapa ya kak, halo min batas order same day jam berapa ya kak,jam_operasional,3,wa,2026-09-23 00:50:14+00:00
+msg_008351,permisi min jangkauan antar jemputin sampai mana kakak,permisi min jangkauan antar jemputin sampai mana kakak,lokasi,26,whatsapp,2026-03-09 10:05:56+00:00
+msg_008363,permisi kak tokonya dekat srengseng sawah ya,permisi kak tokonya dekat srengseng sawah ya,lokasi,12,whatsapp,2026-11-24 12:08:47+00:00
+msg_008366,"pagi min mau order kaos satuan, minimal berapa","pagi min mau order kaos satuan, minimal berapa",pemesanan,18,whatsapp,2026-10-25 03:59:28+00:00
+msg_008369,"siang kak oke sip, makasih infonya min?","Siang kak oke sip, makasih infonya min? ✨",sapaan_umum,11,whatsapp,2026-09-04 00:00:00+00:00
+msg_008374,"malem kak ya oke sip, makasih infonya dong ,","Malem Kak Ya Oke Sip, Makasih Infonya Dong ,",sapaan_umum,11,chat,2026-09-20 11:46:00+00:00
+msg_008383,selamat pagi kak oke kak makasih banyak dong,Selamat Pagi Kak Oke Kak Makasih Banyak Dong,sapaan_umum,26,chat,2026-10-11 09:11:22+00:00
+msg_008410,"hallo kak mau pesen buat besok jam 4 sore, slotnya masih ada"," hallo kak mau pesen buat besok jam 4 sore, slotnya masih ada ",pemesanan,20,whatsapp,2026-09-17 00:00:00+00:00
+msg_008425,assalamualaikum min batas order same day jam berapa kak?,assalamualaikum min batas order same day jam berapa kak?,jam_operasional,3,whatsapp business,2026-09-22 00:00:00+00:00
+msg_008442,mba setrikaannya ada bekas gosong kak?,Mba setrikaannya ada bekas gosong kak?,komplain,19,wa business,2026-10-07 00:00:00+00:00
+msg_008443,"min berarti kiloan 3 hari 6rb ya, bukan yang lain","Min berarti kiloan 3 hari 6rb ya, bukan yang lain",harga,35,wa,2026-11-28 05:30:15+00:00
+msg_008447,"mas oke sip, makasih infonya.","mas oke sip, makasih infonya.",sapaan_umum,11,chat,2026-05-11 17:55:43+00:00
+msg_008454,assalamualaikum min pesanan atas nama tiara mau dijemput sekarang bisa dong min,assalamualaikum min pesanan atas nama tiara mau dijemput sekarang bisa dong min ,pemesanan,8,wa business,2026-07-10 02:29:24+00:00
+msg_008479,permisi min melayani cuci tas tebal nggak ya,permisi min melayani cuci tas tebal nggak ya,layanan,1,wa,2026-09-11 15:56:11+00:00
+msg_008526,"halo min ada celemek bukan punya saya, kayaknya ketuker dong min ya","halo  min ada celemek bukan punya saya, kayaknya ketuker dong min ya",komplain,6,whatsapp,2026-09-10 18:02:00+00:00
+msg_008533,"selamat pagi kak saya baru komplain besoknya, masih bs gak kak"," selamat pagi kak saya baru komplain besoknya, masih bs gak kak ",komplain,35,whatsapp,2026-11-22 13:35:29+00:00
+msg_008537,"halo kakk pengen pesen buat minggu jam 9, slotnya masih ada ya","halo kakk pengen pesen buat minggu jam 9, slotnya masih ada ya",pemesanan,20,whatsapp business,2026-12-10 14:18:57+00:00
+msg_008549,"siang kakak cucian saya telat dianter, padahal ambil express ya","sia​ng kakak cucian saya telat dianter, padahal ambil express ya",komplain,4,whatsapp business,2026-09-21 13:01:04+00:00
+msg_008557,mba gratis ongkir kl jaraknya setengah kilo ya min,mba gratis ongkir kl jaraknya setengah kilo ya min,lokasi,33,whatsapp business,2026-11-11 12:57:26+00:00
+msg_008593,"kakak oke sip, makasih infonya kak?"," Kakak Oke Sip, Makasih Infonya Kak?",sapaan_umum,11,wa,2026-09-11 05:56:38+00:00
+msg_008619,mba brapa minimal order biar gratis anter jemput ya min, Mba Brapa Minimal Order Biar Gratis Anter Jemput Ya Min,harga,20,whatsapp business,2026-11-25 00:00:00+00:00
+msg_008624,halo min order same day buat celemek masih keburu gk min,halo min order same day buat celemek masih keburu gk min,pemesanan,13,whatsapp,2026-09-11 13:22:11+00:00
+msg_008639,mas tokonya dekat kos pak rt ya min.,mas tokonya dekat kos pak rt ya min.,lokasi,12,whatsapp,2026-11-13 11:44:00+00:00
+msg_008654,assalamualaikum min kena ongkir 5.000 padahal rumah saya deket ya,assalamualaikum min kena ongkir 5.000 padahal rumah saya deket ya,komplain,36,whatsapp,2026-08-09 00:32:13+00:00
+msg_008659,pagi min pesanan atas nama wulan mau dijemput sekarang bisa kakak,PAGI MIN PESANAN ATAS NAMA WULAN MAU DIJEMPUT SEKARANG BISA KAKAK ,pemesanan,8,whatsapp business,2026-05-11 15:34:39+00:00
+msg_008664,mas kena ongkir 5rb padahal rumah saya deket ya,mas kena ongkir 5rb padahal rumah saya deket ya,komplain,36,whatsapp,2026-11-23 10:54:00+00:00
+msg_008676,"malem kakak kapan cucian saya selesai, dari besok belum dianter ya","Malem  Kakak Kapan Cucian Saya Selesai, Dari Besok Belum Dianter Ya",status_pesanan,16,whatsapp,2026-10-16 13:31:26+00:00
+msg_008715,min kl saya datang jam 1 siang masih dilayani gak nih,Min kl saya datang jam 1 siang masih dilayani gak nih,jam_operasional,11,whatsapp,2026-01-11 08:09:21+00:00
+msg_008724,bang gratis ongkir kalau jaraknya 500m ya min,bang gratis ongkir kalau jaraknya 500m ya min 🥺,lokasi,33,tidak diketahui,2026-10-20 00:00:00+00:00
+msg_008725,"bang berarti kiloan 2 hari 7rb ya, bukan yang lain ya","BANG  BERARTI KILOAN 2 HARI 7RB YA, BUKAN YANG LAIN YA ",harga,35,wa business,2026-10-18 13:20:25+00:00
+msg_008733,mba batas order same day jam brp,mba batas order same day jam brp  😭,jam_operasional,3,whatsapp business,2026-09-03 20:01:00+00:00
+msg_008737,"permisi kak saya baru komplain besoknya, masih bsa gak"," permisi kak saya baru komplain besoknya, masih bsa gak",komplain,35,wa,2026-10-06 09:58:00+00:00
+msg_008743,halo kak berapa minimal order biar gratis jemput dong min, halo kak berapa minimal order biar gratis jemput dong min,harga,20,tidak diketahui,2026-11-15 08:46:00+00:00
+msg_008802,"assalamualaikum min mau minta antar jemput dress satuan, minimal berapa kak","Assalamualaikum min mau minta antar jemput dress satuan, minimal berapa kak",pemesanan,18,wa business,2026-09-12 14:26:00+00:00
+msg_008806,permisi kak order same day buat jaket masih keburu ngga ya kak,Permisi kak order same day buat jaket masih keburu ngga ya kak,pemesanan,13,chat,2026-09-26 05:06:42+00:00
+msg_008814,selamat pagi kak setrikaannya ada bekas gosong min?,selamat pagi kak setrikaannya ada bekas gosong min?,komplain,19,tidak diketahui,2026-09-16 00:00:00+00:00
+msg_008861,permisi min melayani cuci jas tebal gak ya kak,permisi min melayani cuci jas tebal gak ya kak,layanan,1,chat,2026-11-28 09:43:12+00:00
+msg_008880,"permisi ka saya baru komplain besoknya, masih boleh gak dong ya","permisi ka saya baru komplain besoknya, masih boleh gak dong ya",komplain,35,wa,2026-10-07 17:05:00+00:00
+msg_008897,halo min batas order same day jam berapa ya,halo  min batas order same day jam berapa ya,jam_operasional,3,whatsapp business,2026-11-18 11:43:00+00:00
+msg_008907,detergennya aman buat baju bayi gak dong min,detergennya  aman buat baju bayi gak dong min,layanan,5,whatsapp business,2026-11-04 00:00:00+00:00
+msg_008943,"assalamualaikum min mau pesen buat sabtu jam 1 siang, slotnya masih ada dong min","ass​alamualaikum min mau pesen buat sabtu jam 1 siang, slotnya masih ada dong min",pemesanan,20,tidak diketahui,2026-02-09 16:22:24+00:00
+msg_008951,"sore admin mau request jemput celemek satuan, minimal brp ya","Sore Admin Mau Request Jemput Celemek Satuan, Minimal Brp Ya ",pemesanan,18,wa,2026-09-11 18:15:00+00:00
+msg_008961,"oke sip, makasih infonya ya kakak ??"," oke sip, makasih infonya ya kakak ??",sapaan_umum,11,whatsapp,2026-10-15 00:00:00+00:00
+msg_008977,halo kak melayani cuci mukena tebal gk ya,halo kak melayani cuci mukena tebal gk ya ,layanan,1,whatsapp,2026-10-23 13:08:00+00:00
+msg_008979,kalau saia datang jam malam masih dilayani gak dong,Kalau  Saia Datang Jam Malam Masih Dilayani Gak Dong,jam_operasional,11,wa business,2026-10-10 19:49:45+00:00
+msg_008986,min setrikaannya ada bekas gosong,min setrikaannya ada bekas gosong,komplain,19,whatsapp business,2026-06-10 12:29:57+00:00
+msg_008996,"halo mink alamatnya jl h m tohir ya, seberang wisma agung ya!","halo mink alamatnya jl h m tohir ya, seberang wisma agung ya! 😅",lokasi,32,whatsapp,2026-04-11 15:58:25+00:00
+msg_009019,selamat pagi kak order same day buat tas masih keburu gak ya kak,selamat pagi kak order same day buat tas masih keburu gak ya kak,pemesanan,13,whatsapp,2026-10-18 00:00:00+00:00
+msg_009025,gratis ongkir kalau jaraknya 500m ya mink,gratis ongkir kalau jaraknya 500m ya mink,lokasi,33,wa,2026-09-22 00:00:00+00:00
+msg_009031,malem kakk kalau saya datang jam malam masih dilayani gk ya mink,mal​em kakk kalau saya datang jam malam masih dilayani gk ya mink,jam_operasional,11,wa,2026-11-18 18:00:00+00:00
+msg_009037,pagi min cuci dress pakai air hangat bsa gak,pagi min cuci dress pakai air hangat bsa gak,layanan,29,wa business,2026-08-09 01:28:11+00:00
+msg_009051,halo kakk cuci dress pakai air hangat bisa gak kak?,halo  kakk cuci dress pakai air hangat bisa gak kak?,layanan,29,chat,2026-10-21 05:13:42+00:00
+msg_009058,pagi min setrikaannya ada bekas gosong kak?,pagi min setrikaannya ada bekas gosong kak? 🔥,komplain,19,wa business,2026-09-26 13:35:15+00:00
+msg_009075,hallo kak cucian sepatu saya sudah masuk proses setrika belum,hallo kak cucian sepatu saya sudah masuk proses setrika belum ,status_pesanan,13,wa,2026-10-15 00:00:00+00:00
+msg_009096,"min cucian saya telat dianter, padahal ambil express ya","min cucian saya telat dianter, padahal ambil express ya",komplain,4,wa,2026-11-07 10:36:00+00:00
+msg_009107,brp minimal order biar gratis jemput kak?,Brp minimal order biar gratis jemput kak?,harga,20,wa business,2026-09-05 00:00:00+00:00
+msg_009142,mba setrikaannya ada bekas gosong kakak, Mba Setrikaannya Ada Bekas Gosong Kakak,komplain,19,whatsapp,2026-04-10 15:24:29+00:00
+msg_009157,siang kak pesanan atas nama bayu mau dijemput sekarang bisa min,"siang kak pesanan atas nama bayu mau dijemput sekarang bisa
+min",pemesanan,8,chat,2026-11-22 13:29:34+00:00
+msg_009165,assalamualaikum min ada layanan khusus buat sarung putih gak ka?,assalamualaikum min ada layanan khusus buat sarung putih gak ka?,layanan,30,wa business,2026-09-19 20:36:34+00:00
+msg_009183,"siang kakak berarti cuci setrika 1 hari 9rb ya, bukan yang lain dong min ~"," siang kakak berarti cuci setrika 1 hari 9rb ya, bukan yang lain dong min  ~",harga,35,wa,2026-03-09 08:48:55+00:00
+msg_009192,"permisi kak cucian saya telat dianter, padahal ambil express","permisi kak cucian saya telat dianter, padahal ambil express",komplain,4,wa,2026-10-13 13:42:45+00:00
+msg_009209,batas order same day jam brp ya min, BATAS ORDER SAME DAY JAM BRP YA MIN,jam_operasional,3,wa business,2026-11-13 09:59:00+00:00
+msg_009227,"permisi kak cucian saya telat dianter, padahal ambil express admin"," permisi kak cucian saya telat dianter, padahal ambil express admin",komplain,4,tidak diketahui,2026-11-18 14:02:09+00:00
+msg_009290,"kak cucian aq telat dianter, padahal ambil express ya","Kak cucian aq telat dianter, padahal ambil express ya",komplain,4,tidak diketahui,2026-09-27 13:07:12+00:00
+msg_009300,halo kakak batas order same day jam brapa kak?,halo kakak batas order same day jam brapa kak?,jam_operasional,3,wa,2026-11-09 06:56:37+00:00
+msg_009316,"selamat pagi kak ya halo, saya pelanggan baru mau kenalan dulu min?","selamat pagi kak ya halo, saya pelanggan baru mau kenalan dulu min?",sapaan_umum,20,wa business,2026-09-03 00:00:00+00:00
+msg_009327,"permisi min halo, saya pelanggan baru mau kenalan dulu ya","permisi min halo, saya pelanggan baru mau kenalan dulu ya",sapaan_umum,20,wa business,2026-09-14 18:38:36+00:00
+msg_009332,mas kl cuci gorden sekalian pasang berapa ya,mas kl cuci gorden sekalian pasang berapa ya,harga,24,whatsapp,2026-10-22 03:23:47+00:00
+msg_009346,"bang berarti kiloan 3 hari 6rb ya, bukan yang lain dong min!"," bang berarti kiloan 3 hari 6rb ya, bukan yang lain dong min!",harga,35,chat,2026-11-19 00:00:00+00:00
+msg_009357,siang kak detergennya aman buat baju bayi gak ya kak, siang kak detergennya aman buat baju bayi gak ya kak<br>,layanan,5,whatsapp,2026-11-22 11:47:00+00:00
+msg_009358,halo min kena ongkir 5.000 padahal rumah saya deket min,halo min kena ongkir 5.000 padahal rumah saya deket min,komplain,36,wa,2026-10-19 00:00:00+00:00
+msg_009359,detergennya aman buat baju bayi gk nih ~,detergennya aman buat baju bayi gk nih ~,layanan,5,wa,2026-10-27 19:03:20+00:00
+msg_009371,"halo kak ya ada celemek bukan punya gw, kayaknya ketuker ya"," halo kak ya ada celemek bukan punya gw, kayaknya ketuker ya",komplain,6,chat,2026-10-22 19:02:00+00:00
+msg_009419,min melayani cuci kebaya tebal gk ya kakk,min melayani cuci kebaya tebal gk ya kakk,layanan,1,tidak diketahui,2026-10-16 18:23:00+00:00
+msg_009426,bang pesanan atas nama salsa mau dijemput sekarang dapet kak?,Bang pesanan atas nama salsa mau dijemput sekarang dapet kak? 🥺,pemesanan,8,tidak diketahui,2026-11-10 13:44:00+00:00
+msg_009435,siang kak pesanan atas nama bayu pengen dijemput skrng bisa min, SIANG KAK PESANAN ATAS NAMA BAYU PENGEN DIJEMPUT SKRNG BISA MIN,pemesanan,8,wa,2026-09-22 20:33:00+00:00
+msg_009436,bang brpa minimal order biar gratis pickup kak ya?,bang brpa minimal order biar gratis pickup kak ya?,harga,20,wa,2026-09-05 20:06:00+00:00
+msg_009510,selamat pagi kk order same day buat sajadah masih keburu gak ya,selamat pagi kk order same day buat sajadah masih keburu gak ya ,pemesanan,13,chat,2026-09-26 00:00:00+00:00
+msg_009534,halo min tokonya dekat srengseng sawah ya,halo min tokonya dekat srengseng sawah ya,lokasi,12,wa,2026-09-01 00:00:00+00:00
+msg_009561,mimin ada layanan khusus buat jeans putih gak min?,MIMIN ADA LAYANAN KHUSUS BUAT JEANS PUTIH GAK MIN?,layanan,30,tidak diketahui,2026-11-05 00:00:00+00:00
+msg_009612,sore min oke kak makasih banyak nih,sore min oke kak makasih banyak nih ,sapaan_umum,26,wa,2026-11-14 15:08:40+00:00
+msg_009649,"permisi kek mau booking baju satuan, minimal berapa min","permisi kek mau booking baju satuan, minimal berapa min ",pemesanan,18,tidak diketahui,2026-11-21 00:00:00+00:00
+msg_009650,"malem kak oke sip, makasih infonya kak"," malem kak oke sip, makasih infonya kak<br>",sapaan_umum,11,tidak diketahui,2026-10-01 15:48:00+00:00
+msg_009667,sore admin cucian bedcover saya sudah masuk proses setrika belum min,sore admin cucian bedcover saya sudah masuk proses setrika belum min,status_pesanan,13,chat,2026-10-16 17:01:00+00:00
+msg_009685,permisi kak melayani cuci bedcover tebal ga ya dong.., permisi kak melayani cuci bedcover tebal ga ya dong..,layanan,1,whatsapp,2026-09-09 10:57:56+00:00
+msg_009702,kak pesanan atas nama citra pingin dijemput sekarang bisa dong mimin ya,kak pesanan atas nama citra pingin dijemput sekarang bisa dong mimin ya,pemesanan,8,chat,2026-10-20 18:44:50+00:00
+msg_009715,permisi kak oke kak makasih banyak nih,"PERMISI KAK OKE KAK MAKASIH BANYAK NIH
+🙏🏻",sapaan_umum,26,wa,2026-11-22 08:05:00+00:00
+msg_009719,"permisi kakk kapan cucian gw selesai, dari kemarin belom dianter","permisi kakk kapan cucian gw selesai, dari kemarin belom dianter",status_pesanan,16,whatsapp,2026-11-16 13:11:18+00:00
+msg_009745,permisi kak gratis ongkir kalau jaraknya setengah kilo ya kak, permisi kak gratis ongkir kalau jaraknya setengah kilo ya kak,lokasi,33,wa,2026-10-21 12:34:50+00:00
+msg_009747,selamat pagi kak klo saya datang jam malam masih dilayani gak ya min, selamat pagi kak klo saya datang jam malam masih dilayani gak ya min,jam_operasional,11,whatsapp,2026-10-15 16:11:30+00:00
+msg_009828,permisi kak gratis ongkir kalo jaraknya 500m ya dong min,"permisi kak gratis ongkir kalo jaraknya 500m ya dong min
+",lokasi,33,tidak diketahui,2026-09-18 05:09:05+00:00
+msg_009840,"kak alamatnya jl h m tohir ya, seberang wisma agung dong min","kak​ alamatnya jl h m tohir ya, seberang wisma agung dong min",lokasi,32,wa business,2026-09-08 17:13:00+00:00
+msg_009856,"kak mau pesen buat kamis sore, slotnya masih ada dong min","Kak mau pesen buat kamis sore, slotnya masih ada dong
+min",pemesanan,20,whatsapp,2026-02-11 05:00:35+00:00
+msg_009868,setrikaannya ada bekas gosong,setrikaannya ada bekas gosong,komplain,19,whatsapp business,2026-11-11 12:43:00+00:00
+msg_009871,sore admin kalau saya datang jam 10 masih dilayani gak ya, sore admin kalau saya datang jam 10 masih dilayani gak ya ,jam_operasional,11,tidak diketahui,2026-03-10 19:07:16+00:00
+msg_009894,bang batas order same day jam berapa ya, bang batas order same day jam berapa ya<br>,jam_operasional,3,wa business,2026-12-10 11:42:00+00:00
+msg_009907,mba batas order same day jam berapa dong,mba batas order same day jam berapa dong,jam_operasional,3,whatsapp,2026-09-23 06:36:42+00:00
+msg_009908,"saya baru komplain besoknya, masih bs ga nih ya","Saya baru komplain besoknya, masih bs ga nih ya<br>",komplain,35,wa business,2026-11-27 17:15:39+00:00
+msg_009920,sieng kak jangkauan antar jemput sampai mana min,sieng kak jangkauan antar jemput sampai mana min ,lokasi,26,wa business,2026-10-12 13:17:00+00:00
+msg_009922,"sy baru komplain besoknya, masih bisa ngga nih","Sy Baru Komplain Besoknya, Masih Bisa Ngga Nih",komplain,35,wa,2026-10-09 15:46:00+00:00
+msg_009940,sore min setrikaannya ada bekas gosong min..,sore min setrikaannya ada bekas gosong min..,komplain,19,tidak diketahui,2026-11-16 20:04:33+00:00
+msg_009982,"alamatnya jl h m tohir ya, seberan wisma agung dong min","alamatnya jl h m tohir ya, seberan wisma agung dong min  ",lokasi,32,wa,2026-11-22 00:00:00+00:00
+msg_009999,ada layanan khusus buat baju bayi putih gak min ya,ada layanan khusus buat baju bayi putih gak min ya,layanan,30,wa business,2026-11-13 14:20:11+00:00
+msg_010002,"bang saya baru komplain besoknya, masih bisa gak ya min","Bang saya baru komplain besoknya, masih bisa gak ya min",komplain,35,whatsapp,2026-09-10 16:06:58+00:00
+msg_010016,mas pesanan atas nama eko mau dijemput sekarang bisa dong min,mas pesanan atas nama eko mau dijemput sekarang bisa dong min,pemesanan,8,chat,2026-11-17 00:00:00+00:00
+msg_010027,"mba mau pesen buat kemarin jam 1 siang, slotnya masih ada ya"," Mba mau pesen buat kemarin jam 1 siang, slotnya masih ada ya",pemesanan,20,wa business,2026-11-09 00:00:00+00:00
+msg_010034,"saya baru komplain besoknya, masih bisa gak dong admin","saya baru komplain besoknya, masih bisa gak dong admin",komplain,35,wa,2026-07-11 08:08:30+00:00
+msg_010044,sore min jangkauan antar jemput sampai mana..,Sore min jangkauan antar jemput sampai mana..,lokasi,26,chat,2026-10-16 09:34:00+00:00
+msg_010046,sore mimin setrikaannya ada bekas gosong dong min,sore mimin setrikaannya ada bekas gosong dong min,komplain,19,whatsapp,2026-09-18 10:24:45+00:00
+msg_010054,bang tokonya dekat kos pak rt ya,bang tokonya dekat kos pak rt ya,lokasi,12,whatsapp,2026-09-18 07:56:09+00:00
+msg_010077,sore min tokonya dekat beji ya kak ya,sore min tokonya dekat beji ya kak ya,lokasi,12,whatsapp,2026-10-15 11:57:52+00:00
+msg_010080,selamat pagi kakak ada layanan khusus buat sajadah putih gk dong mink,Selamat Pagi Kakak Ada Layanan Khusus Buat Sajadah Putih Gk Dong Mink,layanan,30,whatsapp,2026-11-10 08:37:08+00:00
+msg_010081,assalamualaikum min gratis ongkir kalau jaraknya 500m ya dong,Assalamualaikum min gratis ongkir kalau jaraknya 500m ya dong,lokasi,33,whatsapp,2026-11-18 12:18:36+00:00
+msg_010084,sore min kena ongkir 5 ribu padahal rumah saya deket ya min,sore min kena ongkir 5 ribu padahal rumah saya deket ya min,komplain,36,wa,2026-10-14 12:17:00+00:00
+msg_010133,"kakk halo, saya pelanggan baru mau kenalan dulu dong"," Kakk halo, saya pelanggan baru mau kenalan dulu dong ",sapaan_umum,20,wa business,2026-11-02 00:00:00+00:00
+msg_010166,mba gratis ongkir kalau jaraknya setengah kilo ya kakk,Mba gratis ongkir kalau jaraknya setengah kilo ya kakk,lokasi,33,whatsapp business,2026-09-14 00:03:47+00:00
+msg_010186,kak berapa minimal order biar gratis jemput,Kak berapa minimal order biar gratis jemput,harga,20,wa,2026-10-13 09:12:17+00:00
+msg_010187,"bang ada dress bukan punya saya, kayaknya ketuker ya kak","bang ada dress bukan punya saya, kayaknya ketuker ya kak",komplain,6,wa,2026-12-11 10:26:29+00:00
+msg_010200,"halo min kapan cucian aq selesai, dari lusa blom dianter min??","halo min kapan cucian aq selesai, dari lusa blom dianter min??",status_pesanan,16,chat,2026-10-18 11:04:08+00:00
+msg_010228,halo min pesanan atas nama lina pingin dijemput sekarang bisa min, halo min pesanan atas nama lina pingin dijemput sekarang bisa min,pemesanan,8,chat,2026-09-02 00:00:00+00:00
+msg_010232,"pagi mimin mau pesen baju-baju bayi satuan, minimal berapa","pagi mimin mau pesen baju-baju bayi satuan, minimal berapa",pemesanan,18,wa,2026-10-15 13:22:35+00:00
+msg_010240,melayani cuci celana tebal nggak ya ka, Melayani cuci celana tebal nggak ya ka 😅,layanan,1,tidak diketahui,2026-11-17 07:01:00+00:00
+msg_010246,min setrikaannya ada bekas gosong ya,min setrikaannya ada bekas gosong ya,komplain,19,wa,2026-11-23 10:06:41+00:00
+msg_010250,"bang halo, saya pelanggan baru mau kenalan dulu","bang halo, saya pelanggan baru mau kenalan dulu",sapaan_umum,20,whatsapp business,2026-09-14 07:45:33+00:00
+msg_010251,siang kakak cucian gorden saya sudah masuk proses setrika belum nih,siang kakak cucian gorden saya sudah masuk proses setrika belum nih 🔥,status_pesanan,13,wa,2026-10-17 10:15:00+00:00
+msg_010266,kakak cucian jeans saia sudah masuk proses setrika belum ya min ya, kakak cucian jeans saia sudah masuk proses setrika belum ya min ya,status_pesanan,13,whatsapp,2026-11-13 20:57:00+00:00
+msg_010274,permisi min gratis ongkir kalau jaraknya 500m ya,permisi min gratis ongkir kalau jaraknya 500m ya,lokasi,33,wa,2026-09-15 12:31:51+00:00
+msg_010278,sore min mau request jemput buat jas yang 12 buah kakk?,"sore min mau request jemput buat jas yang 12 buah
+kakk?",pemesanan,34,whatsapp business,2026-10-03 15:59:00+00:00
+msg_010299,"berarti kiloan 2 hari 7rb ya, bukan yang lain dong min","Berarti  kiloan 2 hari 7rb ya, bukan yang lain dong min",harga,35,wa,2026-11-08 00:00:00+00:00
+msg_010315,min detergennya aman buat pakaian bayi ngga ka?,min detergennya aman buat pakaian bayi ngga ka?,layanan,5,whatsapp,2026-10-15 10:00:00+00:00
+msg_010321,halo kak brapa minimal order biar gratis jemput min,Halo Kak Brapa Minimal Order Biar Gratis Jemput Min,harga,20,wa,2026-10-28 13:25:32+00:00
+msg_010323,bang ini kenapa bedcover saya jadi mengerut kak,bang ini kenapa bedcover saya jadi mengerut kak,komplain,20,chat,2026-09-22 08:02:05+00:00
+msg_010327,"halo, saya pelanggan baru mau kenalan dulu nih..","halo, saya pelanggan baru mau kenalan dulu
+nih..",sapaan_umum,20,wa,2026-10-26 17:20:00+00:00
+msg_010336,siang kak ya ini kenapa kaos aku jadi mengkerut, Sia​Ng  Kak Ya Ini Kenapa Kaos Aku Jadi Mengkerut,komplain,20,wa,2026-10-11 04:54:33+00:00
+msg_010346,"assalamualaikum min ada jas bukan punya saya, kayaknya ketuker min","assalamualaikum min ada jas bukan punya saya, kayaknya ketuker min",komplain,6,wa business,2026-07-10 08:02:52+00:00
+msg_010355,permisi kakk laundry saya dress saya sudah masuk proses setrika belum min,permisi  kakk laundry saya dress saya sudah masuk proses setrika belum min,status_pesanan,13,tidak diketahui,2026-06-09 10:05:52+00:00
+msg_010383,"malem ka saya baru komplain besoknya, masih bisa gak kak","mal​em  ka saya baru komplain besoknya, masih bisa gak
+kak",komplain,35,whatsapp,2026-11-12 00:00:00+00:00
+msg_010393,hallo kakak berapa minimal order biar gratis jemput nih,hallo kakak berapa minimal order biar gratis jemput nih,harga,20,whatsapp,2026-11-26 00:00:00+00:00
+msg_010415,malem kakak batas order same day jam berapa dong,malem kakak batas order same day jam berapa dong,jam_operasional,3,whatsapp business,2026-10-17 11:57:00+00:00
+msg_010425,batas order same day jam berapa dong min, Batas order same day jam berapa dong min,jam_operasional,3,chat,2026-10-09 18:05:00+00:00
+msg_010430,bang order same day buat sepatu masih keburu gak dong,bang  order same day buat sepatu masih keburu gak dong 🙏,pemesanan,13,tidak diketahui,2026-09-10 00:00:00+00:00
+msg_010455,hallo kak setrikaannya ada bekas gosong nih,hallo  kak setrikaannya ada bekas gosong nih,komplain,19,whatsapp business,2026-11-23 00:00:00+00:00
+msg_010479,"malem kak kapan cucianku saya selesai, dari kamis belum dianter kak?","malem kak kapan cucianku saya selesai, dari kamis belum dianter kak? 😊",status_pesanan,16,wa,2026-06-10 12:46:00+00:00
+msg_010489,"halo min cucian aku saya telat dianter, padahal ambil express dong min","halo min cucian aku saya telat dianter, padahal ambil express dong min",komplain,4,whatsapp,2026-10-24 16:45:00+00:00
+msg_010507,mau request jemput buat jeans yang 2 buah ya min,mau  request jemput buat jeans yang 2 buah ya min,pemesanan,34,whatsapp,2026-09-22 07:33:43+00:00
+msg_010520,tokonya dekat margonda ya min,Tok​onya dekat margonda ya min,lokasi,12,wa,2026-08-11 07:26:56+00:00
+msg_010526,kakak batas order same day jam berapa kak ya?,KAKAK BATAS ORDER SAME DAY JAM BERAPA KAK YA? ,jam_operasional,3,whatsapp,2026-02-09 05:25:46+00:00
+msg_010535,permisi mink kalau saya datang jam 11 masih dilayani gak,permisi mink kalau saya datang jam 11 masih dilayani gak,jam_operasional,11,chat,2026-10-26 00:00:00+00:00
+msg_010544,"pagi min saya baru komplain besoknya, masih bsa gak ya ~","pagi min saya baru komplain besoknya, masih bsa gak ya ~",komplain,35,chat,2026-09-06 12:50:00+00:00
+msg_010557,cuci baju pakai air hangat bisa gak,  Cuci baju pakai air hangat bisa gak 🙏🏻,layanan,29,whatsapp,2026-02-09 16:44:47+00:00
+msg_010634,sore min cucian celemek gue sudah masuk proses setrika belum ya min,sore min cucian celemek gue sudah masuk proses setrika belum ya min,status_pesanan,13,wa,2026-07-10 01:00:28+00:00
+msg_010671,"bang halo, saya pelanggan baru mau kenalan dulu kak","bang halo, saya pelanggan baru mau kenalan dulu kak",sapaan_umum,20,whatsapp,2026-12-09 08:27:24+00:00
+msg_010677,"hallo kak oke sip, makasih infonya"," hallo kak oke sip, makasih infonya
+",sapaan_umum,11,wa business,2026-10-17 00:51:24+00:00
+msg_010711,halo min berapa minimal order biar gratis jemput ya min,halo min berapa minimal order biar gratis jemput ya min,harga,20,chat,2026-10-08 19:16:00+00:00
+msg_010737,"kak cucian aku sy telat dianter, padahal ambil express nih","kak cucian aku sy telat dianter, padahal ambil express nih",komplain,4,tidak diketahui,2026-03-10 07:08:03+00:00
+msg_010748,"hallo kak ya kapan cucian saya selesai, dari kemarin belum dianter min?"," hallo kak ya kapan cucian saya selesai, dari kemarin belum dianter min?",status_pesanan,16,wa,2026-09-11 00:00:00+00:00
+msg_010764,mas order same day buat bedcover masih keburu nggak dong,Mas order same day buat bedcover masih keburu nggak dong,pemesanan,13,whatsapp,2026-10-13 20:35:32+00:00
+msg_010802,min batas order same day jam berapa,min batas order same day jam berapa,jam_operasional,3,wa,2026-08-11 13:35:09+00:00
+msg_010821,"min alamatnya jl h m tohir ya, seberang wisma agung","min alamatnya jl h m tohir ya, seberang wisma agung",lokasi,32,whatsapp,2026-10-05 09:28:00+00:00
+msg_010829,permisi kk order same day buat gorden masih keburu gak dong admin,permisi kk order same day buat gorden masih keburu gak dong admin ,pemesanan,13,wa business,2026-04-09 17:12:03+00:00
+msg_010839,permisi kakak tokonya dekat beji ya,permisi kakak tokonya dekat beji ya,lokasi,12,tidak diketahui,2026-10-23 04:26:45+00:00
+msg_010864,"hallo kak mau booking selimut satuan, minimal berapa ya mink"," hallo kak mau booking selimut satuan, minimal berapa ya mink",pemesanan,18,wa,2026-11-17 00:00:00+00:00
+msg_010869,"siang kak cucian saya telat dianter, padahal ambil express nih"," siang kak cucian saya telat dianter, padahal ambil express nih",komplain,4,whatsapp business,2026-06-11 08:53:03+00:00
+msg_010888,"ada bedcover bukan punya saya, kayaknya ketuker ya kak","Ada bedcover bukan punya saya, kayaknya ketuker ya kak",komplain,6,whatsapp,2026-11-28 07:59:23+00:00
+msg_010907,"pagi min halo, saya pelanggan baru mau kenalan dulu ,"," pagi min halo, saya pelanggan baru mau kenalan dulu , 👍",sapaan_umum,20,whatsapp business,2026-10-09 09:50:00+00:00
+msg_010944,berapa minimal order biar gratis jemput ya kak, berapa minimal order biar gratis jemput ya kak,harga,20,wa,2026-09-08 09:16:00+00:00
+msg_010960,"bang oke sip, makasih infonya dong ~","ban​g oke sip, makasih infonya dong ~",sapaan_umum,11,wa,2026-11-25 00:00:00+00:00
+msg_011007,pagi min melayani cuci bedcover tebal nggak ya,Pagi min melayani cuci bedcover tebal nggak ya 😭,layanan,1,tidak diketahui,2026-03-09 17:30:32+00:00
+msg_011021,"oke sip, makasih infonya kak?","oke sip, makasih infonya kak?",sapaan_umum,11,whatsapp,2026-11-22 00:00:00+00:00
+msg_011030,malem kak kalau saya datang jam 9 masih dilayani gak dong,Malem Kak Kalau Saya Datang Jam 9 Masih Dilayani Gak Dong,jam_operasional,11,whatsapp business,2026-09-19 10:58:00+00:00
+msg_011050,"bang alamatnya jl h m tohir ya, seberang wisma agung min","BANG ALAMATNYA JL H M TOHIR YA, SEBERANG WISMA AGUNG MIN",lokasi,32,wa business,2026-11-14 08:07:10+00:00
+msg_011065,"permisi kak ya kapan cucian saya selesai, dari jumat belum dianter kak","permisi  kak ya kapan cucian saya selesai, dari jumat belum dianter kak",status_pesanan,16,whatsapp business,2026-08-09 02:53:30+00:00
+msg_011076,kak gratis ongkir kalau jaraknya setengah kilo ya, kak gratis ongkir kalau jaraknya setengah kilo ya,lokasi,33,wa,2026-05-11 11:10:56+00:00
+msg_011087,"bang cucian saya telat dianter, padahal ambil express ka","bang cucian saya telat dianter, padahal ambil express ka",komplain,4,whatsapp,2026-11-17 18:41:00+00:00
+msg_011185,selamat pagi kak jangkauan antar jemput sampai mana,Selamat pagi kak jangkauan antar jemput sampai mana 🙏,lokasi,26,wa business,2026-10-08 13:57:00+00:00
+msg_011193,"halo min halo, saya pelanggan baru mau kenalan dulu dong","halo min halo, saya pelanggan baru mau kenalan dulu dong",sapaan_umum,20,whatsapp,2026-09-11 09:09:00+00:00
+msg_011194,siang kak detergennya aman buat baju-baju bayi gak kak,siang kak detergennya aman buat baju-baju bayi gak kak 🙏,layanan,5,wa,2026-09-26 17:49:00+00:00
+msg_011195,"halo min cucian aku saya telat dianter, padahal ambil express kak"," halo min cucian aku saya telat dianter, padahal ambil express kak",komplain,4,whatsapp business,2026-10-09 20:04:00+00:00
+msg_011217,permisi min detergennya aman buat pakaian bayi gak min ya,permisi min detergennya aman buat pakaian bayi gak min ya 🥺,layanan,5,wa,2026-03-10 05:16:04+00:00
+msg_011221,"malem kak ada sepatu bukan punya saya, kayaknya ketuker nih","Malem kak ada sepatu bukan punya saya, kayaknya ketuker nih 💚",komplain,6,whatsapp business,2026-04-09 08:07:15+00:00
+msg_011224,"permisi kak ada seragam kerja bukan punya saya, kayaknya ketuker dong","PERMISI KAK ADA SERAGAM KERJA BUKAN PUNYA SAYA, KAYAKNYA KETUKER DONG",komplain,6,whatsapp business,2026-03-10 10:08:39+00:00
+msg_011248,malem kak oke kak makasih banyak ya,malem kak oke kak makasih banyak ya,sapaan_umum,26,whatsapp,2026-10-14 00:00:00+00:00
+msg_011250,"halo, saya pelanggan baru mau kenalan dulu kak?","Halo, saya pelanggan baru mau kenalan dulu kak?",sapaan_umum,20,whatsapp,2026-10-21 19:52:55+00:00
+msg_011259,mas oke kak makasih banyak kak,mas oke kak makasih banyak kak,sapaan_umum,26,tidak diketahui,2026-09-11 13:24:11+00:00
+msg_011305,"saya baru komplain besoknya, masih boleh gk kak?","saya baru komplain besoknya, masih boleh gk kak?",komplain,35,chat,2026-11-21 04:56:00+00:00
+msg_011351,sore min cucian rok saya sudah masuk proses setrika belum nih,sore min cucian rok saya sudah masuk proses setrika belum nih<br>,status_pesanan,13,wa,2026-11-16 17:34:24+00:00
+msg_011367,"oke sip, makasih infonya ya min","oke sip, makasih infonya ya min",sapaan_umum,11,whatsapp business,2026-10-22 00:00:00+00:00
+msg_011396,kak gratis ongkir kalau jaraknya setengah kilo ya min?, kak gratis ongkir kalau jaraknya setengah kilo ya min?,lokasi,33,whatsapp business,2026-05-09 00:08:01+00:00
+msg_011399,setrikaannya ada bekas gosong min,setrikaannya ada bekas gosong min 💚,komplain,19,wa,2026-11-11 20:23:00+00:00
+msg_011405,"min ada baju bayi bukan punya aku, kayaknya ketuker","min ada baju bayi bukan punya aku, kayaknya
+ketuker",komplain,6,wa business,2026-09-16 14:41:26+00:00
+msg_011436,selamat pagi kak cuci sarung pakai air hangat bs nggak kak?, selamat pagi kak cuci sarung pakai air hangat bs nggak kak?,layanan,29,whatsapp business,2026-09-13 00:00:00+00:00
+msg_011461,mas order same day buat dress masih keburu gak ~,Mas order same day buat dress masih keburu gak ~,pemesanan,13,whatsapp business,2026-05-11 08:38:52+00:00
+msg_011463,"mba berarti cuci setrika 2 hari 7rb ya, bukan yang lain","  mba berarti cuci setrika 2 hari 7rb ya, bukan yang lain",harga,35,tidak diketahui,2026-11-16 06:48:33+00:00
+msg_011478,malem kak ya detergennya aman buat baju bayi gak ya kak.,malem kak ya detergennya aman buat baju bayi gak ya kak.,layanan,5,wa,2026-09-24 00:00:00+00:00
+msg_011562,pagi min cocian baju bayi saya sudah masuk proses setrika belum kak,  PAGI MIN COCIAN BAJU BAYI SAYA SUDAH MASUK PROSES SETRIKA BELUM KAK,status_pesanan,13,wa,2026-10-14 00:00:00+00:00
+msg_011563,mba cucian baju saya sudah masuk proses setrika belum kak?,mba​ cucian baju saya sudah masuk proses setrika belum kak?,status_pesanan,13,wa,2026-11-02 18:10:00+00:00
+msg_011568,mink setrikaannya ada bekas gosong ya min,mink setrikaannya ada bekas gosong ya min,komplain,19,tidak diketahui,2026-11-18 15:12:24+00:00
+msg_011575,"halo kak pingin pesen buat tadi pagi jam 10, slotnya masih ada dong min","halo kak pingin pesen buat tadi pagi jam 10, slotnya masih ada dong min",pemesanan,20,whatsapp,2026-06-09 01:18:42+00:00
+msg_011594,"hallo kak saya baru komplain besoknya, masih bisa gak nih","hallo  kak saya baru komplain besoknya, masih bisa gak nih 😊",komplain,35,whatsapp business,2026-09-09 00:00:00+00:00
+msg_011609,"siang kak ya berarti cuci setrika 2 hari 7rb ya, bukan yang lain min","siang kak ya berarti cuci setrika 2 hari 7rb ya, bukan yang lain min  👍",harga,35,whatsapp,2026-09-22 00:00:00+00:00
+msg_011610,mas ini kenapa selimut saya jadi mengkerut ya,mas ini kenapa selimut saya jadi mengkerut ya,komplain,20,tidak diketahui,2026-11-18 20:31:00+00:00
+msg_011622,"kak kapan cucian saya selesai, dari hari ini belum dianter nih","kak kapan cucian saya selesai, dari hari ini belum dianter nih",status_pesanan,16,whatsapp,2026-09-12 00:00:00+00:00
+msg_011656,permisi kak oke kak makasih banyak min,permisi kak oke kak makasih banyak min,sapaan_umum,26,tidak diketahui,2026-09-17 16:20:00+00:00
+msg_011660,mba detergennya aman buat baju bayi gak ya, mba detergennya aman buat baju bayi gak ya,layanan,5,whatsapp,2026-11-14 19:52:12+00:00
+msg_011661,"selamat pagi kak ada tas bukan punya saya, kayaknya ketuker kak?","selamat pagi kak ada tas bukan punya saya, kayaknya ketuker kak?",komplain,6,whatsapp,2026-07-09 13:21:19+00:00
+msg_011682,"min eda jas bukan punya saya, kayaknya ketuker dong min","min eda jas bukan punya saya, kayaknya ketuker dong min",komplain,6,wa business,2026-10-01 00:00:00+00:00
+msg_011683,"permisi kak ya cucian saya telat dianter, padahal ambil express nih","Permisi kak ya cucian saya telat dianter, padahal ambil express nih ",komplain,4,tidak diketahui,2026-05-09 04:08:25+00:00
+msg_011723,permisi kak jangkauan antar jemput sampai mana,permisi  kak jangkauan antar jemput sampai mana,lokasi,26,tidak diketahui,2026-11-07 16:08:00+00:00
+msg_011729,mas cuci mukena pakai air hangat bisa nggak nih,Mas cuci mukena pakai air hangat bisa nggak nih  🔥,layanan,29,wa,2026-09-16 00:00:00+00:00
+msg_011795,pesanan atas nama bima mau dijemput now bisa ya min??,pesanan atas nama bima mau dijemput now bisa ya min??,pemesanan,8,wa business,2026-09-27 08:11:00+00:00
+msg_011797,order seme day buat kebaya masih keburu gak ya min,Order Seme Day Buat Kebaya Masih Keburu Gak Ya Min<Br>,pemesanan,13,whatsapp business,2026-09-18 00:00:00+00:00
+msg_011801,jangkauan antar jemput sampai mana ya mink,Jangkauan antar jemput sampai mana ya mink ,lokasi,26,whatsapp business,2026-04-09 17:16:00+00:00
+msg_011812,"halo min alamatnya jl h m tohir ya, seberang wisma agung ya min"," Halo min alamatnya jl h m tohir ya, seberang wisma agung ya min",lokasi,32,wa business,2026-10-09 11:37:10+00:00
+msg_011864,"malem kak kapan cucianku saya selesai, dari kamis belum dianter","malem kak kapan cucianku saya selesai, dari kamis belum dianter",status_pesanan,16,chat,2026-09-08 00:00:00+00:00
+msg_011891,pagi min batas order same day jam berapa ya kak, pagi min batas order same day jam berapa ya kak,jam_operasional,3,whatsapp,2026-09-07 15:35:00+00:00
+msg_011907,malem kak ya gratis ongkir kalo jaraknya 500m ya kak,malem kak ya gratis ongkir kalo jaraknya 500m ya kak,lokasi,33,wa,2026-06-11 06:30:36+00:00
+msg_011910,siang kakak jangkauan antar jemput sampai mana ya min,siang kakak jangkauan antar jemput sampai mana ya min,lokasi,26,wa business,2026-10-11 07:23:57+00:00
+msg_011958,"permisi mimin halo, saya pelanggan baru mau kenalan dulu ya kakak","permisi  mimin halo, saya pelanggan baru mau kenalan dulu ya kakak",sapaan_umum,20,wa,2026-09-05 17:41:00+00:00
+msg_011990,mba kena ongkir lima ribu padahal rumah saya deket,Mba kena ongkir lima ribu padahal rumah saya deket,komplain,36,wa,2026-10-16 09:50:27+00:00
+msg_011991,permisi min brapa minimal order biar gratis anter jemput min ya,permisi min brapa minimal order biar gratis anter jemput min ya,harga,20,whatsapp business,2026-11-18 10:15:00+00:00
+msg_012008,"pagi mimin sy baru komplain besoknya, masih bisa gak"," pag​i mimin sy baru komplain besoknya, masih bisa gak",komplain,35,wa business,2026-05-11 14:58:03+00:00
+msg_012018,tokonya dekat srengseng sawah ya kak?,tokonya dekat srengseng sawah ya kak?,lokasi,12,whatsapp business,2026-09-05 00:00:00+00:00
+msg_012024,"ada sarung bukan punya saya, kayaknya ketuker ya min","ada sarung bukan punya saya, kayaknya ketuker ya min ",komplain,6,tidak diketahui,2026-11-23 00:00:00+00:00
+msg_012029,jangkauan antar jemput sampai mana,jangkauan antar jemput sampai mana,lokasi,26,whatsapp,2026-09-03 00:00:00+00:00
+msg_012073,pagi min jangauan antar pickup sampai mana dong,Pagi Min Jangauan Antar Pickup Sampai Mana Dong,lokasi,26,wa,2026-11-16 10:16:19+00:00
+msg_012074,malem kak batas order same day jam berapa,malem kak batas order same day jam berapa ,jam_operasional,3,chat,2026-11-21 07:34:14+00:00
+msg_012103,kak pesanan atas nama nisa pingin dijemput sekarang bisa,kak pesanan atas nama nisa pingin dijemput sekarang bisa,pemesanan,8,chat,2026-09-02 00:00:00+00:00
+msg_012116,assalamualaikum min setrikaannya ada bekas gosong nih, Assalamualaikum Min Setrikaannya Ada Bekas Gosong Nih,komplain,19,whatsapp business,2026-09-22 15:41:06+00:00
+msg_012124,assalamualaikum min detergennya aman buat baju bayi gak kak yak?,ASSALAMUALAIKUM MIN DETERGENNYA AMAN BUAT BAJU BAYI GAK KAK YAK? 🙏,layanan,5,whatsapp,2026-03-10 05:23:58+00:00
+msg_012134,"sore min berarti cuci setrika 2 hari 7rb ya, bukan yang lain kak?","sore min berarti cuci setrika 2 hari 7rb ya, bukan yang lain kak?",harga,35,wa,2026-08-10 08:14:42+00:00
+msg_012137,malem kakak detergennya aman buat baju bayi ngga mimin,malem kakak detergennya aman buat baju bayi ngga mimin,layanan,5,whatsapp,2026-09-25 13:28:00+00:00
+msg_012168,hallo ka gratis ongkir kl jaraknya 500m ya dong mink,hallo ka gratis ongkir kl jaraknya 500m ya dong mink,lokasi,33,tidak diketahui,2026-10-17 03:11:47+00:00
+msg_012173,"berarti kiloan 2 hari 7rb ia, bukan yang lain min","berarti kiloan 2 hari 7rb ia, bukan yang lain min 🥺",harga,35,wa,2026-10-25 00:00:00+00:00
+msg_012189,halo min gratis ongkir kalau jaraknya 500 meter ya,Halo Min Gratis Ongkir Kalau Jaraknya 500 Meter Ya,lokasi,33,wa,2026-02-10 13:54:04+00:00
+msg_012215,"saya baru komplain besoknya, masih boleh gak","SAYA BARU KOMPLAIN BESOKNYA, MASIH BOLEH GAK",komplain,35,wa,2026-06-11 20:26:49+00:00
+msg_012219,tokonya dekat depok baru ya kak,Tokonya Dekat Depok Baru Ya Kak,lokasi,12,chat,2026-01-09 15:23:25+00:00
+msg_012238,permisi min gratis ongkir kalau jaraknya 500m ya dong min,permisi min gratis ongkir kalau jaraknya 500m ya dong min,lokasi,33,tidak diketahui,2026-02-09 07:04:56+00:00
+msg_012240,"hallo kkak pingin order tas satuan, minimal berapa ya kak"," hallo kkak pingin order tas satuan, minimal berapa ya kak",pemesanan,18,whatsapp,2026-03-11 13:29:49+00:00
+msg_012253,kak cucian sepatu saya sudah masuk proses setrika belum kak,kak  cucian sepatu saya sudah masuk proses setrika belum kak,status_pesanan,13,wa,2026-09-05 00:00:00+00:00
+msg_012258,permisi kak kalau saya datang jam 11 masih dilayani ga ya ~,permisi kak kalau saya datang jam 11 masih dilayani ga ya ~,jam_operasional,11,whatsapp,2026-09-28 08:28:33+00:00
+msg_012263,mba kalau saya datang jam 10 masih dilayani ngga ya kak,mba kalau saya datang jam 10 masih dilayani ngga ya kak,jam_operasional,11,wa,2026-10-21 17:14:30+00:00
+msg_012279,halo min brpa minimal order biar gratis jemput dong,Halo min brpa minimal order biar gratis jemput dong ,harga,20,whatsapp,2026-09-20 17:50:00+00:00
+msg_012295,pagi mimin ini kenapa baju saya jadi mengkerut dong min,pagi mimin ini kenapa baju saya jadi mengkerut dong min,komplain,20,tidak diketahui,2026-09-20 16:38:50+00:00
+msg_012298,halo kak mau pesen buat mukena yang 6 buah ya min, halo kak mau pesen buat mukena yang 6 buah ya min ,pemesanan,34,tidak diketahui,2026-11-15 00:00:00+00:00
+msg_012339,"malem kak ya halo, saya pelanggan baru mau kenalan dulu dong min","Malem kak ya halo, saya pelanggan baru mau kenalan dulu dong min",sapaan_umum,20,chat,2026-11-26 08:50:18+00:00
+msg_012340,"malem kak alamatnya jl h m tohir ya, seberang wisma agung ya kak"," malem kak alamatnya jl h m tohir ya, seberang wisma agung ya kak",lokasi,32,whatsapp business,2026-11-17 03:11:35+00:00
+msg_012352,permisi min gratis ongkir kl jaraknya 500 meter ya kak,permisi min gratis ongkir kl jaraknya 500 meter ya kak,lokasi,33,whatsapp business,2026-11-13 08:15:42+00:00
+msg_012399,siang kak mau minta antar jemputin buat jaket yang 3 buah min?,siang kak mau minta antar jemputin buat jaket yang 3 buah min?,pemesanan,34,chat,2026-02-11 17:34:58+00:00
+msg_012411,halo kak berapa minimal order biar gratis jemput kak,hal​o  kak berapa minimal order biar gratis jemput kak,harga,20,wa,2026-09-28 07:52:16+00:00
+msg_012467,selamat pagi kak ada layanan khusus buat celana putih ga ya,selamat pagi kak ada layanan khusus buat celana putih ga ya,layanan,30,tidak diketahui,2026-07-10 01:05:03+00:00
+msg_012481,ini kenepa rok saya jadi mengkerut ya, ini kenepa rok saya jadi mengkerut ya,komplain,20,chat,2026-11-17 15:41:24+00:00
+msg_012526,"selamat pagi ka cucian saya telat dianter, padahal ambil express ya"," selamat pagi ka cucian saya telat dianter, padahal ambil express ya",komplain,4,wa business,2026-09-25 16:13:00+00:00
+msg_012528,pagi mimin jangkauan antar jemput sampai mana dong min,pagi mimin jangkauan antar jemput sampai mana dong min,lokasi,26,whatsapp,2026-09-13 12:17:53+00:00
+msg_012582,hallo kak klo gue datang jam 10 masih dilayani gk ya,hallo  kak klo gue datang jam 10 masih dilayani gk ya,jam_operasional,11,tidak diketahui,2026-07-10 11:06:11+00:00
+msg_012586,"assalamualaikum min oke sip, makasih infonya min?","assalamualaikum min oke sip, makasih infonya min?",sapaan_umum,11,whatsapp,2026-10-14 13:09:28+00:00
+msg_012595,"siang kak mau pesen buat lusa jam 11, slotnya masih ada ya min","siang kak mau pesen buat lusa jam 11, slotnya masih ada ya min",pemesanan,20,chat,2026-11-07 00:00:00+00:00
+msg_012618,siang kak gratis ongkir kalau jaraknya 500 meter ya kak,Siang kak gratis ongkir kalau jaraknya 500 meter ya kak,lokasi,33,whatsapp business,2026-11-28 07:33:00+00:00
+msg_012634,"permisi kak halo, gw pelanggan baru mau kenalan dulu kak","  permisi kak halo, gw pelanggan baru mau kenalan dulu kak",sapaan_umum,20,whatsapp business,2026-11-10 05:22:16+00:00
+msg_012640,hallo ka cucian aku sepatu saya sudah masuk proses setrika belum ya min,hallo  ka cucian aku sepatu saya sudah masuk proses setrika belum ya min,status_pesanan,13,whatsapp business,2026-08-10 12:51:08+00:00
+msg_012645,mas kalau saya datang jam 2 siang masih dilayani gak ya kak,MAS KALAU SAYA DATANG JAM 2 SIANG MASIH DILAYANI GAK YA KAK,jam_operasional,11,whatsapp business,2026-11-25 07:38:00+00:00
+msg_012658,permisi admin ini kenapa celana saya jadi mengkerut kakak,permisi admin ini kenapa celana saya jadi mengkerut kakak,komplain,20,wa business,2026-10-27 10:25:00+00:00
+msg_012666,kl cuci gorden sekalian pasang berapa ya kakak,kl cuci gorden sekalian pasang berapa ya kakak,harga,24,chat,2026-10-06 18:35:00+00:00
+msg_012668,detergennya aman buat baju bayi gak kakk,"detergennya aman buat baju bayi gak
+kakk",layanan,5,whatsapp business,2026-09-04 09:42:00+00:00
+msg_012679,"assalamualaikum min kapan cucian saya selesai, dari selasa belum dianter dong"," assalamualaikum min kapan cucian saya selesai, dari selasa belum dianter dong",status_pesanan,16,wa,2026-10-03 12:29:00+00:00
+msg_012688,kak oke kak makasih banyak dong min,kak oke kak makasih banyak dong min ,sapaan_umum,26,tidak diketahui,2026-10-07 00:00:00+00:00
+msg_012696,oke kak yaak makasih banyak ya mimin,Oke  kak yaak makasih banyak ya mimin,sapaan_umum,26,wa,2026-10-16 04:06:07+00:00
+msg_012719,hallo kakak berapa minimal order biar gratis jemput kak? ~,Hallo kakak berapa minimal order biar gratis jemput kak? ~ 😅,harga,20,wa,2026-11-21 00:00:00+00:00
+msg_012728,"permisi kak saya baru komplain besoknya, masih bisa gak dong.","permisi kak saya baru komplain besoknya, masih bisa gak dong.",komplain,35,whatsapp,2026-09-01 07:05:00+00:00
+msg_012752,min berapa minimal order biar gratis jemput ya min,Min Berapa Minimal Order Biar Gratis Jemput Ya Min,harga,20,wa,2026-10-13 16:36:00+00:00
+msg_012764,pagi min berapa minimal order biar gratis jemputin ya,pagi min berapa minimal order biar gratis jemputin ya,harga,20,chat,2026-09-16 04:50:15+00:00
+msg_012791,"halo min kapan cucian saya selesai, dari tadi pagi belum dianter"," halo min kapan cucian saya selesai, dari tadi pagi belum dianter",status_pesanan,16,wa,2026-09-08 08:57:00+00:00
+msg_012813,"kek mau pesen buat kemarin jam 1 siang, slotnya masih ada ya mink"," kek mau pesen buat kemarin jam 1 siang, slotnya masih ada ya mink",pemesanan,20,wa business,2026-11-19 17:33:00+00:00
+msg_012824,"mas mau pesen buat selasa jam 10, slotnya masih ada min","mas mau pesen buat selasa jam 10, slotnya masih ada min",pemesanan,20,wa,2026-10-02 00:00:00+00:00
+msg_012873,melayani cuci handuk tebal gak ya min,Mel​ayani cuci handuk tebal gak ya min,layanan,1,wa,2026-08-10 08:27:44+00:00
+msg_012892,sore mink tokonya dekat kalibata ya min?,sore mink tokonya dekat kalibata ya min?,lokasi,12,whatsapp,2026-12-09 13:15:24+00:00
+msg_012941,"mas berarti cuci setrika 3 hari 6rb ya, bukan yang lain??","mas berarti cuci setrika 3 hari 6rb ya, bukan yang lain??",harga,35,wa,2026-11-26 09:48:10+00:00
+msg_012968,assalamualaikum min gratis ongkir kalau jaraknya setengah kilo ya nih, assalamualaikum min gratis ongkir kalau jaraknya setengah kilo ya nih,lokasi,33,whatsapp,2026-09-18 05:37:24+00:00
+msg_012983,"halo min mau pesen buat jumat jam 9, slotnya masih ada ya min ya..","HALO MIN MAU PESEN BUAT JUMAT JAM 9, SLOTNYA MASIH ADA YA MIN YA..",pemesanan,20,wa,2026-09-19 12:33:00+00:00
+msg_013020,sore min cucian baju bayi saya sudah masuk proses setrika belom ya min,sor​e min cucian baju bayi saya sudah masuk proses setrika belom ya min,status_pesanan,13,whatsapp,2026-10-05 00:00:00+00:00
+msg_013039,"kak kapan cucian aku saya selesai, dari lusa belum dianter","kak kapan cucian aku saya selesai, dari lusa belum dianter",status_pesanan,16,whatsapp,2026-11-19 06:15:15+00:00
+msg_013040,berapa minimal order biar gratis jemput kak,berapa minimal order biar gratis jemput kak,harga,20,wa,2026-11-25 19:42:00+00:00
+msg_013043,halo min berapa minimal order biar gratis pickup ya kak, halo min berapa minimal order biar gratis pickup ya kak,harga,20,tidak diketahui,2026-11-27 07:19:05+00:00
+msg_013054,"bang saya baru komplain besoknya, masih bisa ngga min","bang saya baru komplain besoknya, masih bisa ngga min 💚",komplain,35,wa,2026-11-02 13:13:00+00:00
+msg_013062,oke kak makasih banyak nih,oke kak makasih banyak nih,sapaan_umum,26,whatsapp,2026-10-09 18:27:35+00:00
+msg_013077,"permisi min alamatnya jl h m tohir ya, seberang wisma agung dong","permisi min alamatnya jl h m tohir ya, seberang wisma agung dong",lokasi,32,whatsapp,2026-03-10 19:29:29+00:00
+msg_013086,"halo admin mau pesen buat hari ini jam 4 sore, slotnya masih ada nih!","halo admin mau pesen buat hari ini jam 4 sore, slotnya masih ada nih!",pemesanan,20,whatsapp business,2026-09-27 07:36:44+00:00
+msg_013145,melayani cuci handuk tebal gak ya,melayani cuci handuk tebal gak ya,layanan,1,whatsapp business,2026-10-20 14:04:00+00:00
+msg_013153,halo kakak gratis ongkir kalau jaraknya 500m ya dong,halo  kakak gratis ongkir kalau jaraknya 500m ya dong ,lokasi,33,wa,2026-11-02 13:06:00+00:00
+msg_013195,kak setrikaannya ada bekas gosong kak?,kak setrikaannya ada bekas gosong kak? ,komplain,19,chat,2026-11-19 00:00:00+00:00
+msg_013211,halo kak kalau saya datang jam 13.00 masih dilayani gak ya mink,halo kak kalau saya datang jam 13.00 masih dilayani gak ya mink,jam_operasional,11,wa,2026-10-11 13:25:18+00:00
+msg_013221,hallo ka detergennya aman buat baju bayi gak,hallo ka detergennya aman buat baju bayi gak,layanan,5,wa,2026-11-02 09:47:00+00:00
+msg_013235,"cucian saya telat dianter, padahal ambil express","Cucian saya telat dianter, padahal ambil express",komplain,4,chat,2026-11-27 00:00:00+00:00
+msg_013278,mas order same day buat kaos masih keburu gk nih,mas order same day buat kaos masih keburu gk nih  🔥,pemesanan,13,whatsapp,2026-10-28 15:16:57+00:00
+msg_013292,tokonya dekat kalibata ya,Tokonya dekat kalibata ya,lokasi,12,whatsapp business,2026-11-24 16:44:00+00:00
+msg_013297,"permisi kak ya kapan cucian saya selesai, dari selasa blom dianter","permisi kak ya kapan cucian saya selesai, dari selasa blom dianter",status_pesanan,16,wa business,2026-09-12 00:00:00+00:00
+msg_013307,"halo kak cucian gw telat dianter, padahal ambil express ya min","halo kak cucian gw telat dianter, padahal ambil express ya min ",komplain,4,wa,2026-10-03 18:31:00+00:00
+msg_013312,halo min kalau saya datang jam 4 sore masih dilayani gak kak, halo min kalau saya datang jam 4 sore masih dilayani gak kak,jam_operasional,11,whatsapp business,2026-08-11 01:09:52+00:00
+msg_013330,kalo saya datang jam 10 masih dilayani gak min,KALO  SAYA DATANG JAM 10 MASIH DILAYANI GAK MIN,jam_operasional,11,whatsapp,2026-10-27 10:56:00+00:00
+msg_013342,"assalamualaikum min mau minta antar jemputin celana satuan, minimal berapa","assalamualaikum min mau minta antar jemputin celana satuan, minimal berapa",pemesanan,18,wa business,2026-10-21 18:03:00+00:00
+msg_013356,pagi mimin cuci rok pakai air hangat bisa gak ya kak yaak,pagi  mimin cuci rok pakai air hangat bisa gak ya kak yaak 😅<br>,layanan,29,tidak diketahui,2026-10-16 04:32:14+00:00
+msg_013371,"pagi min kapan cucian saya selesai, dari lusa belum dianter nih"," pagi min kapan cucian saya selesai, dari lusa belum dianter nih",status_pesanan,16,wa,2026-09-17 13:50:36+00:00
+msg_013469,"bang mau pesen buat jumat jam 8, slotnya masih ada dong","bang mau pesen buat jumat jam 8, slotnya masih ada
+dong",pemesanan,20,whatsapp,2026-11-28 17:09:00+00:00
+msg_013482,"malem kak halo, saya pelanggan baru mau kenalan dulu min?","malem kak halo, saya pelanggan baru mau kenalan dulu min?",sapaan_umum,20,whatsapp,2026-10-07 00:00:00+00:00
+msg_013492,"hallo kak ada sprei bukan punya aku, kayaknya ketuker","hallo kak ada sprei bukan punya aku, kayaknya ketuker",komplain,6,whatsapp,2026-02-09 09:16:20+00:00
+msg_013518,pagi min batas order same day jam berapa min!,pagi min batas order same day jam berapa min!,jam_operasional,3,wa business,2026-11-28 14:54:00+00:00
+msg_013558,"siang kak ada dress bukan punya saya, kayaknya ketuker nih"," siang kak ada dress bukan punya saya, kayaknya ketuker nih",komplain,6,wa,2026-10-22 18:09:00+00:00
+msg_013567,oke kak ya makasih banyak kak,oke kak ya makasih banyak kak,sapaan_umum,26,wa,2026-10-19 00:00:00+00:00
+msg_013571,"selamat pagi kak ada karpet bukan punya saya, kayaknya ketuker ya","selamat  pagi kak ada karpet bukan punya saya, kayaknya ketuker ya ",komplain,6,tidak diketahui,2026-01-09 10:23:58+00:00
+msg_013578,"pagi min saya baru komplain besoknya, masih bisa gak ya","Pagi Min Saya Baru Komplain Besoknya, Masih Bisa Gak Ya<Br>",komplain,35,wa,2026-08-10 18:45:44+00:00
+msg_013587,halo min batas order same day jam berapa kakak,Halo Min Batas Order Same Day Jam Berapa Kakak,jam_operasional,3,chat,2026-10-28 00:00:00+00:00
+msg_013638,"siang kak halo, aq pelanggan baru mau kenalan dulu ya kak","siang kak halo, aq pelanggan baru mau kenalan dulu ya kak <br>",sapaan_umum,20,tidak diketahui,2026-09-07 00:00:00+00:00
+msg_013651,pagi min berapa minimal order biar gratis jemput dong min..,pagi min berapa minimal order biar gratis jemput dong min..,harga,20,wa,2026-09-25 10:31:16+00:00
+msg_013661,min oke kak makasih banyak dong min,min oke kak makasih banyak dong min,sapaan_umum,26,whatsapp,2026-01-09 04:12:40+00:00
+msg_013683,assalamualaikum mink batas order same day jam brp ya kak,assalamualaikum mink batas order same day jam brp ya kak,jam_operasional,3,wa business,2026-05-10 11:50:33+00:00
+msg_013694,"halo min berarti same day 12rb ya, bukan yang lain ya","halo min berarti same day 12rb ya, bukan yang lain ya ",harga,35,whatsapp,2026-05-09 05:57:57+00:00
+msg_013708,halo mimin order same day buat baju masih keburu gak nih,halo mimin order same day buat baju masih keburu gak nih,pemesanan,13,wa,2026-10-14 08:24:55+00:00
+msg_013709,"mba ada dress bukan punya aku, kayaknya ketuker","MBA ADA DRESS BUKAN PUNYA AKU, KAYAKNYA KETUKER",komplain,6,wa,2026-11-18 13:21:25+00:00
+msg_013724,mas batas order same day jam berapa kk?,mas batas order same day jam berapa kk?,jam_operasional,3,wa,2026-09-15 10:22:38+00:00
+msg_013732,"kak cucian saya telat dianter, padahal ambil express kak?","kak cucian saya telat dianter, padahal ambil express kak?",komplain,4,wa,2026-11-23 20:24:59+00:00
+msg_013753,mba ada layanan khusus buat boneka putih nggak ya,mba  ada layanan khusus buat boneka putih nggak ya,layanan,30,wa business,2026-11-09 10:30:53+00:00
+msg_013777,hallo kak berapa minimal order biar gratis jemput ya min,"Hallo kak berapa minimal order biar gratis jemput ya
+min",harga,20,whatsapp business,2026-11-18 14:34:16+00:00
+msg_013784,selamat pagi kak ada layanan khusus buat baju bayi putih gak kak,  selamat pagi kak ada layanan khusus buat baju bayi putih gak kak,layanan,30,whatsapp,2026-09-28 20:10:28+00:00
+msg_013786,"permisi kak sy baru komplain besoknya, masih bisa gak ya kak","Permisi kak sy baru komplain besoknya, masih bisa gak ya kak<br>",komplain,35,tidak diketahui,2026-11-28 13:15:34+00:00
+msg_013796,"hallo kakak oke sip, makasih infonya dong mink","Hallo  kakak oke sip, makasih infonya dong mink ",sapaan_umum,11,whatsapp,2026-11-09 17:51:43+00:00
+msg_013825,permisi kakak melayani cuci tas tebal gak ya mink,permisi kakak melayani cuci tas tebal gak ya mink,layanan,1,wa,2026-10-02 15:30:00+00:00
+msg_013836,bang jangkauan antar jemput sampai mana nih,Bang jangkauan antar jemput sampai mana nih,lokasi,26,whatsapp,2026-10-26 16:58:00+00:00
+msg_013874,oke kak makasih banyak ya min, oke kak makasih banyak ya min,sapaan_umum,26,wa business,2026-07-09 08:39:54+00:00
+msg_013882,siang kak pesanan atas nama reza mau dijemput sekarang bisa ya kak,siang kak pesanan atas nama reza mau dijemput sekarang bisa ya kak,pemesanan,8,wa,2026-10-21 10:10:00+00:00
+msg_013902,"pagi min saya baru komplain besoknya, masih bisa gak.","Pagi min saya baru komplain besoknya, masih bisa gak. 🙏🏻",komplain,35,tidak diketahui,2026-10-24 13:32:08+00:00
+msg_013945,"hallo ka pesanan atas nama shinta mau dijemput sekarang bisa kak? ,","Hallo ka pesanan atas nama shinta mau dijemput sekarang bisa kak? ,",pemesanan,8,wa,2026-02-11 18:05:43+00:00
+msg_013965,"mink alamatnya jl h m tohir ya, seberang wisma agung","Mink alamatnya jl h m tohir ya, seberang wisma agung<br>",lokasi,32,tidak diketahui,2026-10-05 00:00:00+00:00
+msg_013982,mimin batas order same day jam berapa nih,mimin batas order same day jam berapa nih,jam_operasional,3,wa,2026-10-09 00:00:00+00:00
+msg_013988,"selamat pagi ka mau request jemput baju bayi satuan, minimal brp dong min","selamat pagi ka mau request jemput baju bayi satuan, minimal brp dong min",pemesanan,18,chat,2026-10-15 08:58:30+00:00
+msg_013989,pagi min oke kak makasih banyak ya, pagi min oke kak makasih banyak ya,sapaan_umum,26,whatsapp,2026-09-22 00:00:00+00:00
+msg_013994,"sore min berarti cuci setrika 1 hari 9rb ya, bukan yang lain nih","sore min berarti cuci setrika 1 hari 9rb ya, bukan yang lain nih",harga,35,wa,2026-08-09 16:49:43+00:00
+msg_013995,"siang kak mau booking handuk satuan, minimal brp ya min","sia​ng kak mau booking handuk satuan, minimal brp ya min",pemesanan,18,tidak diketahui,2026-02-10 10:45:25+00:00
+msg_013996,mas tokonya dekat kukusan ya nih,mas tokonya dekat kukusan ya nih,lokasi,12,whatsapp business,2026-09-26 00:00:00+00:00
+msg_014002,mba detergennya aman buat baju bayi gak,mba detergennya aman buat baju bayi gak,layanan,5,whatsapp,2026-09-15 01:36:08+00:00
+msg_014029,pagi admin oke kak makasih banyak, pagi admin oke kak makasih banyak,sapaan_umum,26,wa business,2026-10-13 10:40:00+00:00
+msg_014055,"sore min oke sip, makasih infonya min?!"," sore min oke sip, makasih infonya min?!",sapaan_umum,11,whatsapp,2026-11-20 04:57:22+00:00
+msg_014070,siang kak mau pesen buat pakaian yang 2 buah kak?,siang kak mau pesen buat pakaian yang 2 buah kak?,pemesanan,34,wa business,2026-11-04 00:00:00+00:00
+msg_014090,selamat pagi kak ya setrikaannya ada bekas gosong dong,selamat pagi kak ya setrikaannya ada bekas gosong dong,komplain,19,wa,2026-11-18 00:00:00+00:00
+msg_014120,malem kak detergennya aman buat baju bayi gak ya mimin,malem kak detergennya aman buat baju bayi gak ya mimin 💚,layanan,5,wa business,2026-09-19 10:51:00+00:00
+msg_014173,"selamat pagi ka mau pesen buat selasa jam 11, slotnya masih ada kak","selamat pagi ka mau pesen buat selasa jam 11, slotnya masih ada kak",pemesanan,20,chat,2026-09-28 16:42:38+00:00
+msg_014207,berapa minimal order biar gratis jemput ya, berapa minimal order biar gratis jemput ya<br>,harga,20,whatsapp business,2026-10-11 00:00:00+00:00
+msg_014209,bang detergennya aman buat baju bayi gak dong,bang detergennya aman buat baju bayi gak dong,layanan,5,chat,2026-07-11 04:30:17+00:00
+msg_014239,selamat pagi kak ini kenapa karpet aq jadi mengkerut ya kak, selamat pagi kak ini kenapa karpet aq jadi mengkerut ya kak,komplain,20,wa,2026-09-07 12:19:00+00:00
+msg_014261,sore mimin pesanan atas nama dewi mau dijemput skrng bisa kak,sore mimin pesanan atas nama dewi mau dijemput skrng bisa kak,pemesanan,8,whatsapp business,2026-09-21 00:20:53+00:00
+msg_014292,hallo ka jangkauan antar jemput sampai mana ya min..,hallo ka jangkauan antar jemput sampai mana ya min..,lokasi,26,whatsapp,2026-11-11 06:53:27+00:00
+msg_014301,pagi mimin ini kenapa jas saya jadi mengerut kak,pagi mimin ini kenapa jas saya jadi mengerut kak,komplain,20,wa business,2026-11-02 19:36:00+00:00
+msg_014333,"malem kak ada rok bukan punya saya, kayaknya ketuker min?","MALEM KAK ADA ROK BUKAN PUNYA SAYA, KAYAKNYA KETUKER MIN?",komplain,6,wa,2026-09-15 00:00:00+00:00
+msg_014342,kek setrikaannya ada bekas gosong kak?,kek setrikaannya ada bekas gosong kak? ,komplain,19,wa business,2026-06-11 03:57:32+00:00
+msg_014358,selamat pagi kakk ada layanan khusus buat handuk putih gak ya kak,Selamat pagi kakk ada layanan khusus buat handuk putih gak ya kak,layanan,30,tidak diketahui,2026-09-22 00:00:00+00:00
+msg_014362,permisi kak order same day buat boneka masih keburu gak,permisi kak order same day buat boneka masih keburu gak ✨,pemesanan,13,wa,2026-10-23 07:55:00+00:00
+msg_014367,"halo min saya baru komplain besoknya, masih boleh gak dong min","halo min saya baru komplain besoknya, masih boleh gak dong min",komplain,35,wa business,2026-05-11 17:30:12+00:00
+msg_014403,mba klo cuci gorden sekalian pasang berapa nih,Mba klo cuci gorden sekalian pasang berapa nih,harga,24,wa business,2026-11-02 08:28:00+00:00
+msg_014404,"siang kak ada boneka bukan punya saya, kayaknya ketuker min"," SIANG KAK ADA BONEKA BUKAN PUNYA SAYA, KAYAKNYA KETUKER MIN",komplain,6,whatsapp business,2026-11-24 06:54:13+00:00
+msg_014444,permisi min cucian baju bayi saya sudah masuk proses setrika blom kak ya?,permisi min cucian baju bayi saya sudah masuk proses setrika blom kak ya?,status_pesanan,13,tidak diketahui,2026-11-09 18:09:00+00:00
+msg_014470,hallo kak berapa minimal order biar gratis jemput ia min,"Hallo kak berapa minimal order biar gratis jemput ia
+min",harga,20,whatsapp,2026-10-20 17:40:00+00:00
+msg_014484,kena ongkir 5rb padahal rumah saya deket, Kena ongkir 5rb padahal rumah saya deket 👍,komplain,36,chat,2026-11-18 12:30:52+00:00
+msg_014504,permisi min batas order same day jam brapa kak?, permisi min batas order same day jam brapa kak?,jam_operasional,3,wa business,2026-09-15 00:00:00+00:00
+msg_014505,hallo kakak tokonya dekat kemiri muka ya, HALLO KAKAK TOKONYA DEKAT KEMIRI MUKA YA,lokasi,12,chat,2026-11-09 08:11:00+00:00
+msg_014593,"kkk halo, gw pelanggan baru mau kenalan dulu dong","kkk halo, gw pelanggan baru mau kenalan dulu dong",sapaan_umum,20,chat,2026-10-22 05:47:35+00:00
+msg_014714,assalamualaikum mimin order same day buat karpet masih keburu gak nih ya,assalamualaikum mimin order same day buat karpet masih keburu gak nih ya,pemesanan,13,chat,2026-08-11 09:07:31+00:00
+msg_014719,"bang halo, saya pelanggan baru mau kenalan dulu ya mink","Bang halo, saya pelanggan baru mau kenalan dulu ya mink",sapaan_umum,20,whatsapp business,2026-10-22 18:34:57+00:00
+msg_014729,setrikaannya ada bekas gosong nih,setrikaannya ada bekas gosong nih,komplain,19,wa business,2026-10-27 00:00:00+00:00
+msg_014732,mba pesanan atas nama dian mau dijemput sekarang bs dong mink ya,Mba pesanan atas nama dian mau dijemput sekarang bs dong mink ya,pemesanan,8,chat,2026-09-23 00:00:00+00:00
+msg_014747,hallo kak oke kak makasih banyak,hallo kak oke kak makasih banyak,sapaan_umum,26,wa,2026-11-02 09:08:00+00:00
+msg_014772,permisi mink jangkauan antar jemput sampai mana dong min,permisi mink jangkauan antar jemput sampai mana dong min,lokasi,26,chat,2026-11-18 11:03:00+00:00
+msg_014787,"mas alamatnya jl h m tohir ya, seberang wisma agung ya","MAS ALAMATNYA JL H M TOHIR YA, SEBERANG WISMA AGUNG YA",lokasi,32,chat,2026-11-13 13:43:07+00:00
+msg_014843,selamat pagi kak jangkauan antar jemput sampai mana dong,selamat pagi kak jangkauan antar jemput sampai mana dong,lokasi,26,whatsapp,2026-07-09 12:25:15+00:00
+msg_014864,halo min tokonya dekat cinere ya min, halo min tokonya dekat cinere ya min,lokasi,12,whatsapp,2026-10-07 00:00:00+00:00
+msg_014907,mas jangkauan antar jemput sampai mana kakak,Mas jangkauan antar jemput sampai mana kakak,lokasi,26,wa business,2026-10-18 00:00:00+00:00
+msg_014932,"sore min alamatnya jl h m tohir ya, seberang wisma agung ya"," sore min alamatnya jl h m tohir ya, seberang wisma agung ya",lokasi,32,wa,2026-09-26 18:45:00+00:00
+msg_014953,sore min kalau cuci gorden sekalian pasang berapa min,sore min kalau cuci gorden sekalian pasang berapa min,harga,24,whatsapp,2026-09-15 17:26:06+00:00
+msg_014961,selamat pagi kak cuci rok pakai air hangat bisa gak nih, selamat pagi kak cuci rok pakai air hangat bisa gak nih,layanan,29,wa business,2026-11-20 14:32:00+00:00
+msg_015003,bang pesanan atas nama salsa mau dijemput sekarang bisa dong, bang pesanan atas nama salsa mau dijemput sekarang bisa dong 🥺,pemesanan,8,wa,2026-11-23 20:19:00+00:00
+msg_015008,kalau cuci gorden sekalian pasang brpa ya, Kalau Cuci Gorden Sekalian Pasang Brpa Ya,harga,24,whatsapp,2026-10-14 07:42:41+00:00
+msg_015015,permisi min cucian baju saya sudah masuk proses setrika belum dong min,Per​misi min cucian baju saya sudah masuk proses setrika belum dong min,status_pesanan,13,wa,2026-10-15 11:41:43+00:00
+msg_015024,min pesanan atas nama wulan mau dijemput skrng bisa min,min  pesanan atas nama wulan mau dijemput skrng bisa min ,pemesanan,8,wa,2026-09-05 08:04:00+00:00
+msg_015029,siang kak ini kenapa handuk saya jadi mengkerut kak?,siang kak ini kenapa handuk saya jadi mengkerut kak?,komplain,20,wa business,2026-09-09 18:30:01+00:00
+msg_015031,selamat pagi kakk jangkauan antar jemput sampai mana,Selamat pagi kakk jangkauan antar jemput sampai mana,lokasi,26,wa,2026-11-18 00:00:00+00:00
+msg_015064,pagi mimin ini kenapa jas saya jadi mengkerut kak,pagi mimin ini kenapa jas saya jadi mengkerut kak,komplain,20,wa,2026-11-13 06:44:48+00:00
+msg_015088,mba batas order same day jam brpa dong,mba  batas order same day jam brpa dong,jam_operasional,3,tidak diketahui,2026-10-20 00:00:00+00:00
+msg_015091,halo kak mau request jemput buat boneka yang 4 buah ya kak,halo kak mau request jemput buat boneka yang 4 buah ya kak,pemesanan,34,wa business,2026-10-23 08:25:00+00:00
+msg_015140,assalamualaikum min batas order same day jam berapa min,Assalamualaikum  min batas order same day jam berapa min ,jam_operasional,3,whatsapp,2026-11-20 05:24:31+00:00
+msg_015182,oke kak makasih baniak ya kak,oke kak makasih baniak ya kak,sapaan_umum,26,chat,2026-11-24 08:38:47+00:00
+msg_015187,"kak berarti kiloan 2 hari 7rb ya, bukan yang lain","kak berarti kiloan 2 hari 7rb ya, bukan yang lain",harga,35,wa business,2026-11-28 00:00:00+00:00
+msg_015196,"ada kaos bukan punya saya, kayaknya ketuker kak?"," ada kaos bukan punya saya, kayaknya ketuker kak?",komplain,6,wa,2026-11-18 00:00:00+00:00
+msg_015206,siang kak klo cuci gorden sekalian pasang berapa nih,Siang kak klo cuci gorden sekalian pasang berapa nih,harga,24,whatsapp business,2026-09-24 16:17:55+00:00
+msg_015213,siang ka ini kenapa rok ako jadi mengkerut nih,siang ka ini kenapa rok ako jadi mengkerut nih,komplain,20,wa business,2026-06-11 05:54:51+00:00
+msg_015260,malem kak kalau aq datang jam sore masih dilayani gak dong min,Malem kak kalau aq datang jam sore masih dilayani gak dong min,jam_operasional,11,whatsapp,2026-09-21 00:00:00+00:00
+msg_015267,hallo kak batas order same day jam berapa ya, HALLO KAK BATAS ORDER SAME DAY JAM BERAPA YA ,jam_operasional,3,chat,2026-11-14 09:48:00+00:00
+msg_015269,pagi min order same day buat jaket masih keburu gak min,pagi  min order same day buat jaket masih keburu gak min,pemesanan,13,tidak diketahui,2026-11-16 04:45:18+00:00
+msg_015292,detergennya aman buat baju bayi gak nih,detergennya  aman buat baju bayi gak nih,layanan,5,wa,2026-10-27 07:41:27+00:00
+msg_015318,cucian kebaya saya sudah masuk proses setrika belum,Cucian Kebaya Saya Sudah Masuk Proses Setrika Belum,status_pesanan,13,wa business,2026-09-12 00:00:00+00:00
+msg_015347,"min oke sip, makasih infonya kak ya","min oke sip, makasih infonya kak ya",sapaan_umum,11,whatsapp,2026-10-16 07:09:51+00:00
+msg_015455,permisi min kalau saya datang jam 13.00 masih dilayani gk nih ya,permisi min kalau saya datang jam 13.00 masih dilayani gk nih ya,jam_operasional,11,wa business,2026-11-17 00:00:00+00:00
+msg_015463,"halo min oke sip, makasih infonya kak .","Halo Min Oke Sip, Makasih Infonya Kak .",sapaan_umum,11,whatsapp,2026-10-28 12:20:00+00:00
+msg_015471,"berarti cuci setrika 3 hari 6rb ya, bukan yang lain dong mink","berarti cuci setrika 3 hari 6rb ya, bukan yang lain dong mink",harga,35,whatsapp,2026-07-09 10:46:21+00:00
+msg_015477,selamat pagi kak cucian celemek saya sudah masuk proses setrika belum ya min,selamat pagi kak cucian celemek saya sudah masuk proses setrika belum ya min,status_pesanan,13,tidak diketahui,2026-11-22 08:12:00+00:00
+msg_015527,"sore min cucian saya telat dianter, padahal ambil express kak?","sore min cucian saya telat dianter, padahal ambil express kak?",komplain,4,wa,2026-11-09 18:41:00+00:00
+msg_015565,"alamatnya jl h m tohir ya, seberang wisma agung nih","alamatnya jl h m tohir ya, seberang wisma agung nih<br>",lokasi,32,wa,2026-05-10 18:43:57+00:00
+msg_015574,sore min jangkauan antar jemput sampai mana kk?,Sore min jangkauan antar jemput sampai mana kk? 🔥,lokasi,26,wa,2026-11-16 13:47:32+00:00
+msg_015603,ada layanan khusus buat jaket putih gak dong min, Ada layanan khusus buat jaket putih gak dong min,layanan,30,wa,2026-10-11 16:28:31+00:00
+msg_015624,halo kakak order same day buat rok masih keburu gak min,halo kakak order same day buat rok masih keburu gak min,pemesanan,13,tidak diketahui,2026-11-18 10:44:54+00:00
+msg_015639,hallo kakk ini kenapa kemeja sy jadi mengkerut ya,hallo kakk ini kenapa kemeja sy jadi mengkerut ya ,komplain,20,wa,2026-10-09 00:00:00+00:00
+msg_015664,"permisi kak ya berarti cuci setrika 3 hari 6rb ya, bukan yang lain ya","permisi kak ya berarti cuci setrika 3 hari 6rb ya, bukan yang lain ya",harga,35,wa business,2026-10-20 18:00:00+00:00
+msg_015665,halo min gratis ongkir kalau jaraknya 500 meter ya kak,halo min gratis ongkir kalau jaraknya 500 meter ya kak,lokasi,33,wa business,2026-11-23 17:36:07+00:00
+msg_015669,sore min detergennya aman buat baju bayi ga kak,sore min detergennya aman buat baju bayi ga kak,layanan,5,wa business,2026-08-10 03:47:05+00:00
+msg_015701,detergennye aman buat pakaian bayi gak,Detergennye aman buat pakaian bayi gak,layanan,5,whatsapp business,2026-09-07 07:29:00+00:00
+msg_015707,pesanan atas nama dimas mau dijemput skrg bisa min,pesanan atas nama dimas mau dijemput skrg bisa min,pemesanan,8,whatsapp,2026-01-11 01:19:42+00:00
+msg_015710,"halo kak halo, saya pelanggan baru mau kenalan dulu ya min","halo kak halo, saya pelanggan baru mau kenalan dulu ya min",sapaan_umum,20,wa,2026-03-09 11:17:32+00:00
+msg_015714,assalamualaikum min pesanan atas nama andi mau dijemput sekarang bisa ya kakk,assalamualaikum min pesanan atas nama andi mau dijemput sekarang bisa ya kakk,pemesanan,8,wa,2026-10-23 17:21:04+00:00
+msg_015725,sore mink jangkauan antar jemput sampai mana min?,sore mink jangkauan antar jemput sampai mana min?,lokasi,26,wa,2026-08-09 12:10:15+00:00
+msg_015754,malem kak oke kak makasih banyak min,malem kak oke kak makasih banyak min,sapaan_umum,26,whatsapp,2026-03-09 18:22:56+00:00
+msg_015781,"sore mimin berarti kiloan 2 hari 7rb ya, bukan yang lain kak","Sore mimin berarti kiloan 2 hari 7rb ya, bukan yang lain kak",harga,35,whatsapp business,2026-11-28 07:14:37+00:00
+msg_015792,halo min oke kak makasih banyak,"halo min oke kak makasih
+banyak",sapaan_umum,26,wa,2026-11-23 08:07:00+00:00
+msg_015899,"hallo kak halo, saya pelanggan baru mau kenalan dulu kak","hallo kak halo, saya pelanggan baru mau kenalan dulu kak ",sapaan_umum,20,whatsapp,2026-10-16 14:24:00+00:00
+msg_015904,bang oke kakak makasih banyak dong??, bang oke kakak makasih banyak dong??,sapaan_umum,26,whatsapp,2026-11-14 15:19:16+00:00
+msg_015920,"bang saya baru komplain besoknya, masih boleh gak nih","  bang saya baru komplain besoknya, masih boleh gak nih",komplain,35,wa,2026-10-21 08:23:10+00:00
+msg_015978,assalamualaikum mimin gratis ongkir kalau jaraknya setengah kilo ya dong min,assalamualaikum mimin gratis ongkir kalau jaraknya setengah kilo ya dong min,lokasi,33,tidak diketahui,2026-11-05 00:00:00+00:00

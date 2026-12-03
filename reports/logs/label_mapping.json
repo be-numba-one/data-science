@@ -1,0 +1,30 @@
+{
+  "canonical_labels": [
+    "pemesanan",
+    "status_pesanan",
+    "harga",
+    "layanan",
+    "jam_operasional",
+    "lokasi",
+    "komplain",
+    "sapaan_umum"
+  ],
+  "aliases": {
+    "status": "status_pesanan",
+    "sapaan": "sapaan_umum",
+    "jam": "jam_operasional",
+    "operasional": "jam_operasional",
+    "lainnya": "",
+    "other": ""
+  },
+  "final_counts": {
+    "pemesanan": 1301,
+    "jam_operasional": 1295,
+    "harga": 1303,
+    "sapaan_umum": 1305,
+    "layanan": 1304,
+    "lokasi": 1316,
+    "status_pesanan": 1303,
+    "komplain": 1306
+  }
+}
