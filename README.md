@@ -109,8 +109,10 @@ pip install streamlit
 streamlit run dashboard/app.py
 ```
 
-Notebook: buka `notebook/data_science.ipynb`, jalankan dari atas. Seluruh sel memakai berkas yang
-sudah ada di repositori, tanpa perlu menjalankan ulang pipeline.
+Notebook: buka `notebook/data_science.ipynb` lalu jalankan dari atas. Di Google Colab, sel kedua
+otomatis meng-clone repositori ini dan pindah ke foldernya, jadi cukup tekan Run All:
+
+https://colab.research.google.com/github/be-numba-one/data-science/blob/main/notebook/data_science.ipynb
 
 Urutan wajib diikuti: pembersihan sebelum split, EDA setelah pembersihan. Split dilakukan per
 `template_id`, bukan per baris, agar pola kalimat pada data uji tidak muncul di data latih.
