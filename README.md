@@ -9,8 +9,9 @@ chatbot, evaluasi, dan dokumentasi alur analisis.
 ```
 data/
 ├── raw/            data mentah 16.000 baris dengan cacat terkontrol
-├── processed/      dataset bersih dan tabel siap analisis
-└── splits/         train, val, test (dipisah per pola kalimat)
+├── processed/      dataset bersih, tabel siap analisis, tabel pesanan
+├── splits/         train, val, test (dipisah per pola kalimat)
+└── reference/      agregat transaksi PIC tanpa identitas pelanggan
 
 src/
 ├── intent_templates.py        pola kalimat dan kosakata per label
@@ -20,13 +21,22 @@ src/
 ├── eda.py                     analisis eksploratif
 ├── split.py                   pembagian data
 ├── train_baseline.py          model baseline dan evaluasi
+├── audit_labels.py            audit ketepatan label pada sampel acak
+├── generate_orders.py         tabel pesanan sintetis terkalibrasi
 └── prepare_analysis_table.py  tabel siap analisis
+
+dashboard/
+└── app.py          dashboard Streamlit: pesanan dan omset, dataset intent
+
+notebook/
+└── data_science.ipynb   alur analisis dari mentah sampai evaluasi
 
 reports/
 ├── figures/        grafik EDA
 ├── tables/         tabel pendukung
-├── logs/           jejak pembersihan, ringkasan assessing/EDA/split
+├── logs/           jejak pembersihan, ringkasan, audit label
 ├── findings.md
+├── recommendations.md
 ├── metrics.json
 ├── model_comparison.md
 ├── confusion_matrix.png
@@ -87,8 +97,20 @@ python src/cleaning.py
 python src/eda.py
 python src/split.py
 python src/train_baseline.py
+python src/audit_labels.py
+python src/generate_orders.py
 python src/prepare_analysis_table.py
 ```
+
+Dashboard:
+
+```bash
+pip install streamlit
+streamlit run dashboard/app.py
+```
+
+Notebook: buka `notebook/data_science.ipynb`, jalankan dari atas. Seluruh sel memakai berkas yang
+sudah ada di repositori, tanpa perlu menjalankan ulang pipeline.
 
 Urutan wajib diikuti: pembersihan sebelum split, EDA setelah pembersihan. Split dilakukan per
 `template_id`, bukan per baris, agar pola kalimat pada data uji tidak muncul di data latih.
@@ -108,6 +130,44 @@ tambahan: kandidat dalam selisih 0,02 dari macro F1 validasi terbaik, lalu dipil
 validasi–uji paling kecil. Linear SVC unggul di validasi tetapi turun 0,16 pada data uji, sehingga
 tidak dipakai sebagai acuan.
 
+## Dashboard
+
+Tab **Pesanan dan omset** memakai angka acuan PIC Oktober 2026 (306 transaksi, Rp9.095.873, rata-rata
+Rp29.725) dan tabel pesanan sintetis 587 baris yang dikalibrasi ke angka tersebut. Tab **Dataset
+intent** menjelajah 10.433 pesan: filter intent, panjang pesan, pencarian teks.
+
+Setiap tab menyebut sumber datanya, karena satu berasal dari laporan PIC dan satu dari generator.
+
+## Memakai Data untuk Model
+
+```python
+import pandas as pd
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import Pipeline
+from sklearn.metrics import f1_score
+
+base = "data/splits"
+train, test = (pd.read_csv(f"{base}/{s}.csv") for s in ("train", "test"))
+
+model = Pipeline([("tfidf", TfidfVectorizer(ngram_range=(1, 2), min_df=2, sublinear_tf=True)),
+                  ("clf", LogisticRegression(max_iter=3000, C=4.0))])
+model.fit(train["text"], train["intent"])
+pred = model.predict(test["text"])
+print("macro F1:", round(f1_score(test["intent"], pred, average="macro"), 4))
+```
+
+Label sah hanya delapan pada bagian Dataset. Menambah kelas berarti membangun ulang data, bukan
+menambal hasil latih.
+
+## Audit Label
+
+`src/audit_labels.py` mengambil 20 pesan acak per intent lalu memeriksa dukungan kata kunci:
+tabel sampel, status per baris, dan kolom keputusan untuk dibaca manual ada di
+`reports/logs/audit_label.md`. Hasil awal: 132 dari 160 sampel punya kata kunci pendukung;
+`lokasi` paling rendah karena banyak berisi pertanyaan jangkauan jemput yang beririsan dengan
+`pemesanan`.
+
 ## Dokumen
 
 | Berkas | Isi |
@@ -118,6 +178,8 @@ tidak dipakai sebagai acuan.
 | `docs/raw-dataset.md` | inventaris cacat data mentah |
 | `docs/data-contract.md` | pembagian peran dan angka acuan tim |
 | `docs/knowledge-base-source.md` | ringkasan jawaban PIC dan hal yang belum terjawab |
+| `reports/recommendations.md` | temuan dan rekomendasi beserta dasar angkanya |
+| `reports/logs/audit_label.md` | sampel audit label dan kolom keputusan manual |
 
 ## Privasi
 

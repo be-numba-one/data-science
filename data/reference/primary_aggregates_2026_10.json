@@ -1,0 +1,43 @@
+{
+  "_note": "Agregat dari data usaha yang dikirim PIC. Tidak memuat nama, nomor telepon, atau alamat pelanggan.",
+  "source_files": [
+    "CINTA_LAUNDRY - Laporan Omset Transaksi 01 Okt 2026 - 31 Okt 2026.xlsx",
+    "CINTA_LAUNDRY - Data Pelanggan 02-Nov-2026-13-54.xlsx"
+  ],
+  "omset_oktober_2026": {
+    "transaksi": 306,
+    "pelanggan_unik": 133,
+    "nominal_min": 10000.0,
+    "nominal_max": 225960.0,
+    "nominal_rata_rata": 29725,
+    "total_omset": 9095873,
+    "rentang_tanggal": [
+      "01-10-2026",
+      "31-10-2026"
+    ],
+    "format_nomor_transaksi": "CIN + 11 digit (contoh disamarkan: CINxxxxxxxxxxx)",
+    "panjang_nomor_transaksi": [
+      14
+    ]
+  },
+  "data_pelanggan_2026_11_02": {
+    "jumlah_pelanggan_terdaftar": 488,
+    "punya_alamat_terisi": 71,
+    "punya_saldo": 9,
+    "kolom_tersedia": [
+      "No.",
+      "Nama",
+      "No. Handphone",
+      "Alamat",
+      "Saldo",
+      "Rekanan",
+      "Parfum",
+      "Waktu Daftar"
+    ]
+  },
+  "implikasi_untuk_data_sintetis": [
+    "Format nomor nota pada dataset intent mengikuti format transaksi asli (CIN + 11 digit).",
+    "Rentang nominal pesanan pada data dummy dikalibrasi dari nominal transaksi Oktober 2026.",
+    "Tidak ada harga satuan per layanan pada laporan omset, sehingga harga tetap harus dikonfirmasi ke PIC."
+  ]
+}

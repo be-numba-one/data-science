@@ -22,7 +22,10 @@ dari data mentah dengan cara berbeda.
 | `data/raw/dataset_intent_laundry_raw_16k.csv` | data mentah 16.000 baris, kotor | bukti tahap assessing/cleaning |
 | `data/processed/dataset_clean.csv` | 10.433 baris bersih, 8 kelas | analisis utama, pivot, EDA |
 | `data/splits/{train,val,test}.csv` | split 8.336 / 1.055 / 1.042 | pelatihan dan evaluasi model |
-| `knowledge_base/kb.json` | kerangka knowledge base | isi chatbot setelah PIC menjawab |
+| `knowledge_base/kb.json` | fakta layanan untuk chatbot | jawaban RAG |
+| `data/processed/dataset_orders.csv` | 587 pesanan sintetis, kalibrasi Oktober 2026 | dashboard dan indikator bisnis |
+| `data/reference/primary_aggregates_2026_10.json` | agregat transaksi PIC tanpa identitas | angka acuan dashboard |
+| `dashboard/app.py` | dashboard Streamlit dua tab | demo dan integrasi web |
 | `reports/logs/assessing_summary.json` | angka kualitas data mentah | bagian assessing di laporan |
 | `reports/logs/cleaning_log.json` | jejak baris per langkah cleaning | bagian cleaning di laporan |
 | `reports/logs/eda_summary.json` | statistik EDA | grafik dan narasi analisis |

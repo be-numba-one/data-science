@@ -35,6 +35,8 @@ python src/eda.py                     # grafik, tabel, temuan
 python src/split.py                   # train/val/test + verifikasi kebocoran
 python src/train_baseline.py          # perbandingan model + confusion matrix
 python src/prepare_analysis_table.py  # tabel siap analisis
+python src/audit_labels.py            # audit sampel label
+python src/generate_orders.py         # tabel pesanan terkalibrasi
 ```
 
 Urutan tidak boleh ditukar. Membersihkan setelah split, atau EDA sebelum pembersihan, membuat angka
@@ -62,4 +64,6 @@ Angka terukur ada di `reports/logs/cleaning_log.json`, `reports/logs/split_summa
 | Analisis dan visualisasi | `reports/findings.md`, `reports/figures/` |
 | Pencegahan kebocoran data | `reports/logs/split_report.md`, `reports/logs/split_summary.json` |
 | Perbandingan model dan metrik | `reports/model_comparison.md`, `reports/metrics.json`, `reports/confusion_matrix.png` |
+| Dashboard dan indikator bisnis | `dashboard/app.py`, `reports/recommendations.md` |
+| Audit ketepatan label | `reports/logs/audit_label.md` |
 | Data untuk tim lain | `data/splits/`, `docs/data-contract.md`, `knowledge_base/` |

@@ -1,0 +1,588 @@
+order_id,tanggal,jam,nomor_nota,kanal,layanan,satuan,jumlah,ongkir,subtotal,total,metode_bayar,area,jarak_m,status
+ORD00001,2026-10-01,08:58,CIN261001003,Chat web,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00002,2026-10-01,09:41,CIN261001006,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,12000,12000,cash,Pondok Cina,300,diproses
+ORD00003,2026-10-01,09:54,CIN261001004,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,0,12500,12500,QRIS,Kemiri Muka,450,diambil
+ORD00004,2026-10-01,10:54,CIN261001001,Datang langsung,Cuci setrika kiloan 1 hari,kg,5,0,30500,30500,QRIS,Pondok Cina,300,selesai
+ORD00005,2026-10-01,11:19,CIN261001008,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,5000,7500,12500,cash,Perumahan Griya Asri,800,selesai
+ORD00006,2026-10-01,11:21,CIN261001009,Chat web,Cuci setrika kiloan 1 hari,kg,4,0,24500,24500,QRIS,Pondok Cina,300,selesai
+ORD00007,2026-10-01,16:17,CIN261001002,Chat web,Cuci setrika kiloan 2 hari,kg,26,0,124000,124000,cash,Gang Musang,350,diproses
+ORD00008,2026-10-01,16:30,CIN261001011,Chat web,Cuci setrika kiloan 1 hari,kg,6,5000,35500,40500,cash,Depok Baru,1200,selesai
+ORD00009,2026-10-01,19:46,CIN261001007,WhatsApp,Cuci setrika kiloan 3 hari,kg,20,0,82000,82000,QRIS,Pondok Cina,300,diambil
+ORD00010,2026-10-01,20:22,CIN261001010,WhatsApp,Jas pengantin,pcs,5,0,68500,68500,cash,Kemiri Muka,450,diambil
+ORD00011,2026-10-01,20:38,CIN261001005,WhatsApp,Kemeja,pcs,5,0,55000,55000,QRIS,Kemiri Muka,450,selesai
+ORD00012,2026-10-02,08:04,CIN261002018,Chat web,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,QRIS,Depok Baru,1200,selesai
+ORD00013,2026-10-02,08:07,CIN261002014,WhatsApp,Cuci setrika kiloan 3 hari,kg,5,0,20500,20500,QRIS,Gang Musang,350,selesai
+ORD00014,2026-10-02,08:32,CIN261002012,Datang langsung,Cuci setrika kiloan same day,kg,2,0,16500,16500,cash,Pondok Cina,300,diambil
+ORD00015,2026-10-02,09:14,CIN261002021,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,0,24000,24000,QRIS,Pondok Cina,300,selesai
+ORD00016,2026-10-02,09:20,CIN261002015,Datang langsung,Celana bahan,pcs,4,5000,31000,36000,cash,Kukusan,600,selesai
+ORD00017,2026-10-02,10:20,CIN261002013,Chat web,Cuci setrika kiloan 2 hari,kg,12,0,57500,57500,cash,Pondok Cina,300,selesai
+ORD00018,2026-10-02,12:53,CIN261002016,Chat web,Baju satuan,pcs,2,0,16500,16500,QRIS,Kemiri Muka,450,selesai
+ORD00019,2026-10-02,16:28,CIN261002023,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Pondok Cina,300,diambil
+ORD00020,2026-10-02,17:32,CIN261002019,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Kemiri Muka,450,diambil
+ORD00021,2026-10-02,17:54,CIN261002022,Datang langsung,Jaket,pcs,4,0,41000,41000,cash,Pondok Cina,300,selesai
+ORD00022,2026-10-02,18:31,CIN261002020,Chat web,Cuci setrika kiloan 2 hari,kg,6,5000,27000,32000,cash,Kukusan,600,selesai
+ORD00023,2026-10-02,19:58,CIN261002017,Chat web,Baju satuan,pcs,3,5000,23000,28000,QRIS,Beji,900,selesai
+ORD00024,2026-10-03,08:54,CIN261003026,Datang langsung,Cuci setrika kiloan 1 hari,kg,2,0,12500,12500,QRIS,Gang Musang,350,diambil
+ORD00025,2026-10-03,08:58,CIN261003034,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Gang Musang,350,selesai
+ORD00026,2026-10-03,10:06,CIN261003029,Datang langsung,Cuci setrika kiloan 2 hari,kg,4,0,19000,19000,cash,Gang Musang,350,diambil
+ORD00027,2026-10-03,11:31,CIN261003035,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,0,24500,24500,cash,Kemiri Muka,450,selesai
+ORD00028,2026-10-03,11:36,CIN261003025,WhatsApp,Cuci setrika kiloan 2 hari,kg,4,0,19000,19000,cash,Pondok Cina,300,selesai
+ORD00029,2026-10-03,11:42,CIN261003031,Datang langsung,Celana bahan,pcs,1,5000,6500,11500,cash,Kukusan,600,diproses
+ORD00030,2026-10-03,12:11,CIN261003030,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,20500,20500,QRIS,Pondok Cina,300,selesai
+ORD00031,2026-10-03,13:38,CIN261003024,Datang langsung,Kemeja,pcs,5,0,54000,54000,QRIS,Gang Musang,350,selesai
+ORD00032,2026-10-03,13:59,CIN261003033,Datang langsung,Kemeja,pcs,1,0,10500,10500,QRIS,Pondok Cina,300,selesai
+ORD00033,2026-10-03,16:38,CIN261003028,WhatsApp,Cuci setrika kiloan 1 hari,kg,2,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00034,2026-10-03,17:23,CIN261003032,WhatsApp,Cuci setrika kiloan 1 hari,kg,2,5000,11000,16000,QRIS,Beji,900,diambil
+ORD00035,2026-10-03,19:52,CIN261003027,Chat web,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,QRIS,Perumahan Griya Asri,800,selesai
+ORD00036,2026-10-05,08:03,CIN261005042,Datang langsung,Jas pengantin,pcs,5,0,68500,68500,cash,Pondok Cina,300,selesai
+ORD00037,2026-10-05,10:39,CIN261005037,Chat web,Cuci setrika kiloan 1 hari,kg,8,0,49500,49500,QRIS,Pondok Cina,300,selesai
+ORD00038,2026-10-05,14:08,CIN261005043,Datang langsung,Jas pengantin,pcs,1,0,13500,13500,cash,Pondok Cina,300,diambil
+ORD00039,2026-10-05,14:16,CIN261005046,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,QRIS,Gang Musang,350,selesai
+ORD00040,2026-10-05,14:20,CIN261005038,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,cash,Kukusan,600,selesai
+ORD00041,2026-10-05,17:13,CIN261005045,Datang langsung,Cuci setrika kiloan 1 hari,kg,2,5000,11000,16000,cash,Perumahan Griya Asri,800,selesai
+ORD00042,2026-10-05,17:39,CIN261005041,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,cash,Pondok Cina,300,diambil
+ORD00043,2026-10-05,20:14,CIN261005044,Datang langsung,Jaket,pcs,4,0,41000,41000,QRIS,Pondok Cina,300,diambil
+ORD00044,2026-10-05,20:16,CIN261005040,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,cash,Kukusan,600,selesai
+ORD00045,2026-10-05,20:47,CIN261005036,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,cash,Kukusan,600,selesai
+ORD00046,2026-10-05,20:58,CIN261005039,Chat web,Celana bahan,pcs,1,5000,6000,11000,cash,Margonda,700,selesai
+ORD00047,2026-10-06,08:23,CIN261006048,Datang langsung,Cuci setrika kiloan 2 hari,kg,6,0,28500,28500,cash,Gang Musang,350,diambil
+ORD00048,2026-10-06,08:58,CIN261006057,Chat web,Jaket,pcs,6,0,61500,61500,QRIS,Pondok Cina,300,selesai
+ORD00049,2026-10-06,09:09,CIN261006049,Chat web,Cuci setrika kiloan 2 hari,kg,5,0,24000,24000,QRIS,Pondok Cina,300,selesai
+ORD00050,2026-10-06,10:24,CIN261006058,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,5000,23000,28000,cash,Beji,900,selesai
+ORD00051,2026-10-06,11:35,CIN261006053,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,QRIS,Pondok Cina,300,selesai
+ORD00052,2026-10-06,11:43,CIN261006047,Datang langsung,Cuci setrika kiloan 2 hari,kg,4,5000,17500,22500,QRIS,Kukusan,600,selesai
+ORD00053,2026-10-06,12:22,CIN261006051,Chat web,Kemeja,pcs,1,0,10000,10000,QRIS,Gang Musang,350,diambil
+ORD00054,2026-10-06,17:00,CIN261006055,Datang langsung,Cuci setrika kiloan 1 hari,kg,4,0,24500,24500,cash,Kemiri Muka,450,selesai
+ORD00055,2026-10-06,18:03,CIN261006054,WhatsApp,Jaket,pcs,2,0,20500,20500,cash,Pondok Cina,300,selesai
+ORD00056,2026-10-06,19:45,CIN261006056,WhatsApp,Jas almamater,pcs,1,5000,7500,12500,cash,Margonda,700,selesai
+ORD00057,2026-10-06,20:13,CIN261006050,WhatsApp,Cuci setrika kiloan 2 hari,kg,6,5000,27000,32000,cash,Depok Baru,1200,diambil
+ORD00058,2026-10-06,20:33,CIN261006052,WhatsApp,Jaket,pcs,5,0,51500,51500,cash,Gang Musang,350,diambil
+ORD00059,2026-10-07,08:13,CIN261007070,Datang langsung,Jas almamater,pcs,6,0,52500,52500,QRIS,Kemiri Muka,450,selesai
+ORD00060,2026-10-07,08:51,CIN261007064,Chat web,Jas pengantin,pcs,2,0,27500,27500,cash,Gang Musang,350,diambil
+ORD00061,2026-10-07,11:36,CIN261007063,Datang langsung,Cuci setrika kiloan 1 hari,kg,3,0,18500,18500,cash,Pondok Cina,300,diambil
+ORD00062,2026-10-07,12:52,CIN261007062,Datang langsung,Baju satuan,pcs,6,5000,48000,53000,cash,Perumahan Griya Asri,800,diambil
+ORD00063,2026-10-07,15:14,CIN261007060,Datang langsung,Cuci setrika kiloan 2 hari,kg,5,0,23000,23000,QRIS,Pondok Cina,300,selesai
+ORD00064,2026-10-07,16:06,CIN261007061,Datang langsung,Cuci setrika kiloan 1 hari,kg,2,0,12500,12500,QRIS,Kemiri Muka,450,selesai
+ORD00065,2026-10-07,17:02,CIN261007066,Chat web,Baju satuan,pcs,3,0,24500,24500,QRIS,Gang Musang,350,selesai
+ORD00066,2026-10-07,18:10,CIN261007065,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,5000,22500,27500,cash,Kukusan,600,selesai
+ORD00067,2026-10-07,18:21,CIN261007059,Chat web,Jaket,pcs,1,0,10500,10500,QRIS,Pondok Cina,300,diambil
+ORD00068,2026-10-07,18:35,CIN261007067,WhatsApp,Jaket,pcs,5,5000,50000,55000,QRIS,Beji,900,selesai
+ORD00069,2026-10-07,20:32,CIN261007068,WhatsApp,Jas pengantin,pcs,1,0,13500,13500,cash,Kemiri Muka,450,selesai
+ORD00070,2026-10-07,20:34,CIN261007069,Datang langsung,Celana bahan,pcs,6,0,49500,49500,cash,Gang Musang,350,selesai
+ORD00071,2026-10-08,08:40,CIN261008076,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Gang Musang,350,selesai
+ORD00072,2026-10-08,11:49,CIN261008079,WhatsApp,Cuci setrika kiloan 1 hari,kg,5,0,31000,31000,QRIS,Pondok Cina,300,selesai
+ORD00073,2026-10-08,12:19,CIN261008077,WhatsApp,Cuci setrika kiloan 3 hari,kg,7,5000,27000,32000,QRIS,Margonda,700,selesai
+ORD00074,2026-10-08,12:38,CIN261008073,Chat web,Jas pengantin,pcs,2,5000,25500,30500,QRIS,Depok Baru,1200,selesai
+ORD00075,2026-10-08,13:38,CIN261008074,Chat web,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,cash,Depok Baru,1200,selesai
+ORD00076,2026-10-08,16:17,CIN261008078,Chat web,Jaket,pcs,6,0,61500,61500,QRIS,Pondok Cina,300,selesai
+ORD00077,2026-10-08,18:00,CIN261008080,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,5000,21500,26500,cash,Margonda,700,selesai
+ORD00078,2026-10-08,18:14,CIN261008072,Chat web,Jas almamater,pcs,3,5000,25000,30000,QRIS,Margonda,700,selesai
+ORD00079,2026-10-08,18:30,CIN261008075,WhatsApp,Cuci setrika kiloan 1 hari,kg,8,0,49500,49500,cash,Gang Musang,350,diproses
+ORD00080,2026-10-08,18:58,CIN261008081,WhatsApp,Celana bahan,pcs,3,0,24500,24500,QRIS,Gang Musang,350,selesai
+ORD00081,2026-10-08,20:54,CIN261008071,WhatsApp,Jas almamater,pcs,2,5000,16000,21000,QRIS,Beji,900,selesai
+ORD00082,2026-10-09,09:51,CIN261009088,Datang langsung,Jaket,pcs,6,5000,59500,64500,QRIS,Margonda,700,selesai
+ORD00083,2026-10-09,10:37,CIN261009085,Chat web,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,QRIS,Kukusan,600,diambil
+ORD00084,2026-10-09,11:51,CIN261009087,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,cash,Pondok Cina,300,selesai
+ORD00085,2026-10-09,11:57,CIN261009092,Datang langsung,Kemeja,pcs,5,0,55000,55000,cash,Pondok Cina,300,diambil
+ORD00086,2026-10-09,14:00,CIN261009084,Chat web,Baju satuan,pcs,4,5000,31500,36500,QRIS,Beji,900,selesai
+ORD00087,2026-10-09,14:07,CIN261009082,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Gang Musang,350,selesai
+ORD00088,2026-10-09,14:58,CIN261009089,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,0,24500,24500,QRIS,Kemiri Muka,450,selesai
+ORD00089,2026-10-09,15:47,CIN261009086,WhatsApp,Jas almamater,pcs,6,0,53500,53500,QRIS,Pondok Cina,300,selesai
+ORD00090,2026-10-09,15:47,CIN261009091,Datang langsung,Cuci setrika kiloan 3 hari,kg,25,5000,101000,106000,cash,Perumahan Griya Asri,800,diambil
+ORD00091,2026-10-09,18:32,CIN261009083,Chat web,Cuci setrika kiloan 3 hari,kg,26,0,107000,107000,QRIS,Kemiri Muka,450,selesai
+ORD00092,2026-10-09,18:44,CIN261009090,Chat web,Cuci setrika kiloan 1 hari,kg,7,0,42500,42500,QRIS,Gang Musang,350,selesai
+ORD00093,2026-10-10,09:11,CIN261010095,Chat web,Cuci setrika kiloan 2 hari,kg,5,5000,22500,27500,cash,Perumahan Griya Asri,800,selesai
+ORD00094,2026-10-10,09:39,CIN261010102,WhatsApp,Kemeja,pcs,1,5000,9500,14500,QRIS,Margonda,700,diproses
+ORD00095,2026-10-10,10:05,CIN261010103,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,cash,Pondok Cina,300,selesai
+ORD00096,2026-10-10,14:12,CIN261010098,WhatsApp,Jaket,pcs,3,5000,29500,34500,QRIS,Kukusan,600,diambil
+ORD00097,2026-10-10,15:07,CIN261010093,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00098,2026-10-10,15:28,CIN261010104,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Gang Musang,350,diambil
+ORD00099,2026-10-10,16:31,CIN261010099,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,cash,Margonda,700,selesai
+ORD00100,2026-10-10,16:54,CIN261010094,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Pondok Cina,300,diproses
+ORD00101,2026-10-10,17:15,CIN261010097,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,0,24000,24000,QRIS,Pondok Cina,300,selesai
+ORD00102,2026-10-10,18:39,CIN261010100,WhatsApp,Cuci setrika kiloan 2 hari,kg,4,0,19000,19000,cash,Kemiri Muka,450,selesai
+ORD00103,2026-10-10,18:58,CIN261010096,Datang langsung,Cuci setrika kiloan 3 hari,kg,8,5000,31500,36500,cash,Margonda,700,selesai
+ORD00104,2026-10-10,19:06,CIN261010101,Chat web,Cuci setrika kiloan 3 hari,kg,6,0,24500,24500,QRIS,Pondok Cina,300,diproses
+ORD00105,2026-10-12,09:57,CIN261012105,Chat web,Cuci setrika kiloan 2 hari,kg,4,5000,17000,22000,QRIS,Perumahan Griya Asri,800,diambil
+ORD00106,2026-10-12,10:14,CIN261012108,Chat web,Celana bahan,pcs,3,5000,23000,28000,cash,Perumahan Griya Asri,800,diambil
+ORD00107,2026-10-12,10:49,CIN261012109,WhatsApp,Celana bahan,pcs,2,0,16500,16500,QRIS,Pondok Cina,300,selesai
+ORD00108,2026-10-12,13:06,CIN261012113,Chat web,Cuci setrika kiloan 2 hari,kg,4,5000,17000,22000,cash,Kukusan,600,selesai
+ORD00109,2026-10-12,15:04,CIN261012116,Datang langsung,Jaket,pcs,5,0,51500,51500,cash,Pondok Cina,300,selesai
+ORD00110,2026-10-12,16:42,CIN261012114,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,5000,22500,27500,cash,Kukusan,600,selesai
+ORD00111,2026-10-12,17:34,CIN261012115,Chat web,Baju satuan,pcs,4,0,32000,32000,QRIS,Gang Musang,350,diambil
+ORD00112,2026-10-12,18:00,CIN261012112,Datang langsung,Celana bahan,pcs,5,0,41000,41000,cash,Kemiri Muka,450,selesai
+ORD00113,2026-10-12,18:22,CIN261012111,Chat web,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,QRIS,Kukusan,600,selesai
+ORD00114,2026-10-12,18:32,CIN261012107,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,0,16000,16000,cash,Gang Musang,350,diambil
+ORD00115,2026-10-12,19:41,CIN261012106,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,cash,Kukusan,600,selesai
+ORD00116,2026-10-12,20:21,CIN261012110,Chat web,Baju satuan,pcs,2,5000,15000,20000,QRIS,Depok Baru,1200,diproses
+ORD00117,2026-10-13,08:01,CIN261013125,WhatsApp,Cuci setrika kiloan same day,kg,6,0,49500,49500,cash,Pondok Cina,300,selesai
+ORD00118,2026-10-13,15:23,CIN261013121,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,16000,16000,cash,Kemiri Muka,450,selesai
+ORD00119,2026-10-13,15:44,CIN261013127,Datang langsung,Cuci setrika kiloan 2 hari,kg,3,0,14500,14500,cash,Gang Musang,350,selesai
+ORD00120,2026-10-13,15:53,CIN261013118,Chat web,Cuci setrika kiloan 3 hari,kg,6,5000,23000,28000,cash,Margonda,700,selesai
+ORD00121,2026-10-13,17:59,CIN261013123,Datang langsung,Cuci setrika kiloan 1 hari,kg,3,0,18500,18500,cash,Gang Musang,350,selesai
+ORD00122,2026-10-13,18:08,CIN261013120,WhatsApp,Cuci setrika kiloan 2 hari,kg,6,0,29000,29000,cash,Pondok Cina,300,diambil
+ORD00123,2026-10-13,18:14,CIN261013126,WhatsApp,Jas almamater,pcs,3,5000,24500,29500,QRIS,Perumahan Griya Asri,800,selesai
+ORD00124,2026-10-13,18:29,CIN261013119,WhatsApp,Cuci setrika kiloan 3 hari,kg,12,5000,47000,52000,cash,Kukusan,600,selesai
+ORD00125,2026-10-13,19:07,CIN261013117,Chat web,Cuci setrika kiloan 2 hari,kg,5,0,24000,24000,QRIS,Gang Musang,350,selesai
+ORD00126,2026-10-13,19:33,CIN261013122,Datang langsung,Jaket,pcs,6,0,61500,61500,QRIS,Pondok Cina,300,diproses
+ORD00127,2026-10-13,20:29,CIN261013124,Datang langsung,Celana bahan,pcs,1,5000,6500,11500,cash,Perumahan Griya Asri,800,selesai
+ORD00128,2026-10-14,08:33,CIN261014137,Chat web,Jas pengantin,pcs,3,5000,39500,44500,QRIS,Beji,900,selesai
+ORD00129,2026-10-14,10:10,CIN261014129,Chat web,Celana bahan,pcs,5,0,41000,41000,cash,Pondok Cina,300,selesai
+ORD00130,2026-10-14,11:46,CIN261014133,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,cash,Pondok Cina,300,diambil
+ORD00131,2026-10-14,12:29,CIN261014128,WhatsApp,Cuci setrika kiloan 3 hari,kg,5,5000,18500,23500,QRIS,Margonda,700,diambil
+ORD00132,2026-10-14,14:26,CIN261014138,Chat web,Cuci setrika kiloan 1 hari,kg,15,0,92000,92000,QRIS,Pondok Cina,300,selesai
+ORD00133,2026-10-14,14:49,CIN261014134,Chat web,Cuci setrika kiloan 3 hari,kg,7,0,28000,28000,QRIS,Kemiri Muka,450,selesai
+ORD00134,2026-10-14,16:53,CIN261014131,Datang langsung,Jas almamater,pcs,3,0,26000,26000,QRIS,Kemiri Muka,450,diambil
+ORD00135,2026-10-14,18:07,CIN261014139,WhatsApp,Cuci setrika kiloan 1 hari,kg,3,0,18500,18500,cash,Kemiri Muka,450,selesai
+ORD00136,2026-10-14,19:27,CIN261014132,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,cash,Pondok Cina,300,selesai
+ORD00137,2026-10-14,20:33,CIN261014130,WhatsApp,Cuci setrika kiloan 2 hari,kg,3,0,14500,14500,cash,Kemiri Muka,450,selesai
+ORD00138,2026-10-14,20:38,CIN261014135,Chat web,Cuci setrika kiloan 3 hari,kg,5,0,20000,20000,cash,Kemiri Muka,450,selesai
+ORD00139,2026-10-14,20:50,CIN261014136,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,QRIS,Pondok Cina,300,selesai
+ORD00140,2026-10-15,09:01,CIN261015147,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,0,16000,16000,cash,Pondok Cina,300,diambil
+ORD00141,2026-10-15,09:47,CIN261015146,Chat web,Cuci setrika kiloan 3 hari,kg,5,0,20000,20000,cash,Kemiri Muka,450,diproses
+ORD00142,2026-10-15,11:21,CIN261015143,Chat web,Cuci setrika kiloan 1 hari,kg,2,5000,11000,16000,QRIS,Kukusan,600,selesai
+ORD00143,2026-10-15,11:36,CIN261015149,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,cash,Margonda,700,selesai
+ORD00144,2026-10-15,14:41,CIN261015145,WhatsApp,Cuci setrika kiloan 3 hari,kg,5,5000,19000,24000,QRIS,Depok Baru,1200,diproses
+ORD00145,2026-10-15,15:22,CIN261015141,Datang langsung,Kemeja,pcs,4,5000,42500,47500,cash,Beji,900,selesai
+ORD00146,2026-10-15,16:40,CIN261015142,Chat web,Jas pengantin,pcs,6,0,82000,82000,cash,Kemiri Muka,450,selesai
+ORD00147,2026-10-15,19:14,CIN261015144,WhatsApp,Cuci setrika kiloan 1 hari,kg,2,5000,10500,15500,cash,Beji,900,selesai
+ORD00148,2026-10-15,19:45,CIN261015140,WhatsApp,Cuci setrika kiloan 1 hari,kg,3,5000,17000,22000,cash,Depok Baru,1200,selesai
+ORD00149,2026-10-15,20:29,CIN261015148,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,cash,Kemiri Muka,450,selesai
+ORD00150,2026-10-15,20:36,CIN261015150,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,QRIS,Margonda,700,selesai
+ORD00151,2026-10-16,08:33,CIN261016157,WhatsApp,Jaket,pcs,2,5000,19000,24000,cash,Kukusan,600,selesai
+ORD00152,2026-10-16,09:58,CIN261016161,Datang langsung,Jaket,pcs,5,0,51500,51500,cash,Pondok Cina,300,selesai
+ORD00153,2026-10-16,10:29,CIN261016156,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,cash,Pondok Cina,300,diambil
+ORD00154,2026-10-16,11:18,CIN261016160,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,cash,Beji,900,diambil
+ORD00155,2026-10-16,12:00,CIN261016153,Chat web,Cuci setrika kiloan 3 hari,kg,7,5000,27000,32000,cash,Perumahan Griya Asri,800,diambil
+ORD00156,2026-10-16,12:12,CIN261016158,WhatsApp,Cuci setrika kiloan 3 hari,kg,7,0,29000,29000,QRIS,Pondok Cina,300,selesai
+ORD00157,2026-10-16,12:48,CIN261016152,WhatsApp,Jas almamater,pcs,1,0,10000,10000,QRIS,Gang Musang,350,selesai
+ORD00158,2026-10-16,16:19,CIN261016155,WhatsApp,Cuci setrika kiloan 2 hari,kg,12,0,57500,57500,QRIS,Pondok Cina,300,selesai
+ORD00159,2026-10-16,17:27,CIN261016154,Datang langsung,Baju satuan,pcs,4,5000,31500,36500,cash,Kukusan,600,selesai
+ORD00160,2026-10-16,19:01,CIN261016159,Datang langsung,Jaket,pcs,1,0,10500,10500,QRIS,Pondok Cina,300,selesai
+ORD00161,2026-10-16,19:51,CIN261016151,Chat web,Jaket,pcs,3,0,31000,31000,cash,Pondok Cina,300,selesai
+ORD00162,2026-10-17,08:12,CIN261017170,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,5000,19000,24000,cash,Beji,900,selesai
+ORD00163,2026-10-17,10:59,CIN261017162,Datang langsung,Cuci setrika kiloan 2 hari,kg,8,0,38500,38500,cash,Pondok Cina,300,selesai
+ORD00164,2026-10-17,11:17,CIN261017166,Chat web,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,cash,Perumahan Griya Asri,800,selesai
+ORD00165,2026-10-17,11:44,CIN261017172,WhatsApp,Baju satuan,pcs,4,0,33000,33000,QRIS,Kemiri Muka,450,diambil
+ORD00166,2026-10-17,12:33,CIN261017168,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Gang Musang,350,selesai
+ORD00167,2026-10-17,13:33,CIN261017165,WhatsApp,Kemeja,pcs,4,0,44000,44000,cash,Pondok Cina,300,selesai
+ORD00168,2026-10-17,16:00,CIN261017169,Chat web,Cuci setrika kiloan 3 hari,kg,7,5000,27000,32000,cash,Margonda,700,selesai
+ORD00169,2026-10-17,16:15,CIN261017163,WhatsApp,Baju satuan,pcs,4,5000,31500,36500,QRIS,Margonda,700,selesai
+ORD00170,2026-10-17,16:32,CIN261017164,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,QRIS,Pondok Cina,300,selesai
+ORD00171,2026-10-17,18:02,CIN261017167,Chat web,Jas almamater,pcs,4,0,35500,35500,cash,Gang Musang,350,selesai
+ORD00172,2026-10-17,20:32,CIN261017171,WhatsApp,Jas pengantin,pcs,1,0,13000,13000,QRIS,Pondok Cina,300,selesai
+ORD00173,2026-10-19,10:16,CIN261019174,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,cash,Pondok Cina,300,diproses
+ORD00174,2026-10-19,12:30,CIN261019179,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Kemiri Muka,450,selesai
+ORD00175,2026-10-19,13:07,CIN261019175,Datang langsung,Celana bahan,pcs,6,0,49000,49000,QRIS,Gang Musang,350,selesai
+ORD00176,2026-10-19,13:33,CIN261019177,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Kemiri Muka,450,selesai
+ORD00177,2026-10-19,14:20,CIN261019173,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,5000,22500,27500,cash,Perumahan Griya Asri,800,selesai
+ORD00178,2026-10-19,14:42,CIN261019182,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Kemiri Muka,450,selesai
+ORD00179,2026-10-19,15:14,CIN261019180,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,5000,22500,27500,cash,Perumahan Griya Asri,800,selesai
+ORD00180,2026-10-19,15:18,CIN261019176,Chat web,Cuci setrika kiloan 1 hari,kg,4,0,24500,24500,cash,Pondok Cina,300,selesai
+ORD00181,2026-10-19,17:15,CIN261019181,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,5000,22500,27500,cash,Perumahan Griya Asri,800,selesai
+ORD00182,2026-10-19,18:53,CIN261019178,Datang langsung,Celana bahan,pcs,5,5000,39500,44500,cash,Margonda,700,selesai
+ORD00183,2026-10-19,19:14,CIN261019183,WhatsApp,Cuci setrika kiloan 3 hari,kg,5,0,20500,20500,cash,Pondok Cina,300,selesai
+ORD00184,2026-10-20,09:13,CIN261020193,Datang langsung,Cuci setrika kiloan 2 hari,kg,10,5000,46500,51500,QRIS,Kukusan,600,selesai
+ORD00185,2026-10-20,10:15,CIN261020189,Chat web,Cuci setrika kiloan 3 hari,kg,6,0,24500,24500,cash,Gang Musang,350,selesai
+ORD00186,2026-10-20,11:14,CIN261020188,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Pondok Cina,300,diproses
+ORD00187,2026-10-20,13:33,CIN261020190,WhatsApp,Jas pengantin,pcs,3,0,41000,41000,cash,Pondok Cina,300,selesai
+ORD00188,2026-10-20,14:04,CIN261020185,Datang langsung,Jaket,pcs,1,5000,8500,13500,QRIS,Kukusan,600,selesai
+ORD00189,2026-10-20,14:36,CIN261020194,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,QRIS,Kukusan,600,diambil
+ORD00190,2026-10-20,14:57,CIN261020192,WhatsApp,Celana bahan,pcs,4,5000,31500,36500,cash,Depok Baru,1200,selesai
+ORD00191,2026-10-20,16:20,CIN261020191,Chat web,Cuci setrika kiloan 3 hari,kg,3,0,12500,12500,cash,Kemiri Muka,450,selesai
+ORD00192,2026-10-20,16:47,CIN261020184,Datang langsung,Jas almamater,pcs,1,5000,7500,12500,QRIS,Margonda,700,selesai
+ORD00193,2026-10-20,17:35,CIN261020187,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,16000,16000,cash,Kemiri Muka,450,selesai
+ORD00194,2026-10-20,19:33,CIN261020186,Datang langsung,Jaket,pcs,5,5000,50000,55000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00195,2026-10-21,08:11,CIN261021202,Chat web,Cuci setrika kiloan 3 hari,kg,3,0,12500,12500,QRIS,Pondok Cina,300,diambil
+ORD00196,2026-10-21,08:25,CIN261021204,Chat web,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,cash,Perumahan Griya Asri,800,selesai
+ORD00197,2026-10-21,09:09,CIN261021200,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,0,24500,24500,cash,Gang Musang,350,diambil
+ORD00198,2026-10-21,09:41,CIN261021206,Chat web,Jaket,pcs,2,5000,18500,23500,cash,Depok Baru,1200,diambil
+ORD00199,2026-10-21,10:05,CIN261021198,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,cash,Gang Musang,350,diambil
+ORD00200,2026-10-21,11:55,CIN261021205,Chat web,Jaket,pcs,5,0,51500,51500,QRIS,Pondok Cina,300,selesai
+ORD00201,2026-10-21,12:17,CIN261021199,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,5000,8000,13000,cash,Kukusan,600,selesai
+ORD00202,2026-10-21,13:17,CIN261021197,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,5000,14500,19500,cash,Depok Baru,1200,selesai
+ORD00203,2026-10-21,13:44,CIN261021195,WhatsApp,Cuci setrika kiloan 2 hari,kg,7,0,33000,33000,QRIS,Kemiri Muka,450,selesai
+ORD00204,2026-10-21,14:01,CIN261021196,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,cash,Kemiri Muka,450,selesai
+ORD00205,2026-10-21,14:04,CIN261021203,WhatsApp,Cuci setrika kiloan 3 hari,kg,25,5000,101000,106000,cash,Kukusan,600,selesai
+ORD00206,2026-10-21,17:32,CIN261021201,WhatsApp,Jaket,pcs,5,0,51500,51500,cash,Pondok Cina,300,selesai
+ORD00207,2026-10-22,08:25,CIN261022207,Chat web,Jas pengantin,pcs,1,0,13500,13500,cash,Pondok Cina,300,selesai
+ORD00208,2026-10-22,12:28,CIN261022211,WhatsApp,Jaket,pcs,1,5000,8500,13500,cash,Beji,900,selesai
+ORD00209,2026-10-22,12:34,CIN261022209,Datang langsung,Cuci setrika kiloan 2 hari,kg,3,0,14500,14500,QRIS,Gang Musang,350,selesai
+ORD00210,2026-10-22,13:11,CIN261022210,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,QRIS,Depok Baru,1200,selesai
+ORD00211,2026-10-22,16:46,CIN261022214,WhatsApp,Baju satuan,pcs,6,0,49500,49500,cash,Pondok Cina,300,diambil
+ORD00212,2026-10-22,17:05,CIN261022208,Datang langsung,Cuci setrika kiloan 2 hari,kg,10,0,47500,47500,QRIS,Kemiri Muka,450,diambil
+ORD00213,2026-10-22,17:10,CIN261022213,Chat web,Baju satuan,pcs,6,5000,48000,53000,QRIS,Kukusan,600,selesai
+ORD00214,2026-10-22,18:59,CIN261022217,Datang langsung,Baju satuan,pcs,4,0,32500,32500,QRIS,Gang Musang,350,selesai
+ORD00215,2026-10-22,19:34,CIN261022216,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,QRIS,Kemiri Muka,450,selesai
+ORD00216,2026-10-22,19:43,CIN261022215,WhatsApp,Kemeja,pcs,2,0,21500,21500,cash,Pondok Cina,300,selesai
+ORD00217,2026-10-22,20:22,CIN261022212,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,0,24000,24000,QRIS,Pondok Cina,300,selesai
+ORD00218,2026-10-23,08:15,CIN261023225,WhatsApp,Cuci setrika kiloan same day,kg,6,0,48500,48500,QRIS,Gang Musang,350,diambil
+ORD00219,2026-10-23,08:47,CIN261023218,Datang langsung,Cuci setrika kiloan 1 hari,kg,5,5000,29000,34000,cash,Margonda,700,selesai
+ORD00220,2026-10-23,08:57,CIN261023224,Datang langsung,Cuci setrika kiloan 2 hari,kg,10,5000,46500,51500,QRIS,Depok Baru,1200,diambil
+ORD00221,2026-10-23,10:07,CIN261023219,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,5000,6500,11500,QRIS,Margonda,700,diambil
+ORD00222,2026-10-23,10:30,CIN261023223,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Kemiri Muka,450,selesai
+ORD00223,2026-10-23,13:44,CIN261023228,WhatsApp,Cuci setrika kiloan 2 hari,kg,2,5000,8000,13000,QRIS,Margonda,700,selesai
+ORD00224,2026-10-23,14:55,CIN261023226,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,QRIS,Pondok Cina,300,selesai
+ORD00225,2026-10-23,15:20,CIN261023221,WhatsApp,Cuci setrika kiloan 1 hari,kg,2,0,12500,12500,QRIS,Kemiri Muka,450,selesai
+ORD00226,2026-10-23,18:48,CIN261023222,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,cash,Pondok Cina,300,selesai
+ORD00227,2026-10-23,19:39,CIN261023220,Chat web,Cuci setrika kiloan 1 hari,kg,4,5000,23000,28000,cash,Margonda,700,diambil
+ORD00228,2026-10-23,20:41,CIN261023227,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,0,16000,16000,cash,Pondok Cina,300,selesai
+ORD00229,2026-10-24,09:03,CIN261024229,WhatsApp,Jas pengantin,pcs,6,0,82000,82000,QRIS,Gang Musang,350,selesai
+ORD00230,2026-10-24,09:28,CIN261024234,Chat web,Cuci setrika kiloan 2 hari,kg,6,5000,26500,31500,QRIS,Margonda,700,selesai
+ORD00231,2026-10-24,09:57,CIN261024239,Chat web,Cuci setrika kiloan 1 hari,kg,4,5000,23000,28000,QRIS,Margonda,700,diambil
+ORD00232,2026-10-24,10:39,CIN261024237,Chat web,Jaket,pcs,3,0,31000,31000,cash,Kemiri Muka,450,diambil
+ORD00233,2026-10-24,14:17,CIN261024238,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,20000,20000,QRIS,Pondok Cina,300,selesai
+ORD00234,2026-10-24,15:05,CIN261024233,Datang langsung,Cuci setrika kiloan 1 hari,kg,18,0,110373,110373,QRIS,Pondok Cina,300,selesai
+ORD00235,2026-10-24,15:37,CIN261024236,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,5000,15000,20000,QRIS,Beji,900,selesai
+ORD00236,2026-10-24,16:39,CIN261024231,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,0,24000,24000,QRIS,Gang Musang,350,diambil
+ORD00237,2026-10-24,17:23,CIN261024235,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Pondok Cina,300,selesai
+ORD00238,2026-10-24,20:14,CIN261024230,WhatsApp,Cuci setrika kiloan 2 hari,kg,3,5000,13000,18000,QRIS,Margonda,700,diambil
+ORD00239,2026-10-24,20:36,CIN261024232,Chat web,Cuci setrika kiloan 2 hari,kg,3,5000,13000,18000,QRIS,Margonda,700,diambil
+ORD00240,2026-10-26,08:41,CIN261026244,Datang langsung,Jaket,pcs,2,5000,19000,24000,QRIS,Margonda,700,diproses
+ORD00241,2026-10-26,09:47,CIN261026245,Chat web,Cuci setrika kiloan 2 hari,kg,2,5000,8000,13000,QRIS,Kukusan,600,selesai
+ORD00242,2026-10-26,10:07,CIN261026248,Datang langsung,Cuci setrika kiloan same day,kg,5,0,41000,41000,QRIS,Pondok Cina,300,selesai
+ORD00243,2026-10-26,10:08,CIN261026250,Datang langsung,Jas almamater,pcs,3,5000,25000,30000,QRIS,Kukusan,600,selesai
+ORD00244,2026-10-26,11:35,CIN261026247,WhatsApp,Kemeja,pcs,2,5000,20500,25500,cash,Kukusan,600,diambil
+ORD00245,2026-10-26,13:11,CIN261026240,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Pondok Cina,300,selesai
+ORD00246,2026-10-26,13:26,CIN261026249,Chat web,Jas almamater,pcs,6,5000,52000,57000,cash,Kukusan,600,selesai
+ORD00247,2026-10-26,15:41,CIN261026242,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,5000,11000,16000,QRIS,Kukusan,600,selesai
+ORD00248,2026-10-26,17:38,CIN261026241,Chat web,Cuci setrika kiloan 2 hari,kg,3,0,14500,14500,QRIS,Pondok Cina,300,selesai
+ORD00249,2026-10-26,19:16,CIN261026246,Chat web,Jas almamater,pcs,5,0,44500,44500,cash,Pondok Cina,300,diambil
+ORD00250,2026-10-26,20:37,CIN261026243,Datang langsung,Cuci setrika kiloan 3 hari,kg,21,5000,85000,90000,QRIS,Kukusan,600,diproses
+ORD00251,2026-10-27,08:16,CIN261027255,Chat web,Jas pengantin,pcs,1,0,13500,13500,cash,Pondok Cina,300,selesai
+ORD00252,2026-10-27,09:17,CIN261027258,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,QRIS,Pondok Cina,300,selesai
+ORD00253,2026-10-27,12:07,CIN261027260,Datang langsung,Cuci setrika kiloan 3 hari,kg,26,0,107000,107000,cash,Pondok Cina,300,diambil
+ORD00254,2026-10-27,15:12,CIN261027259,Chat web,Cuci setrika kiloan 3 hari,kg,6,0,24500,24500,QRIS,Pondok Cina,300,diproses
+ORD00255,2026-10-27,16:31,CIN261027256,WhatsApp,Cuci setrika kiloan 1 hari,kg,4,0,24500,24500,QRIS,Pondok Cina,300,diproses
+ORD00256,2026-10-27,17:53,CIN261027251,Datang langsung,Celana bahan,pcs,4,0,32500,32500,cash,Gang Musang,350,selesai
+ORD00257,2026-10-27,17:55,CIN261027261,Chat web,Celana bahan,pcs,6,5000,48000,53000,cash,Beji,900,selesai
+ORD00258,2026-10-27,17:59,CIN261027252,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,5000,18500,23500,cash,Kukusan,600,selesai
+ORD00259,2026-10-27,19:16,CIN261027254,Chat web,Cuci setrika kiloan 1 hari,kg,6,0,37000,37000,cash,Pondok Cina,300,selesai
+ORD00260,2026-10-27,20:10,CIN261027257,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,cash,Pondok Cina,300,diambil
+ORD00261,2026-10-27,20:15,CIN261027253,Datang langsung,Cuci setrika kiloan 1 hari,kg,2,0,12500,12500,QRIS,Kemiri Muka,450,selesai
+ORD00262,2026-10-28,08:33,CIN261028271,Chat web,Kemeja,pcs,2,0,22000,22000,cash,Pondok Cina,300,selesai
+ORD00263,2026-10-28,08:49,CIN261028262,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,5000,15000,20000,QRIS,Kukusan,600,selesai
+ORD00264,2026-10-28,09:01,CIN261028272,Datang langsung,Cuci setrika kiloan 2 hari,kg,3,5000,13000,18000,QRIS,Depok Baru,1200,selesai
+ORD00265,2026-10-28,09:45,CIN261028269,Datang langsung,Jas almamater,pcs,4,5000,34000,39000,cash,Depok Baru,1200,selesai
+ORD00266,2026-10-28,10:51,CIN261028270,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,0,12500,12500,QRIS,Pondok Cina,300,selesai
+ORD00267,2026-10-28,14:34,CIN261028263,Datang langsung,Cuci setrika kiloan 1 hari,kg,15,0,92500,92500,cash,Gang Musang,350,selesai
+ORD00268,2026-10-28,14:52,CIN261028267,WhatsApp,Cuci setrika kiloan 3 hari,kg,5,5000,19000,24000,QRIS,Kukusan,600,selesai
+ORD00269,2026-10-28,14:59,CIN261028268,WhatsApp,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Kemiri Muka,450,diambil
+ORD00270,2026-10-28,16:39,CIN261028273,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,5000,19000,24000,QRIS,Margonda,700,selesai
+ORD00271,2026-10-28,16:48,CIN261028266,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,0,24000,24000,QRIS,Gang Musang,350,diambil
+ORD00272,2026-10-28,20:20,CIN261028265,Chat web,Cuci setrika kiloan 2 hari,kg,23,0,110500,110500,cash,Kemiri Muka,450,diambil
+ORD00273,2026-10-28,20:34,CIN261028264,WhatsApp,Cuci setrika kiloan 3 hari,kg,7,5000,27000,32000,QRIS,Margonda,700,selesai
+ORD00274,2026-10-29,11:18,CIN261029284,Datang langsung,Cuci setrika kiloan 2 hari,kg,3,0,14500,14500,QRIS,Pondok Cina,300,selesai
+ORD00275,2026-10-29,11:42,CIN261029276,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,5000,23000,28000,QRIS,Depok Baru,1200,selesai
+ORD00276,2026-10-29,11:51,CIN261029274,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,5000,23000,28000,cash,Kukusan,600,selesai
+ORD00277,2026-10-29,12:05,CIN261029282,WhatsApp,Cuci setrika kiloan 2 hari,kg,10,0,48000,48000,cash,Kemiri Muka,450,selesai
+ORD00278,2026-10-29,12:33,CIN261029275,WhatsApp,Cuci setrika kiloan 3 hari,kg,5,5000,19000,24000,QRIS,Kukusan,600,selesai
+ORD00279,2026-10-29,13:28,CIN261029280,Chat web,Cuci setrika kiloan 3 hari,kg,5,0,20500,20500,QRIS,Pondok Cina,300,selesai
+ORD00280,2026-10-29,15:51,CIN261029277,Chat web,Cuci setrika kiloan 2 hari,kg,4,0,18500,18500,QRIS,Pondok Cina,300,selesai
+ORD00281,2026-10-29,16:10,CIN261029279,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,12500,12500,QRIS,Gang Musang,350,selesai
+ORD00282,2026-10-29,17:59,CIN261029278,Datang langsung,Cuci setrika kiloan 3 hari,kg,22,5000,89000,94000,QRIS,Kukusan,600,selesai
+ORD00283,2026-10-29,18:28,CIN261029281,Chat web,Cuci setrika kiloan 3 hari,kg,8,5000,31500,36500,cash,Margonda,700,selesai
+ORD00284,2026-10-29,20:46,CIN261029283,WhatsApp,Cuci setrika kiloan 1 hari,kg,3,0,18000,18000,cash,Pondok Cina,300,selesai
+ORD00285,2026-10-30,08:21,CIN261030289,Datang langsung,Jaket,pcs,6,5000,60000,65000,cash,Margonda,700,selesai
+ORD00286,2026-10-30,08:22,CIN261030294,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,5000,22500,27500,cash,Margonda,700,selesai
+ORD00287,2026-10-30,08:48,CIN261030290,Datang langsung,Jas pengantin,pcs,3,5000,39500,44500,QRIS,Beji,900,selesai
+ORD00288,2026-10-30,09:49,CIN261030293,Chat web,Jas pengantin,pcs,3,0,41000,41000,QRIS,Kemiri Muka,450,selesai
+ORD00289,2026-10-30,12:06,CIN261030292,Chat web,Baju satuan,pcs,1,5000,6000,11000,QRIS,Beji,900,selesai
+ORD00290,2026-10-30,14:15,CIN261030291,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,10000,10000,cash,Pondok Cina,300,selesai
+ORD00291,2026-10-30,14:16,CIN261030286,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,5000,15000,20000,cash,Kukusan,600,selesai
+ORD00292,2026-10-30,15:24,CIN261030288,WhatsApp,Cuci setrika kiloan 2 hari,kg,6,5000,27000,32000,cash,Perumahan Griya Asri,800,selesai
+ORD00293,2026-10-30,15:33,CIN261030285,WhatsApp,Cuci setrika kiloan 3 hari,kg,8,5000,31500,36500,QRIS,Beji,900,selesai
+ORD00294,2026-10-30,16:02,CIN261030287,Datang langsung,Cuci setrika kiloan 1 hari,kg,6,5000,35500,40500,cash,Depok Baru,1200,selesai
+ORD00295,2026-10-30,17:37,CIN261030295,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,0,10000,10000,cash,Kemiri Muka,450,selesai
+ORD00296,2026-10-31,09:08,CIN261031300,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,16500,16500,QRIS,Pondok Cina,300,selesai
+ORD00297,2026-10-31,09:55,CIN261031301,WhatsApp,Jas almamater,pcs,6,0,53500,53500,cash,Gang Musang,350,diambil
+ORD00298,2026-10-31,10:50,CIN261031305,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00299,2026-10-31,12:45,CIN261031297,WhatsApp,Cuci setrika kiloan same day,kg,4,0,33000,33000,QRIS,Pondok Cina,300,selesai
+ORD00300,2026-10-31,13:47,CIN261031302,Chat web,Cuci setrika kiloan 2 hari,kg,10,5000,46500,51500,QRIS,Perumahan Griya Asri,800,selesai
+ORD00301,2026-10-31,13:53,CIN261031306,WhatsApp,Jas pengantin,pcs,6,5000,80500,85500,QRIS,Margonda,700,selesai
+ORD00302,2026-10-31,15:31,CIN261031299,Datang langsung,Kemeja,pcs,3,5000,31500,36500,QRIS,Kukusan,600,diambil
+ORD00303,2026-10-31,16:19,CIN261031304,WhatsApp,Jas pengantin,pcs,6,0,82000,82000,cash,Kemiri Muka,450,diambil
+ORD00304,2026-10-31,17:06,CIN261031298,Chat web,Cuci setrika kiloan 2 hari,kg,6,5000,27000,32000,cash,Perumahan Griya Asri,800,selesai
+ORD00305,2026-10-31,18:37,CIN261031303,Datang langsung,Cuci setrika kiloan 1 hari,kg,5,5000,29500,34500,QRIS,Depok Baru,1200,selesai
+ORD00306,2026-10-31,19:36,CIN261031296,Datang langsung,Baju satuan,pcs,2,0,16500,16500,QRIS,Gang Musang,350,selesai
+ORD00307,2026-11-02,08:43,CIN261102317,Datang langsung,Jas pengantin,pcs,2,0,40000,40000,cash,Pondok Cina,300,selesai
+ORD00308,2026-11-02,09:09,CIN261102309,Chat web,Cuci setrika kiloan 3 hari,kg,10,0,60000,60000,cash,Kemiri Muka,450,diambil
+ORD00309,2026-11-02,09:24,CIN261102311,Chat web,Jas pengantin,pcs,4,0,80000,80000,cash,Kemiri Muka,450,selesai
+ORD00310,2026-11-02,10:34,CIN261102310,Datang langsung,Cuci setrika kiloan 1 hari,kg,3,0,27000,27000,cash,Gang Musang,350,selesai
+ORD00311,2026-11-02,17:14,CIN261102314,Datang langsung,Kemeja,pcs,1,0,16000,16000,cash,Pondok Cina,300,selesai
+ORD00312,2026-11-02,17:31,CIN261102312,Chat web,Jas almamater,pcs,3,0,39000,39000,cash,Pondok Cina,300,selesai
+ORD00313,2026-11-02,18:39,CIN261102315,WhatsApp,Baju satuan,pcs,5,0,60000,60000,QRIS,Pondok Cina,300,selesai
+ORD00314,2026-11-02,18:51,CIN261102308,Chat web,Celana bahan,pcs,1,0,12000,12000,cash,Kemiri Muka,450,selesai
+ORD00315,2026-11-02,19:05,CIN261102307,Datang langsung,Kemeja,pcs,3,5000,48000,53000,cash,Kukusan,600,selesai
+ORD00316,2026-11-02,20:03,CIN261102316,Datang langsung,Celana bahan,pcs,5,5000,60000,65000,QRIS,Kukusan,600,selesai
+ORD00317,2026-11-02,20:40,CIN261102313,Chat web,Cuci setrika kiloan 2 hari,kg,3,0,21000,21000,QRIS,Pondok Cina,300,selesai
+ORD00318,2026-11-03,08:23,CIN261103320,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,cash,Pondok Cina,300,selesai
+ORD00319,2026-11-03,08:23,CIN261103324,Chat web,Celana bahan,pcs,5,0,60000,60000,cash,Kemiri Muka,450,diproses
+ORD00320,2026-11-03,09:16,CIN261103327,Datang langsung,Cuci setrika kiloan 3 hari,kg,2,5000,12000,17000,cash,Margonda,700,selesai
+ORD00321,2026-11-03,11:14,CIN261103325,Chat web,Cuci setrika kiloan 2 hari,kg,3,0,21000,21000,QRIS,Pondok Cina,300,selesai
+ORD00322,2026-11-03,11:49,CIN261103322,WhatsApp,Cuci setrika kiloan 1 hari,kg,5,0,45000,45000,QRIS,Pondok Cina,300,diambil
+ORD00323,2026-11-03,11:54,CIN261103326,Datang langsung,Cuci setrika kiloan 3 hari,kg,7,5000,42000,47000,cash,Depok Baru,1200,selesai
+ORD00324,2026-11-03,15:15,CIN261103328,Datang langsung,Cuci setrika kiloan 1 hari,kg,4,0,36000,36000,cash,Kemiri Muka,450,selesai
+ORD00325,2026-11-03,16:30,CIN261103323,WhatsApp,Kemeja,pcs,6,0,96000,96000,cash,Pondok Cina,300,selesai
+ORD00326,2026-11-03,18:21,CIN261103321,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,0,36000,36000,QRIS,Gang Musang,350,selesai
+ORD00327,2026-11-03,18:24,CIN261103318,Chat web,Cuci setrika kiloan 1 hari,kg,3,0,27000,27000,QRIS,Gang Musang,350,selesai
+ORD00328,2026-11-03,20:00,CIN261103319,WhatsApp,Kemeja,pcs,3,0,48000,48000,cash,Kemiri Muka,450,selesai
+ORD00329,2026-11-04,08:42,CIN261104339,Datang langsung,Cuci setrika kiloan 2 hari,kg,6,0,42000,42000,cash,Pondok Cina,300,selesai
+ORD00330,2026-11-04,09:04,CIN261104337,WhatsApp,Celana bahan,pcs,1,0,12000,12000,cash,Pondok Cina,300,diambil
+ORD00331,2026-11-04,09:27,CIN261104329,Datang langsung,Cuci setrika kiloan 3 hari,kg,10,5000,60000,65000,cash,Margonda,700,selesai
+ORD00332,2026-11-04,10:19,CIN261104338,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,cash,Kukusan,600,selesai
+ORD00333,2026-11-04,11:41,CIN261104331,WhatsApp,Cuci setrika kiloan 2 hari,kg,2,5000,14000,19000,QRIS,Depok Baru,1200,selesai
+ORD00334,2026-11-04,13:11,CIN261104335,Chat web,Baju satuan,pcs,4,5000,48000,53000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00335,2026-11-04,13:53,CIN261104336,WhatsApp,Celana bahan,pcs,3,0,36000,36000,cash,Kemiri Muka,450,diproses
+ORD00336,2026-11-04,14:57,CIN261104334,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,0,14000,14000,cash,Pondok Cina,300,selesai
+ORD00337,2026-11-04,15:55,CIN261104330,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,cash,Pondok Cina,300,selesai
+ORD00338,2026-11-04,17:52,CIN261104332,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,0,36000,36000,QRIS,Gang Musang,350,selesai
+ORD00339,2026-11-04,18:00,CIN261104333,Chat web,Kemeja,pcs,4,0,64000,64000,QRIS,Gang Musang,350,selesai
+ORD00340,2026-11-05,11:10,CIN261105346,Chat web,Kemeja,pcs,6,5000,96000,101000,cash,Kukusan,600,selesai
+ORD00341,2026-11-05,14:10,CIN261105349,WhatsApp,Cuci setrika kiloan 1 hari,kg,12,5000,108000,113000,QRIS,Margonda,700,selesai
+ORD00342,2026-11-05,14:17,CIN261105342,Datang langsung,Kemeja,pcs,3,0,48000,48000,cash,Kemiri Muka,450,selesai
+ORD00343,2026-11-05,14:27,CIN261105344,Datang langsung,Celana bahan,pcs,2,0,24000,24000,cash,Pondok Cina,300,selesai
+ORD00344,2026-11-05,17:02,CIN261105341,WhatsApp,Cuci setrika kiloan 2 hari,kg,2,0,14000,14000,QRIS,Pondok Cina,300,diambil
+ORD00345,2026-11-05,17:57,CIN261105350,Datang langsung,Cuci setrika kiloan 2 hari,kg,4,5000,28000,33000,QRIS,Kukusan,600,selesai
+ORD00346,2026-11-05,18:36,CIN261105340,WhatsApp,Cuci setrika kiloan 2 hari,kg,2,0,14000,14000,cash,Gang Musang,350,selesai
+ORD00347,2026-11-05,18:41,CIN261105343,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Pondok Cina,300,selesai
+ORD00348,2026-11-05,18:42,CIN261105348,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Kemiri Muka,450,selesai
+ORD00349,2026-11-05,20:07,CIN261105347,Chat web,Cuci setrika kiloan 2 hari,kg,4,0,28000,28000,QRIS,Pondok Cina,300,selesai
+ORD00350,2026-11-05,20:38,CIN261105345,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00351,2026-11-06,08:08,CIN261106360,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Gang Musang,350,selesai
+ORD00352,2026-11-06,08:16,CIN261106354,Datang langsung,Jas almamater,pcs,3,5000,39000,44000,cash,Margonda,700,selesai
+ORD00353,2026-11-06,08:39,CIN261106357,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,5000,14000,19000,cash,Perumahan Griya Asri,800,selesai
+ORD00354,2026-11-06,10:35,CIN261106359,Datang langsung,Cuci setrika kiloan 2 hari,kg,8,5000,56000,61000,QRIS,Kukusan,600,selesai
+ORD00355,2026-11-06,10:50,CIN261106352,Chat web,Cuci setrika kiloan 1 hari,kg,5,5000,45000,50000,cash,Margonda,700,selesai
+ORD00356,2026-11-06,10:50,CIN261106355,Chat web,Jaket,pcs,6,0,90000,90000,cash,Kemiri Muka,450,selesai
+ORD00357,2026-11-06,11:40,CIN261106361,Chat web,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,cash,Perumahan Griya Asri,800,diambil
+ORD00358,2026-11-06,15:46,CIN261106351,WhatsApp,Jas almamater,pcs,3,0,39000,39000,cash,Pondok Cina,300,selesai
+ORD00359,2026-11-06,16:27,CIN261106353,WhatsApp,Cuci setrika kiloan 3 hari,kg,15,5000,90000,95000,cash,Margonda,700,selesai
+ORD00360,2026-11-06,18:44,CIN261106356,WhatsApp,Cuci setrika kiloan 2 hari,kg,2,5000,14000,19000,QRIS,Beji,900,selesai
+ORD00361,2026-11-06,19:13,CIN261106358,Datang langsung,Cuci setrika kiloan 2 hari,kg,3,5000,21000,26000,QRIS,Margonda,700,selesai
+ORD00362,2026-11-07,08:45,CIN261107372,Datang langsung,Cuci setrika kiloan 2 hari,kg,8,5000,56000,61000,cash,Margonda,700,selesai
+ORD00363,2026-11-07,09:34,CIN261107371,Chat web,Baju satuan,pcs,5,0,60000,60000,cash,Kemiri Muka,450,diambil
+ORD00364,2026-11-07,09:51,CIN261107366,WhatsApp,Cuci setrika kiloan 3 hari,kg,20,0,120000,120000,cash,Kemiri Muka,450,selesai
+ORD00365,2026-11-07,12:50,CIN261107363,WhatsApp,Celana bahan,pcs,5,0,60000,60000,QRIS,Gang Musang,350,selesai
+ORD00366,2026-11-07,13:59,CIN261107367,Datang langsung,Cuci setrika kiloan 2 hari,kg,7,0,49000,49000,QRIS,Pondok Cina,300,selesai
+ORD00367,2026-11-07,15:43,CIN261107362,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Kemiri Muka,450,selesai
+ORD00368,2026-11-07,16:11,CIN261107370,Datang langsung,Cuci setrika kiloan 3 hari,kg,12,5000,72000,77000,cash,Margonda,700,diambil
+ORD00369,2026-11-07,19:28,CIN261107368,Chat web,Jas almamater,pcs,5,0,65000,65000,QRIS,Pondok Cina,300,diambil
+ORD00370,2026-11-07,19:39,CIN261107369,Datang langsung,Kemeja,pcs,2,5000,32000,37000,cash,Kukusan,600,selesai
+ORD00371,2026-11-07,19:56,CIN261107365,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Pondok Cina,300,diambil
+ORD00372,2026-11-07,20:00,CIN261107364,WhatsApp,Jas pengantin,pcs,2,0,40000,40000,cash,Pondok Cina,300,selesai
+ORD00373,2026-11-09,08:23,CIN261109375,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00374,2026-11-09,09:54,CIN261109380,Datang langsung,Cuci setrika kiloan 3 hari,kg,7,0,42000,42000,cash,Gang Musang,350,selesai
+ORD00375,2026-11-09,11:03,CIN261109381,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,QRIS,Pondok Cina,300,selesai
+ORD00376,2026-11-09,11:08,CIN261109374,Chat web,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,cash,Pondok Cina,300,selesai
+ORD00377,2026-11-09,12:58,CIN261109373,Chat web,Cuci setrika kiloan 2 hari,kg,8,0,56000,56000,QRIS,Pondok Cina,300,selesai
+ORD00378,2026-11-09,14:50,CIN261109377,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Kemiri Muka,450,selesai
+ORD00379,2026-11-09,18:01,CIN261109382,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,5000,24000,29000,cash,Beji,900,selesai
+ORD00380,2026-11-09,18:17,CIN261109376,Datang langsung,Jaket,pcs,3,5000,45000,50000,cash,Margonda,700,selesai
+ORD00381,2026-11-09,18:23,CIN261109378,Chat web,Cuci setrika kiloan 3 hari,kg,21,5000,126000,131000,cash,Perumahan Griya Asri,800,selesai
+ORD00382,2026-11-09,18:47,CIN261109379,Chat web,Jas pengantin,pcs,4,0,80000,80000,QRIS,Pondok Cina,300,selesai
+ORD00383,2026-11-09,20:49,CIN261109383,Chat web,Cuci setrika kiloan 1 hari,kg,2,5000,18000,23000,QRIS,Margonda,700,selesai
+ORD00384,2026-11-10,09:25,CIN261110394,Chat web,Cuci setrika kiloan 2 hari,kg,4,5000,28000,33000,QRIS,Beji,900,diproses
+ORD00385,2026-11-10,10:30,CIN261110384,Chat web,Cuci setrika kiloan 2 hari,kg,12,0,84000,84000,cash,Gang Musang,350,diambil
+ORD00386,2026-11-10,11:59,CIN261110390,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,cash,Gang Musang,350,selesai
+ORD00387,2026-11-10,13:17,CIN261110387,Datang langsung,Cuci setrika kiloan 3 hari,kg,7,0,42000,42000,cash,Pondok Cina,300,selesai
+ORD00388,2026-11-10,13:23,CIN261110386,Datang langsung,Jas almamater,pcs,2,5000,26000,31000,cash,Margonda,700,selesai
+ORD00389,2026-11-10,17:28,CIN261110392,Chat web,Kemeja,pcs,6,0,96000,96000,QRIS,Pondok Cina,300,selesai
+ORD00390,2026-11-10,18:09,CIN261110388,Chat web,Kemeja,pcs,1,0,16000,16000,cash,Pondok Cina,300,selesai
+ORD00391,2026-11-10,18:18,CIN261110385,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,cash,Kemiri Muka,450,selesai
+ORD00392,2026-11-10,18:53,CIN261110389,Datang langsung,Cuci setrika kiloan 2 hari,kg,4,5000,28000,33000,QRIS,Kukusan,600,diambil
+ORD00393,2026-11-10,20:18,CIN261110391,WhatsApp,Cuci setrika kiloan 2 hari,kg,3,0,21000,21000,cash,Pondok Cina,300,selesai
+ORD00394,2026-11-10,20:33,CIN261110393,WhatsApp,Cuci setrika kiloan 1 hari,kg,3,0,27000,27000,QRIS,Pondok Cina,300,selesai
+ORD00395,2026-11-11,08:09,CIN261111402,Chat web,Jas pengantin,pcs,4,0,80000,80000,cash,Pondok Cina,300,selesai
+ORD00396,2026-11-11,09:53,CIN261111400,Chat web,Cuci setrika kiloan 3 hari,kg,6,0,36000,36000,QRIS,Gang Musang,350,selesai
+ORD00397,2026-11-11,11:46,CIN261111398,WhatsApp,Cuci setrika kiloan same day,kg,4,5000,48000,53000,cash,Beji,900,selesai
+ORD00398,2026-11-11,12:16,CIN261111404,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Gang Musang,350,diambil
+ORD00399,2026-11-11,12:40,CIN261111401,Datang langsung,Cuci setrika kiloan 2 hari,kg,3,0,21000,21000,QRIS,Pondok Cina,300,selesai
+ORD00400,2026-11-11,12:44,CIN261111406,Datang langsung,Baju satuan,pcs,4,5000,48000,53000,cash,Depok Baru,1200,selesai
+ORD00401,2026-11-11,13:43,CIN261111399,Chat web,Jaket,pcs,4,5000,60000,65000,cash,Depok Baru,1200,diambil
+ORD00402,2026-11-11,17:03,CIN261111405,Datang langsung,Jas almamater,pcs,2,5000,26000,31000,cash,Depok Baru,1200,diambil
+ORD00403,2026-11-11,18:40,CIN261111403,Chat web,Cuci setrika kiloan 1 hari,kg,15,5000,135000,140000,QRIS,Margonda,700,selesai
+ORD00404,2026-11-11,18:41,CIN261111395,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00405,2026-11-11,19:48,CIN261111397,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Gang Musang,350,diproses
+ORD00406,2026-11-11,20:41,CIN261111396,Chat web,Cuci setrika kiloan 2 hari,kg,5,5000,35000,40000,cash,Margonda,700,diproses
+ORD00407,2026-11-12,08:32,CIN261112413,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,0,36000,36000,cash,Pondok Cina,300,diproses
+ORD00408,2026-11-12,11:58,CIN261112416,WhatsApp,Jas almamater,pcs,6,5000,78000,83000,cash,Perumahan Griya Asri,800,selesai
+ORD00409,2026-11-12,12:30,CIN261112410,WhatsApp,Cuci setrika kiloan 2 hari,kg,2,0,14000,14000,QRIS,Pondok Cina,300,selesai
+ORD00410,2026-11-12,12:32,CIN261112411,Chat web,Kemeja,pcs,2,0,32000,32000,cash,Kemiri Muka,450,selesai
+ORD00411,2026-11-12,13:26,CIN261112408,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,cash,Kemiri Muka,450,selesai
+ORD00412,2026-11-12,14:42,CIN261112407,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,cash,Gang Musang,350,selesai
+ORD00413,2026-11-12,16:05,CIN261112409,WhatsApp,Cuci setrika kiloan 2 hari,kg,4,0,28000,28000,cash,Gang Musang,350,diambil
+ORD00414,2026-11-12,17:12,CIN261112414,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,5000,24000,29000,cash,Depok Baru,1200,selesai
+ORD00415,2026-11-12,18:50,CIN261112412,Datang langsung,Baju satuan,pcs,5,0,60000,60000,cash,Pondok Cina,300,selesai
+ORD00416,2026-11-12,19:18,CIN261112415,WhatsApp,Jas pengantin,pcs,4,0,80000,80000,cash,Gang Musang,350,selesai
+ORD00417,2026-11-12,20:37,CIN261112417,Datang langsung,Celana bahan,pcs,5,0,60000,60000,cash,Pondok Cina,300,selesai
+ORD00418,2026-11-13,08:28,CIN261113425,Chat web,Cuci setrika kiloan 2 hari,kg,26,0,182000,182000,QRIS,Pondok Cina,300,selesai
+ORD00419,2026-11-13,10:05,CIN261113427,Datang langsung,Cuci setrika kiloan 3 hari,kg,8,0,48000,48000,cash,Gang Musang,350,diambil
+ORD00420,2026-11-13,10:14,CIN261113426,WhatsApp,Jas pengantin,pcs,5,5000,100000,105000,cash,Margonda,700,selesai
+ORD00421,2026-11-13,11:06,CIN261113419,WhatsApp,Jaket,pcs,6,0,90000,90000,cash,Pondok Cina,300,selesai
+ORD00422,2026-11-13,12:39,CIN261113420,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,5000,12000,17000,QRIS,Margonda,700,selesai
+ORD00423,2026-11-13,12:53,CIN261113423,Chat web,Cuci setrika kiloan 3 hari,kg,5,5000,30000,35000,QRIS,Margonda,700,selesai
+ORD00424,2026-11-13,12:53,CIN261113428,Chat web,Cuci setrika kiloan 2 hari,kg,3,0,21000,21000,QRIS,Kemiri Muka,450,diambil
+ORD00425,2026-11-13,12:59,CIN261113421,Datang langsung,Cuci setrika kiloan 2 hari,kg,4,0,28000,28000,cash,Pondok Cina,300,selesai
+ORD00426,2026-11-13,15:21,CIN261113424,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,0,35000,35000,QRIS,Gang Musang,350,selesai
+ORD00427,2026-11-13,20:13,CIN261113418,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,cash,Kemiri Muka,450,selesai
+ORD00428,2026-11-13,20:46,CIN261113422,Chat web,Cuci setrika kiloan 2 hari,kg,6,0,42000,42000,QRIS,Pondok Cina,300,selesai
+ORD00429,2026-11-14,08:25,CIN261114429,Datang langsung,Jaket,pcs,6,0,90000,90000,cash,Pondok Cina,300,selesai
+ORD00430,2026-11-14,09:34,CIN261114436,Datang langsung,Jas pengantin,pcs,5,5000,100000,105000,cash,Margonda,700,diambil
+ORD00431,2026-11-14,10:17,CIN261114430,Chat web,Jas almamater,pcs,6,5000,78000,83000,cash,Depok Baru,1200,selesai
+ORD00432,2026-11-14,10:17,CIN261114438,Chat web,Cuci setrika kiloan 3 hari,kg,2,5000,12000,17000,cash,Margonda,700,diproses
+ORD00433,2026-11-14,10:35,CIN261114434,Chat web,Jas almamater,pcs,5,0,65000,65000,cash,Gang Musang,350,diambil
+ORD00434,2026-11-14,11:46,CIN261114439,WhatsApp,Jas almamater,pcs,4,0,52000,52000,cash,Pondok Cina,300,selesai
+ORD00435,2026-11-14,12:56,CIN261114440,Datang langsung,Jas pengantin,pcs,4,0,80000,80000,QRIS,Pondok Cina,300,selesai
+ORD00436,2026-11-14,14:50,CIN261114432,Chat web,Cuci setrika kiloan 1 hari,kg,6,0,54000,54000,cash,Pondok Cina,300,selesai
+ORD00437,2026-11-14,15:30,CIN261114433,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,0,14000,14000,cash,Pondok Cina,300,selesai
+ORD00438,2026-11-14,19:11,CIN261114437,Chat web,Cuci setrika kiloan 3 hari,kg,6,5000,36000,41000,cash,Depok Baru,1200,selesai
+ORD00439,2026-11-14,19:37,CIN261114431,Chat web,Kemeja,pcs,4,0,64000,64000,cash,Kemiri Muka,450,selesai
+ORD00440,2026-11-14,19:49,CIN261114435,Chat web,Cuci setrika kiloan 1 hari,kg,2,5000,18000,23000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00441,2026-11-16,10:06,CIN261116441,Datang langsung,Cuci setrika kiloan same day,kg,2,0,24000,24000,QRIS,Kemiri Muka,450,selesai
+ORD00442,2026-11-16,10:22,CIN261116452,Datang langsung,Jas almamater,pcs,6,5000,78000,83000,QRIS,Kukusan,600,selesai
+ORD00443,2026-11-16,11:13,CIN261116450,WhatsApp,Jas almamater,pcs,2,0,26000,26000,cash,Kemiri Muka,450,selesai
+ORD00444,2026-11-16,11:31,CIN261116445,Datang langsung,Jaket,pcs,5,5000,75000,80000,QRIS,Perumahan Griya Asri,800,diambil
+ORD00445,2026-11-16,14:21,CIN261116449,Datang langsung,Jas pengantin,pcs,2,0,40000,40000,QRIS,Kemiri Muka,450,diambil
+ORD00446,2026-11-16,15:29,CIN261116451,Datang langsung,Cuci setrika kiloan 1 hari,kg,3,0,27000,27000,cash,Pondok Cina,300,selesai
+ORD00447,2026-11-16,16:36,CIN261116442,Datang langsung,Jas pengantin,pcs,4,5000,80000,85000,cash,Perumahan Griya Asri,800,selesai
+ORD00448,2026-11-16,17:33,CIN261116444,Chat web,Cuci setrika kiloan 3 hari,kg,6,5000,36000,41000,cash,Margonda,700,selesai
+ORD00449,2026-11-16,19:13,CIN261116448,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Kemiri Muka,450,selesai
+ORD00450,2026-11-16,19:23,CIN261116447,WhatsApp,Cuci setrika kiloan 1 hari,kg,2,0,18000,18000,QRIS,Kemiri Muka,450,selesai
+ORD00451,2026-11-16,19:49,CIN261116446,Datang langsung,Kemeja,pcs,2,5000,32000,37000,QRIS,Depok Baru,1200,selesai
+ORD00452,2026-11-16,20:56,CIN261116443,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,QRIS,Pondok Cina,300,diambil
+ORD00453,2026-11-17,08:25,CIN261117459,WhatsApp,Celana bahan,pcs,5,5000,60000,65000,QRIS,Margonda,700,selesai
+ORD00454,2026-11-17,09:35,CIN261117461,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Pondok Cina,300,selesai
+ORD00455,2026-11-17,09:55,CIN261117456,Chat web,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,cash,Pondok Cina,300,selesai
+ORD00456,2026-11-17,10:06,CIN261117463,WhatsApp,Cuci setrika kiloan 2 hari,kg,5,5000,35000,40000,QRIS,Margonda,700,selesai
+ORD00457,2026-11-17,10:10,CIN261117453,WhatsApp,Cuci setrika kiloan same day,kg,6,0,72000,72000,cash,Pondok Cina,300,selesai
+ORD00458,2026-11-17,12:47,CIN261117458,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Kemiri Muka,450,diproses
+ORD00459,2026-11-17,17:31,CIN261117457,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Kemiri Muka,450,selesai
+ORD00460,2026-11-17,17:46,CIN261117454,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,5000,14000,19000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00461,2026-11-17,18:39,CIN261117462,Datang langsung,Jas almamater,pcs,5,0,65000,65000,cash,Pondok Cina,300,diambil
+ORD00462,2026-11-17,19:06,CIN261117460,Datang langsung,Cuci setrika kiloan 2 hari,kg,5,5000,35000,40000,cash,Perumahan Griya Asri,800,selesai
+ORD00463,2026-11-17,19:50,CIN261117455,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,QRIS,Depok Baru,1200,selesai
+ORD00464,2026-11-18,09:20,CIN261118469,WhatsApp,Kemeja,pcs,3,5000,48000,53000,cash,Perumahan Griya Asri,800,selesai
+ORD00465,2026-11-18,10:07,CIN261118473,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00466,2026-11-18,12:04,CIN261118470,WhatsApp,Kemeja,pcs,3,0,48000,48000,cash,Kemiri Muka,450,selesai
+ORD00467,2026-11-18,14:55,CIN261118471,Datang langsung,Cuci setrika kiloan 2 hari,kg,18,5000,126000,131000,cash,Margonda,700,selesai
+ORD00468,2026-11-18,15:20,CIN261118467,Chat web,Cuci setrika kiloan 3 hari,kg,10,5000,60000,65000,cash,Kukusan,600,selesai
+ORD00469,2026-11-18,15:27,CIN261118468,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,QRIS,Kukusan,600,selesai
+ORD00470,2026-11-18,16:13,CIN261118472,Datang langsung,Jas almamater,pcs,6,0,78000,78000,QRIS,Pondok Cina,300,diambil
+ORD00471,2026-11-18,16:17,CIN261118474,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Pondok Cina,300,selesai
+ORD00472,2026-11-18,16:35,CIN261118465,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,cash,Margonda,700,selesai
+ORD00473,2026-11-18,19:00,CIN261118464,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,5000,12000,17000,cash,Kukusan,600,diproses
+ORD00474,2026-11-18,20:53,CIN261118466,Datang langsung,Cuci setrika kiloan 1 hari,kg,2,0,18000,18000,cash,Pondok Cina,300,selesai
+ORD00475,2026-11-19,08:04,CIN261119483,Datang langsung,Jas pengantin,pcs,4,5000,80000,85000,QRIS,Depok Baru,1200,selesai
+ORD00476,2026-11-19,08:16,CIN261119478,Chat web,Jas almamater,pcs,6,0,78000,78000,cash,Gang Musang,350,selesai
+ORD00477,2026-11-19,10:46,CIN261119485,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,QRIS,Margonda,700,selesai
+ORD00478,2026-11-19,12:23,CIN261119482,Datang langsung,Cuci setrika kiloan 3 hari,kg,10,5000,60000,65000,QRIS,Kukusan,600,selesai
+ORD00479,2026-11-19,12:32,CIN261119481,WhatsApp,Cuci setrika kiloan same day,kg,3,5000,36000,41000,cash,Margonda,700,diambil
+ORD00480,2026-11-19,13:10,CIN261119475,Datang langsung,Cuci setrika kiloan 2 hari,kg,6,5000,42000,47000,QRIS,Depok Baru,1200,selesai
+ORD00481,2026-11-19,13:16,CIN261119477,Chat web,Cuci setrika kiloan 2 hari,kg,4,0,28000,28000,QRIS,Pondok Cina,300,selesai
+ORD00482,2026-11-19,13:26,CIN261119479,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,cash,Kukusan,600,selesai
+ORD00483,2026-11-19,13:37,CIN261119480,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,0,36000,36000,QRIS,Pondok Cina,300,selesai
+ORD00484,2026-11-19,17:02,CIN261119476,WhatsApp,Celana bahan,pcs,2,0,24000,24000,QRIS,Kemiri Muka,450,selesai
+ORD00485,2026-11-19,18:24,CIN261119484,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Pondok Cina,300,selesai
+ORD00486,2026-11-20,08:56,CIN261120486,WhatsApp,Cuci setrika kiloan 2 hari,kg,3,0,21000,21000,QRIS,Gang Musang,350,diambil
+ORD00487,2026-11-20,09:05,CIN261120493,Datang langsung,Jaket,pcs,4,0,60000,60000,QRIS,Pondok Cina,300,diproses
+ORD00488,2026-11-20,09:16,CIN261120490,Chat web,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,QRIS,Kemiri Muka,450,selesai
+ORD00489,2026-11-20,11:44,CIN261120494,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,5000,14000,19000,QRIS,Depok Baru,1200,diambil
+ORD00490,2026-11-20,12:34,CIN261120487,WhatsApp,Cuci setrika kiloan 3 hari,kg,4,5000,24000,29000,cash,Beji,900,selesai
+ORD00491,2026-11-20,12:57,CIN261120495,Chat web,Kemeja,pcs,1,0,16000,16000,cash,Pondok Cina,300,selesai
+ORD00492,2026-11-20,18:25,CIN261120491,WhatsApp,Kemeja,pcs,2,5000,32000,37000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00493,2026-11-20,18:54,CIN261120488,Datang langsung,Celana bahan,pcs,4,5000,48000,53000,QRIS,Beji,900,selesai
+ORD00494,2026-11-20,19:04,CIN261120492,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,QRIS,Kemiri Muka,450,selesai
+ORD00495,2026-11-20,19:27,CIN261120496,Chat web,Cuci setrika kiloan 2 hari,kg,4,0,28000,28000,cash,Pondok Cina,300,selesai
+ORD00496,2026-11-20,20:10,CIN261120489,Chat web,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Pondok Cina,300,selesai
+ORD00497,2026-11-21,12:39,CIN261121502,Chat web,Cuci setrika kiloan same day,kg,5,0,60000,60000,QRIS,Kemiri Muka,450,selesai
+ORD00498,2026-11-21,12:41,CIN261121506,Datang langsung,Cuci setrika kiloan same day,kg,8,5000,96000,101000,cash,Margonda,700,selesai
+ORD00499,2026-11-21,13:11,CIN261121499,Chat web,Kemeja,pcs,4,0,64000,64000,cash,Gang Musang,350,diambil
+ORD00500,2026-11-21,14:16,CIN261121507,WhatsApp,Jas pengantin,pcs,1,5000,20000,25000,cash,Kukusan,600,diambil
+ORD00501,2026-11-21,14:24,CIN261121501,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,5000,36000,41000,QRIS,Beji,900,diambil
+ORD00502,2026-11-21,14:48,CIN261121500,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,cash,Gang Musang,350,selesai
+ORD00503,2026-11-21,15:09,CIN261121498,WhatsApp,Cuci setrika kiloan 2 hari,kg,3,0,21000,21000,cash,Gang Musang,350,selesai
+ORD00504,2026-11-21,15:37,CIN261121504,Chat web,Cuci setrika kiloan 1 hari,kg,5,0,45000,45000,QRIS,Pondok Cina,300,selesai
+ORD00505,2026-11-21,16:02,CIN261121497,Datang langsung,Cuci setrika kiloan 1 hari,kg,3,5000,27000,32000,cash,Kukusan,600,selesai
+ORD00506,2026-11-21,17:01,CIN261121503,Chat web,Cuci setrika kiloan 2 hari,kg,3,5000,21000,26000,QRIS,Margonda,700,selesai
+ORD00507,2026-11-21,20:56,CIN261121505,Datang langsung,Jaket,pcs,6,0,90000,90000,QRIS,Gang Musang,350,selesai
+ORD00508,2026-11-23,08:43,CIN261123508,WhatsApp,Kemeja,pcs,2,0,32000,32000,QRIS,Kemiri Muka,450,selesai
+ORD00509,2026-11-23,09:43,CIN261123512,WhatsApp,Jaket,pcs,2,0,30000,30000,QRIS,Kemiri Muka,450,selesai
+ORD00510,2026-11-23,10:50,CIN261123516,Datang langsung,Jas almamater,pcs,4,5000,52000,57000,QRIS,Depok Baru,1200,selesai
+ORD00511,2026-11-23,12:58,CIN261123515,Chat web,Kemeja,pcs,2,5000,32000,37000,QRIS,Margonda,700,selesai
+ORD00512,2026-11-23,13:27,CIN261123510,Datang langsung,Cuci setrika kiloan 3 hari,kg,7,0,42000,42000,QRIS,Pondok Cina,300,selesai
+ORD00513,2026-11-23,16:00,CIN261123509,Datang langsung,Baju satuan,pcs,2,0,24000,24000,cash,Kemiri Muka,450,diambil
+ORD00514,2026-11-23,17:57,CIN261123517,Datang langsung,Cuci setrika kiloan 2 hari,kg,2,0,14000,14000,cash,Pondok Cina,300,diproses
+ORD00515,2026-11-23,18:13,CIN261123519,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,cash,Pondok Cina,300,diproses
+ORD00516,2026-11-23,20:16,CIN261123511,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Kemiri Muka,450,diambil
+ORD00517,2026-11-23,20:23,CIN261123513,WhatsApp,Jas pengantin,pcs,4,5000,80000,85000,QRIS,Beji,900,selesai
+ORD00518,2026-11-23,20:24,CIN261123518,WhatsApp,Cuci setrika kiloan 1 hari,kg,2,5000,18000,23000,cash,Margonda,700,selesai
+ORD00519,2026-11-23,20:50,CIN261123514,Datang langsung,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,QRIS,Pondok Cina,300,selesai
+ORD00520,2026-11-24,09:14,CIN261124522,Datang langsung,Jas pengantin,pcs,5,0,100000,100000,QRIS,Pondok Cina,300,selesai
+ORD00521,2026-11-24,10:14,CIN261124530,Datang langsung,Cuci setrika kiloan 3 hari,kg,6,0,36000,36000,cash,Pondok Cina,300,selesai
+ORD00522,2026-11-24,11:50,CIN261124529,WhatsApp,Jaket,pcs,6,0,90000,90000,QRIS,Kemiri Muka,450,selesai
+ORD00523,2026-11-24,12:21,CIN261124520,Datang langsung,Cuci setrika kiloan 1 hari,kg,4,0,36000,36000,QRIS,Kemiri Muka,450,selesai
+ORD00524,2026-11-24,12:44,CIN261124523,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,cash,Kemiri Muka,450,diambil
+ORD00525,2026-11-24,14:09,CIN261124526,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,cash,Kukusan,600,diambil
+ORD00526,2026-11-24,14:43,CIN261124528,Datang langsung,Kemeja,pcs,1,0,16000,16000,QRIS,Gang Musang,350,selesai
+ORD00527,2026-11-24,15:33,CIN261124524,Chat web,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,cash,Pondok Cina,300,selesai
+ORD00528,2026-11-24,16:46,CIN261124525,Datang langsung,Baju satuan,pcs,5,0,60000,60000,cash,Pondok Cina,300,selesai
+ORD00529,2026-11-24,17:09,CIN261124527,Chat web,Jas pengantin,pcs,5,0,100000,100000,QRIS,Gang Musang,350,selesai
+ORD00530,2026-11-24,20:56,CIN261124521,Datang langsung,Cuci setrika kiloan 3 hari,kg,4,5000,24000,29000,cash,Kukusan,600,selesai
+ORD00531,2026-11-25,08:37,CIN261125535,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,cash,Kemiri Muka,450,diambil
+ORD00532,2026-11-25,08:56,CIN261125533,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,5000,36000,41000,QRIS,Kukusan,600,selesai
+ORD00533,2026-11-25,09:48,CIN261125542,Datang langsung,Cuci setrika kiloan same day,kg,6,0,72000,72000,QRIS,Gang Musang,350,selesai
+ORD00534,2026-11-25,13:48,CIN261125540,WhatsApp,Cuci setrika kiloan 2 hari,kg,4,5000,28000,33000,QRIS,Perumahan Griya Asri,800,diambil
+ORD00535,2026-11-25,14:47,CIN261125532,WhatsApp,Jas pengantin,pcs,1,5000,20000,25000,QRIS,Perumahan Griya Asri,800,selesai
+ORD00536,2026-11-25,14:58,CIN261125531,WhatsApp,Cuci setrika kiloan 1 hari,kg,3,5000,27000,32000,cash,Kukusan,600,diambil
+ORD00537,2026-11-25,14:58,CIN261125539,Chat web,Cuci setrika kiloan 2 hari,kg,6,0,42000,42000,cash,Pondok Cina,300,diambil
+ORD00538,2026-11-25,17:09,CIN261125534,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,5000,18000,23000,QRIS,Depok Baru,1200,selesai
+ORD00539,2026-11-25,17:16,CIN261125538,Chat web,Baju satuan,pcs,5,5000,60000,65000,cash,Beji,900,selesai
+ORD00540,2026-11-25,18:40,CIN261125536,Datang langsung,Kemeja,pcs,5,0,80000,80000,cash,Pondok Cina,300,selesai
+ORD00541,2026-11-25,18:48,CIN261125541,WhatsApp,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Pondok Cina,300,selesai
+ORD00542,2026-11-25,19:00,CIN261125537,Chat web,Cuci setrika kiloan 2 hari,kg,2,0,14000,14000,cash,Pondok Cina,300,diambil
+ORD00543,2026-11-26,09:32,CIN261126552,Datang langsung,Jas almamater,pcs,2,5000,26000,31000,QRIS,Kukusan,600,selesai
+ORD00544,2026-11-26,11:11,CIN261126543,WhatsApp,Cuci setrika kiloan 3 hari,kg,6,5000,36000,41000,cash,Depok Baru,1200,diambil
+ORD00545,2026-11-26,12:47,CIN261126545,WhatsApp,Cuci setrika kiloan same day,kg,3,0,36000,36000,cash,Pondok Cina,300,diproses
+ORD00546,2026-11-26,12:47,CIN261126551,Chat web,Cuci setrika kiloan 3 hari,kg,7,0,42000,42000,QRIS,Pondok Cina,300,diambil
+ORD00547,2026-11-26,13:00,CIN261126549,Chat web,Jas pengantin,pcs,4,0,80000,80000,cash,Pondok Cina,300,selesai
+ORD00548,2026-11-26,13:32,CIN261126550,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Pondok Cina,300,selesai
+ORD00549,2026-11-26,13:50,CIN261126548,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Pondok Cina,300,selesai
+ORD00550,2026-11-26,15:04,CIN261126544,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00551,2026-11-26,17:06,CIN261126546,WhatsApp,Baju satuan,pcs,1,5000,12000,17000,QRIS,Depok Baru,1200,selesai
+ORD00552,2026-11-26,17:11,CIN261126553,Chat web,Jaket,pcs,1,5000,15000,20000,cash,Margonda,700,diambil
+ORD00553,2026-11-26,19:23,CIN261126547,Chat web,Cuci setrika kiloan 2 hari,kg,2,5000,14000,19000,QRIS,Margonda,700,selesai
+ORD00554,2026-11-27,09:15,CIN261127560,Chat web,Cuci setrika kiloan same day,kg,5,0,60000,60000,cash,Gang Musang,350,diproses
+ORD00555,2026-11-27,09:58,CIN261127557,Datang langsung,Cuci setrika kiloan 2 hari,kg,24,5000,168000,173000,cash,Kukusan,600,selesai
+ORD00556,2026-11-27,10:28,CIN261127556,WhatsApp,Kemeja,pcs,1,5000,16000,21000,QRIS,Margonda,700,selesai
+ORD00557,2026-11-27,10:49,CIN261127563,Chat web,Cuci setrika kiloan 3 hari,kg,2,0,12000,12000,QRIS,Pondok Cina,300,selesai
+ORD00558,2026-11-27,13:22,CIN261127565,Datang langsung,Celana bahan,pcs,1,5000,12000,17000,QRIS,Perumahan Griya Asri,800,diambil
+ORD00559,2026-11-27,13:32,CIN261127561,WhatsApp,Jaket,pcs,6,0,90000,90000,cash,Pondok Cina,300,selesai
+ORD00560,2026-11-27,14:49,CIN261127562,Chat web,Celana bahan,pcs,4,0,48000,48000,cash,Kemiri Muka,450,diambil
+ORD00561,2026-11-27,14:53,CIN261127555,WhatsApp,Jaket,pcs,4,0,60000,60000,cash,Kemiri Muka,450,selesai
+ORD00562,2026-11-27,16:11,CIN261127554,WhatsApp,Cuci setrika kiloan 3 hari,kg,2,5000,12000,17000,QRIS,Kukusan,600,diproses
+ORD00563,2026-11-27,16:43,CIN261127558,Datang langsung,Celana bahan,pcs,3,0,36000,36000,cash,Pondok Cina,300,selesai
+ORD00564,2026-11-27,16:45,CIN261127559,WhatsApp,Celana bahan,pcs,4,5000,48000,53000,cash,Kukusan,600,diambil
+ORD00565,2026-11-27,18:05,CIN261127564,Chat web,Cuci setrika kiloan 3 hari,kg,4,0,24000,24000,cash,Gang Musang,350,selesai
+ORD00566,2026-11-28,09:18,CIN261128574,WhatsApp,Cuci setrika kiloan same day,kg,5,5000,60000,65000,cash,Kukusan,600,selesai
+ORD00567,2026-11-28,10:42,CIN261128570,Datang langsung,Jas almamater,pcs,1,0,13000,13000,cash,Pondok Cina,300,selesai
+ORD00568,2026-11-28,12:44,CIN261128575,WhatsApp,Jas almamater,pcs,5,0,65000,65000,cash,Pondok Cina,300,diambil
+ORD00569,2026-11-28,12:48,CIN261128571,Datang langsung,Baju satuan,pcs,1,5000,12000,17000,QRIS,Margonda,700,selesai
+ORD00570,2026-11-28,13:19,CIN261128576,Datang langsung,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Gang Musang,350,diambil
+ORD00571,2026-11-28,14:57,CIN261128566,Chat web,Cuci setrika kiloan 3 hari,kg,3,0,18000,18000,QRIS,Pondok Cina,300,selesai
+ORD00572,2026-11-28,16:58,CIN261128569,WhatsApp,Cuci setrika kiloan 1 hari,kg,2,0,18000,18000,QRIS,Pondok Cina,300,diambil
+ORD00573,2026-11-28,18:07,CIN261128572,WhatsApp,Baju satuan,pcs,4,0,48000,48000,QRIS,Pondok Cina,300,selesai
+ORD00574,2026-11-28,18:27,CIN261128568,WhatsApp,Jas almamater,pcs,1,0,13000,13000,cash,Pondok Cina,300,selesai
+ORD00575,2026-11-28,18:57,CIN261128573,WhatsApp,Celana bahan,pcs,6,5000,72000,77000,cash,Beji,900,selesai
+ORD00576,2026-11-28,20:53,CIN261128567,Chat web,Cuci setrika kiloan 3 hari,kg,5,0,30000,30000,QRIS,Pondok Cina,300,diambil
+ORD00577,2026-11-30,11:24,CIN261130579,WhatsApp,Baju satuan,pcs,5,0,60000,60000,cash,Pondok Cina,300,selesai
+ORD00578,2026-11-30,13:01,CIN261130586,Datang langsung,Jaket,pcs,5,0,75000,75000,QRIS,Pondok Cina,300,selesai
+ORD00579,2026-11-30,16:19,CIN261130582,Datang langsung,Celana bahan,pcs,4,5000,48000,53000,QRIS,Beji,900,selesai
+ORD00580,2026-11-30,16:56,CIN261130583,Chat web,Cuci setrika kiloan 3 hari,kg,25,0,150000,150000,QRIS,Pondok Cina,300,selesai
+ORD00581,2026-11-30,17:08,CIN261130577,WhatsApp,Cuci setrika kiloan 1 hari,kg,4,0,36000,36000,cash,Pondok Cina,300,selesai
+ORD00582,2026-11-30,17:44,CIN261130584,Datang langsung,Kemeja,pcs,4,0,64000,64000,QRIS,Pondok Cina,300,selesai
+ORD00583,2026-11-30,18:04,CIN261130580,Datang langsung,Cuci setrika kiloan 1 hari,kg,2,0,18000,18000,QRIS,Gang Musang,350,diambil
+ORD00584,2026-11-30,19:16,CIN261130578,WhatsApp,Jaket,pcs,4,0,60000,60000,cash,Pondok Cina,300,selesai
+ORD00585,2026-11-30,19:50,CIN261130585,Chat web,Cuci setrika kiloan 2 hari,kg,18,5000,126000,131000,QRIS,Margonda,700,diambil
+ORD00586,2026-11-30,20:24,CIN261130587,Chat web,Celana bahan,pcs,1,0,12000,12000,cash,Pondok Cina,300,selesai
+ORD00587,2026-11-30,20:39,CIN261130581,Chat web,Cuci setrika kiloan 3 hari,kg,4,5000,24000,29000,cash,Kukusan,600,diambil

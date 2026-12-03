@@ -1,0 +1,18 @@
+{
+  "seed": 20261203,
+  "sampel_per_kelas": 20,
+  "total_sampel": 160,
+  "sesuai_aturan_kata_kunci": 132,
+  "persentase": 82.5,
+  "sesuai_per_kelas": {
+    "harga": 16,
+    "jam_operasional": 18,
+    "komplain": 16,
+    "layanan": 17,
+    "lokasi": 10,
+    "pemesanan": 19,
+    "sapaan_umum": 17,
+    "status_pesanan": 19
+  },
+  "catatan": "Pemeriksaan otomatis berbasis kata kunci. Keputusan akhir tetap manual."
+}
