@@ -1,0 +1,25 @@
+text,intent
+Kak cuci kiloan reguler sekilo berapa ya sekarang?,harga
+Kalau selimut atau bedcover kena biaya berapa min?,harga
+Minimal order berapa kg sih biar dapet gratis ongkir?,harga
+Hari Minggu outlet buka nggak kak?,jam_operasional
+Kalau mau order same day maksimal jam berapa ya?,jam_operasional
+Buka dari jam berapa sampai jam berapa tiap hari?,jam_operasional
+Kemeja putih saya kok masih ada noda di kerah ya setelah dicuci?,komplain
+Kemarin kena ongkir 5 ribu padahal rumah saya cuma di gang sebelah.,komplain
+Baju saya ketuker sama punya orang lain nih pas diambil.,komplain
+Di sini bisa cuci lipat aja tanpa setrika gak?,layanan
+Kalau jas almamater sama jaket hoodie bisa dilaundry di sini?,layanan
+Ada layanan express satu hari selesai gak min?,layanan
+Alamat lengkap Cinta Laundry di jalan apa ya patokannya?,lokasi
+Outletnya deket Wisma Agung Tohir bukan kak?,lokasi
+Area Margonda masih masuk jangkauan antar jemput gak?,lokasi
+Min mau booking pickup buat sore ini 3 kg ya.,pemesanan
+Cara pesen laundry antar jemput lewat mana nih?,pemesanan
+Mau order cuci setrika 2 hari bisa dijemput ke kosan?,pemesanan
+Halo selamat pagi min,sapaan_umum
+Permisi kak mau tanya tanya dulu boleh?,sapaan_umum
+Makasih banyak ya min infonya,sapaan_umum
+Cucian saya atas nama Rina udah selesai belum ya?,status_pesanan
+Nomor nota CIN26100100003 posisinya lagi dicuci atau udah bisa diambil?,status_pesanan
+Kapan cucian saya selesai min dari kemarin belum ada kabar?,status_pesanan

@@ -6,19 +6,36 @@
   },
   "models": {
     "logistic_regression": {
-      "val_macro_f1": 0.785
+      "cv_macro_f1_mean": 0.8184,
+      "cv_macro_f1_std": 0.0773,
+      "val_macro_f1": 0.8096
     },
     "linear_svc": {
-      "val_macro_f1": 0.8644,
-      "test_accuracy": 0.761,
-      "test_macro_f1": 0.705,
-      "test_weighted_f1": 0.741
+      "cv_macro_f1_mean": 0.8282,
+      "cv_macro_f1_std": 0.0748,
+      "val_macro_f1": 0.8524
     },
     "logreg_union": {
-      "val_macro_f1": 0.8497
+      "cv_macro_f1_mean": 0.8623,
+      "cv_macro_f1_std": 0.0684,
+      "val_macro_f1": 0.8585,
+      "test_accuracy": 0.8244,
+      "test_macro_f1": 0.824,
+      "test_weighted_f1": 0.8189
+    },
+    "svc_union_balanced": {
+      "cv_macro_f1_mean": 0.8485,
+      "cv_macro_f1_std": 0.0691,
+      "val_macro_f1": 0.8648
     }
   },
-  "best_model": "linear_svc",
-  "best_test_macro_f1": 0.705,
-  "note": "Pemilihan dari validasi saja. Split uji sintetis lama pernah dipakai untuk seleksi; skor uji hanya historis."
+  "best_model": "logreg_union",
+  "best_test_macro_f1": 0.824,
+  "manual_holdout": {
+    "rows": 24,
+    "accuracy": 0.9167,
+    "macro_f1": 0.9143
+  },
+  "model_artifact": "reports/intent_model.joblib",
+  "note": "Pemilihan model menggunakan 5-fold StratifiedGroupKFold (per template_id) pada train+val, lalu dilatih ulang pada train+val dan dievaluasi sekali pada test serta manual_holdout."
 }
