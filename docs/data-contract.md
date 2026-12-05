@@ -23,13 +23,13 @@ dari data mentah dengan cara berbeda.
 | `data/processed/dataset_clean.csv` | 10.433 baris bersih, 8 kelas | analisis utama, pivot, EDA |
 | `data/splits/{train,val,test}.csv` | split 8.336 / 1.055 / 1.042 | pelatihan dan evaluasi model |
 | `knowledge_base/kb.json` | fakta layanan untuk chatbot | jawaban RAG |
-| `data/processed/dataset_orders.csv` | 587 pesanan sintetis, kalibrasi Oktober 2026 | dashboard dan indikator bisnis |
+| `data/processed/dataset_orders.csv` | 587 pesanan sintetis; jumlah Oktober mengikuti PIC | dashboard dan indikator bisnis |
 | `data/reference/primary_aggregates_2026_10.json` | agregat transaksi PIC tanpa identitas | angka acuan dashboard |
 | `dashboard/app.py` | dashboard Streamlit dua tab | demo dan integrasi web |
 | `reports/logs/assessing_summary.json` | angka kualitas data mentah | bagian assessing di laporan |
 | `reports/logs/cleaning_log.json` | jejak baris per langkah cleaning | bagian cleaning di laporan |
 | `reports/logs/eda_summary.json` | statistik EDA | grafik dan narasi analisis |
-| `reports/metrics.json` | hasil dua model baseline | bagian evaluasi model |
+| `reports/metrics.json` | validasi tiga baseline dan skor uji historis model terpilih | bagian evaluasi model |
 
 ## 3. Skema Kolom `dataset_clean.csv`
 
@@ -48,12 +48,12 @@ dari data mentah dengan cara berbeda.
 | Metrik | Nilai resmi |
 |---|---|
 | Baris mentah | 16.000 |
-| Duplikat persis mentah | 4.252 |
+| Duplikat persis mentah | 4.250 |
 | Baris bersih | 10.433 |
-| Kelas | 8, rentang 1.288–1.310, rasio 1,016 |
+| Kelas | 8, rentang 1.295–1.316, rasio 1,016 |
 | Split | train 8.336 / val 1.055 / test 1.042 |
-| Kebocoran template/teks train-test | 0 |
-| Baseline terbaik | Logistic Regression kata+karakter: accuracy 0,8196, macro F1 0,8198 |
+| Irisan pasangan intent+template atau teks persis lintas split | 0 |
+| Baseline terpilih | Linear SVC, macro F1 validasi 0,8644 (`reports/metrics.json`) |
 
 ## 5. Cara Farrell Mengambil Data
 

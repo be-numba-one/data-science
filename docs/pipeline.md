@@ -36,7 +36,7 @@ python src/split.py                   # train/val/test + verifikasi kebocoran
 python src/train_baseline.py          # perbandingan model + confusion matrix
 python src/prepare_analysis_table.py  # tabel siap analisis
 python src/audit_labels.py            # audit sampel label
-python src/generate_orders.py         # tabel pesanan terkalibrasi
+python src/generate_orders.py         # tabel pesanan simulasi
 ```
 
 Urutan tidak boleh ditukar. Membersihkan setelah split, atau EDA sebelum pembersihan, membuat angka

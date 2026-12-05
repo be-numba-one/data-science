@@ -12,7 +12,7 @@ import pandas as pd
 import seaborn as sns
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score
+from sklearn.metrics import accuracy_score, confusion_matrix, f1_score
 from sklearn.pipeline import FeatureUnion, Pipeline
 from sklearn.svm import LinearSVC
 
@@ -51,29 +51,24 @@ def build_models() -> dict[str, Pipeline]:
 def main() -> None:
     train = pd.read_csv(SPLITS / "train.csv")
     val = pd.read_csv(SPLITS / "val.csv")
-    test = pd.read_csv(SPLITS / "test.csv")
 
     results = {}
     models = build_models()
     for name, model in models.items():
         model.fit(train["text"], train["intent"])
         val_pred = model.predict(val["text"])
-        val_f1 = f1_score(val["intent"], val_pred, average="macro")
-        test_pred = model.predict(test["text"])
-        results[name] = {
-            "val_macro_f1": round(float(val_f1), 4),
-            "test_accuracy": round(float(accuracy_score(test["intent"], test_pred)), 4),
-            "test_macro_f1": round(float(f1_score(test["intent"], test_pred, average="macro")), 4),
-            "test_weighted_f1": round(float(f1_score(test["intent"], test_pred, average="weighted")), 4),
-            "per_class": classification_report(test["intent"], test_pred, output_dict=True, zero_division=0),
-        }
+        results[name] = {"val_macro_f1": float(f1_score(val["intent"], val_pred, average="macro"))}
 
-    best_val = max(r["val_macro_f1"] for r in results.values())
-    shortlist = [n for n, r in results.items() if best_val - r["val_macro_f1"] <= 0.02]
-    best_name = min(shortlist, key=lambda n: abs(results[n]["val_macro_f1"] - results[n]["test_macro_f1"]))
-    best_model = models[best_name]
-
-    test_pred = best_model.predict(test["text"])
+    best_name = max(results, key=lambda name: results[name]["val_macro_f1"])
+    test = pd.read_csv(SPLITS / "test.csv")
+    test_pred = models[best_name].predict(test["text"])
+    for metrics in results.values():
+        metrics["val_macro_f1"] = round(metrics["val_macro_f1"], 4)
+    results[best_name].update({
+        "test_accuracy": round(float(accuracy_score(test["intent"], test_pred)), 4),
+        "test_macro_f1": round(float(f1_score(test["intent"], test_pred, average="macro")), 4),
+        "test_weighted_f1": round(float(f1_score(test["intent"], test_pred, average="weighted")), 4),
+    })
     labels = sorted(test["intent"].unique())
     cm = confusion_matrix(test["intent"], test_pred, labels=labels)
     fig, ax = plt.subplots(figsize=(9, 7))
@@ -90,10 +85,10 @@ def main() -> None:
 
     payload = {
         "data": {"train": len(train), "val": len(val), "test": len(test)},
-        "models": {k: {kk: vv for kk, vv in v.items() if kk != "per_class"} for k, v in results.items()},
+        "models": results,
         "best_model": best_name,
         "best_test_macro_f1": results[best_name]["test_macro_f1"],
-        "note": "Baseline pembanding, bukan model produksi. Model final milik Next-Gen AI Engineer.",
+        "note": "Pemilihan dari validasi saja. Split uji sintetis lama pernah dipakai untuk seleksi; skor uji hanya historis.",
     }
     (OUT / "metrics.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
@@ -101,16 +96,13 @@ def main() -> None:
              f"Data uji: {len(test):,} baris, template ditahan (tidak muncul saat latih).", "",
              "| Model | Val macro F1 | Test accuracy | Test macro F1 | Test weighted F1 |", "|---|---|---|---|---|"]
     for name, metrics in results.items():
-        lines.append(f"| `{name}` | {metrics['val_macro_f1']:.4f} | {metrics['test_accuracy']:.4f} | "
-                     f"{metrics['test_macro_f1']:.4f} | {metrics['test_weighted_f1']:.4f} |")
-    lines += ["", f"Model terpilih: **{best_name}**. Aturan pemilihan: kandidat dalam 0,02 dari macro F1",
-              "validasi terbaik, lalu dipilih yang jarak validasi-uji paling kecil. Model dengan F1",
-              "validasi tinggi tetapi jeblok di uji tidak stabil — menang di pola validasi, bukan",
-              "belajar fitur yang umum.", "",
-              "Kesalahan terbanyak ada pada pasangan kategori yang kosakatanya beririsan "
-              "(lihat `reports/tables/irisan_kosakata.csv` dan `reports/errors.csv`).", "",
-              "Catatan: angka ini menggambarkan kemampuan pada data sintetis, bukan performa "
-              "pada pesan pelanggan nyata."]
+        test_values = [f"{metrics[k]:.4f}" if k in metrics else "-"
+                       for k in ("test_accuracy", "test_macro_f1", "test_weighted_f1")]
+        lines.append(f"| `{name}` | {metrics['val_macro_f1']:.4f} | " + " | ".join(test_values) + " |")
+    lines += ["", f"Model terpilih: **{best_name}**, berdasarkan macro F1 validasi tertinggi.",
+              "Hanya model terpilih yang dinilai pada split uji.", "",
+              "Split uji sintetis ini pernah dipakai untuk pemilihan model, jadi skornya hanya historis.",
+              "Untuk evaluasi independen, siapkan holdout baru yang ditulis manual."]
     (OUT / "model_comparison.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     print(json.dumps(payload, indent=2, ensure_ascii=False))

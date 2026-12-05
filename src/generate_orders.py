@@ -1,4 +1,4 @@
-"""Pembuat tabel pesanan sintetis yang dikalibrasi dari agregat transaksi PIC."""
+"""Buat pesanan sintetis dari tarif simulasi dan jumlah transaksi Oktober dari PIC."""
 
 from __future__ import annotations
 
@@ -57,7 +57,7 @@ def buat_baris(rng: random.Random, dates: list[datetime], counts: list[int], cou
             ongkir = 0 if jarak <= 500 else 5000
             if rng.random() < 0.62:
                 durasi = rng.choices(list(TARIF), weights=[52, 28, 12, 8])[0]
-                if durasi == "same day" and jam > 13:
+                if durasi == "same day" and (when.hour, when.minute) > (13, 0):
                     durasi = "1 hari"
                 if rng.random() < 0.04:
                     berat = rng.randint(18, 26)
@@ -73,7 +73,7 @@ def buat_baris(rng: random.Random, dates: list[datetime], counts: list[int], cou
             rows.append({
                 "tanggal": when.date().isoformat(),
                 "jam": when.strftime("%H:%M"),
-                "nomor_nota": f"CIN{when:%y%m}{when.day:02d}{counter:03d}",
+                "nomor_nota": f"CIN{when:%y%m%d}{counter:05d}",
                 "kanal": rng.choice(KANAL),
                 "layanan": layanan,
                 "satuan": satuan,
@@ -89,30 +89,6 @@ def buat_baris(rng: random.Random, dates: list[datetime], counts: list[int], cou
     return rows
 
 
-def kalibrasi(rows: list[dict], target: int, rng: random.Random) -> None:
-    total = sum(r["total"] for r in rows)
-    faktor = target / total
-    for r in rows:
-        nilai = max(10000, int(round(r["total"] * faktor / 500)) * 500)
-        r["total"] = nilai
-        r["subtotal"] = nilai - r["ongkir"]
-    selisih = target - sum(r["total"] for r in rows)
-    langkah = 500 if selisih > 0 else -500
-    guard = 0
-    while abs(selisih) >= 500 and guard < 20000:
-        r = rng.choice(rows)
-        if r["total"] + langkah >= 10000:
-            r["total"] += langkah
-            r["subtotal"] = r["total"] - r["ongkir"]
-            selisih -= langkah
-        guard += 1
-    if selisih:
-        r = rng.choice(rows)
-        r["total"] += selisih
-        r["subtotal"] = r["total"] - r["ongkir"]
-    assert sum(r["total"] for r in rows) == target, "kalibrasi gagal"
-
-
 def main() -> None:
     rng = random.Random(SEED)
     ref = json.loads(REF.read_text(encoding="utf-8"))
@@ -120,7 +96,6 @@ def main() -> None:
 
     d_okt = kerja_days(datetime(2026, 10, 1), 31)
     r_okt = buat_baris(rng, d_okt, bagi_rata(okt["transaksi"], len(d_okt), rng), 0)
-    kalibrasi(r_okt, okt["total_omset"], rng)
 
     d_nov = kerja_days(datetime(2026, 11, 1), 30)
     r_nov = buat_baris(rng, d_nov, bagi_rata(281, len(d_nov), rng), len(r_okt))

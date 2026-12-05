@@ -6,10 +6,7 @@
   },
   "models": {
     "logistic_regression": {
-      "val_macro_f1": 0.785,
-      "test_accuracy": 0.761,
-      "test_macro_f1": 0.7518,
-      "test_weighted_f1": 0.7556
+      "val_macro_f1": 0.785
     },
     "linear_svc": {
       "val_macro_f1": 0.8644,
@@ -18,13 +15,10 @@
       "test_weighted_f1": 0.741
     },
     "logreg_union": {
-      "val_macro_f1": 0.8497,
-      "test_accuracy": 0.8196,
-      "test_macro_f1": 0.8198,
-      "test_weighted_f1": 0.8145
+      "val_macro_f1": 0.8497
     }
   },
-  "best_model": "logreg_union",
-  "best_test_macro_f1": 0.8198,
-  "note": "Baseline pembanding, bukan model produksi. Model final milik Next-Gen AI Engineer."
+  "best_model": "linear_svc",
+  "best_test_macro_f1": 0.705,
+  "note": "Pemilihan dari validasi saja. Split uji sintetis lama pernah dipakai untuk seleksi; skor uji hanya historis."
 }

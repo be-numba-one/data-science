@@ -45,7 +45,7 @@ def tab_pesanan() -> None:
 
     st.caption(
         "Angka acuan Oktober 2026 berasal dari laporan transaksi PIC (data primer). "
-        "Tabel pesanan pada tab ini adalah data sintetis yang dikalibrasi ke angka tersebut."
+        "Bagian di bawah ini hanya simulasi. Jumlah baris Oktober mengikuti jumlah transaksi PIC; omzet simulasinya berbeda."
     )
 
     col1, col2, col3, col4 = st.columns(4)
@@ -102,12 +102,13 @@ def tab_intent() -> None:
     k3.metric("Rata-rata kata", f"{df['jumlah_kata'].mean():.1f}")
 
     intent = st.multiselect("Intent", sorted(df["intent"].unique()), default=sorted(df["intent"].unique()))
-    kata = st.slider("Panjang pesan (kata)", int(df["jumlah_kata"].min()), int(df["jumlah_kata"].max()), (2, 16))
+    batas_kata = (int(df["jumlah_kata"].min()), int(df["jumlah_kata"].max()))
+    kata = st.slider("Panjang pesan (kata)", *batas_kata, value=batas_kata)
     cari = st.text_input("Cari teks", "")
 
     view = df[df["intent"].isin(intent) & df["jumlah_kata"].between(*kata)]
     if cari:
-        view = view[view["text"].str.contains(cari, case=False, na=False)]
+        view = view[view["text"].str.contains(cari, case=False, na=False, regex=False)]
 
     kiri, kanan = st.columns(2)
     with kiri:

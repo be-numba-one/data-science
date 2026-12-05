@@ -4,7 +4,7 @@
     "version": "0.2",
     "status": "terisi sebagian dari form PIC, ada field kosong",
     "catatan": "Nilai null berarti PIC belum menjawab. Jangan diisi tebakan. Sumber utama: Response_CintaLaundry.xlsx.",
-    "sumber_belum_terisi": "pertanyaan susulan ke PIC (lihat instruksi/KB_FORM_RESULT.md)",
+    "sumber_belum_terisi": "Pertanyaan susulan di docs/knowledge-base-source.md",
     "terakhir_diperbarui": "2026-12-03"
   },
   "profil_usaha": {
@@ -27,7 +27,7 @@
     {"nama": "Cuci setrika kiloan 3 hari", "satuan": "kg", "harga": 6000, "durasi_hari": 3, "aktif": true},
     {"nama": "Cuci setrika kiloan 2 hari", "satuan": "kg", "harga": 7000, "durasi_hari": 2, "aktif": true},
     {"nama": "Cuci setrika kiloan 1 hari", "satuan": "kg", "harga": 9000, "durasi_hari": 1, "aktif": true},
-    {"nama": "Same day kiloan", "satuan": "kg", "harga": 12000, "durasi_hari": 1, "aktif": true},
+    {"nama": "Cuci setrika kiloan same day", "satuan": "kg", "harga": 12000, "durasi_hari": 1, "aktif": true},
     {"nama": "Cuci lipat", "satuan": "kg", "harga": null, "durasi_hari": null, "aktif": true},
     {"nama": "Setrika saja", "satuan": "kg", "harga": null, "durasi_hari": null, "aktif": true},
     {"nama": "Baju satuan 3 hari", "satuan": "pcs", "harga": 12000, "durasi_hari": 3, "aktif": true},
@@ -72,11 +72,11 @@
     "promo_aktif": null
   },
   "kebijakan": {
-    "garansi_luntur": "Pelanggan wajib memberi tahu pakaian baru berwarna atau pakaian yang pernah luntur. Laundry tidak bertanggung jawab atas pakaian luntur yang tidak diberitahukan, bahan susut, kusut, atau kerusakan akibat sifat bahan.",
+    "garansi_luntur": "Khusus kiloan: pelanggan wajib memberi tahu pakaian baru berwarna atau pakaian yang pernah luntur. Laundry tidak bertanggung jawab atas pakaian luntur yang tidak diberitahukan, bahan susut, kusut, atau kerusakan akibat sifat bahan.",
     "barang_hilang_tertukar": null,
     "keterlambatan": null,
-    "prosedur_komplain": "Komplain diajukan ke admin, maksimal 24 jam setelah cucian diterima",
-    "batas_waktu_komplain": "24 jam setelah cucian diterima",
+    "prosedur_komplain": null,
+    "batas_waktu_komplain": "Khusus kiloan: 24 jam setelah cucian diterima",
     "permintaan_tidak_dilayani": null
   },
   "faq": [],
@@ -87,7 +87,7 @@
   },
   "sumber": {
     "wawancara_pic": "14 Oktober 2026",
-    "form_pic": "Response_CintaLaundry.xlsx, 3 Desember 2026 09:51, nafisjauhari@gmail.com",
+    "form_pic": "Response_CintaLaundry.xlsx, 3 Desember 2026 09:51",
     "laporan_omset": "1-31 Oktober 2026",
     "daftar_pelanggan": "2 November 2026"
   }

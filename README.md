@@ -22,7 +22,7 @@ src/
 ├── split.py                   pembagian data
 ├── train_baseline.py          model baseline dan evaluasi
 ├── audit_labels.py            audit ketepatan label pada sampel acak
-├── generate_orders.py         tabel pesanan sintetis terkalibrasi
+├── generate_orders.py         tabel pesanan simulasi
 └── prepare_analysis_table.py  tabel siap analisis
 
 dashboard/
@@ -109,13 +109,12 @@ pip install streamlit
 streamlit run dashboard/app.py
 ```
 
-Notebook: buka `notebook/data_science.ipynb` lalu jalankan dari atas. Di Google Colab, sel kedua
-otomatis meng-clone repositori ini dan pindah ke foldernya, jadi cukup tekan Run All:
-
-https://colab.research.google.com/github/be-numba-one/data-science/blob/main/notebook/data_science.ipynb
+Notebook: buka `notebook/data_science.ipynb` dari dalam repo lalu jalankan dari atas. Di Colab,
+unggah ZIP snapshot repo yang diizinkan tim dan ekstrak ke `/content/data-science`. Folder itu
+harus langsung berisi `data/` dan `reports/`. Jangan unggah spreadsheet asli PIC.
 
 Urutan wajib diikuti: pembersihan sebelum split, EDA setelah pembersihan. Split dilakukan per
-`template_id`, bukan per baris, agar pola kalimat pada data uji tidak muncul di data latih.
+pasangan `intent` dan `template_id`, bukan per baris.
 
 ## Hasil
 
@@ -123,19 +122,18 @@ Data uji memakai pola kalimat yang tidak dipakai saat pelatihan (1.042 baris).
 
 | Model | Macro F1 validasi | Akurasi uji | Macro F1 uji |
 |---|---|---|---|
-| Logistic Regression, TF-IDF kata | 0,7850 | 0,7610 | 0,7518 |
+| Logistic Regression, TF-IDF kata | 0,7850 | - | - |
 | Linear SVC, TF-IDF karakter | 0,8644 | 0,7610 | 0,7050 |
-| Logistic Regression, kata + karakter | 0,8497 | 0,8196 | 0,8198 |
+| Logistic Regression, kata + karakter | 0,8497 | - | - |
 
-Model terpilih adalah kombinasi kata dan karakter. Pemilihan memakai data validasi dengan syarat
-tambahan: kandidat dalam selisih 0,02 dari macro F1 validasi terbaik, lalu dipilih yang selisih
-validasi–uji paling kecil. Linear SVC unggul di validasi tetapi turun 0,16 pada data uji, sehingga
-tidak dipakai sebagai acuan.
+Linear SVC dipilih dari macro F1 validasi tertinggi. Split uji ini pernah dipakai untuk memilih
+model dengan aturan lama, jadi skor uji hanya historis. Evaluasi independen perlu holdout baru.
 
 ## Dashboard
 
 Tab **Pesanan dan omset** memakai angka acuan PIC Oktober 2026 (306 transaksi, Rp9.095.873, rata-rata
-Rp29.725) dan tabel pesanan sintetis 587 baris yang dikalibrasi ke angka tersebut. Tab **Dataset
+Rp29.725) dan tabel pesanan simulasi 587 baris. Hanya jumlah baris Oktober yang mengikuti PIC;
+omzet simulasi dihitung dari tarif dan jumlah. Tab **Dataset
 intent** menjelajah 10.433 pesan: filter intent, panjang pesan, pencarian teks.
 
 Setiap tab menyebut sumber datanya, karena satu berasal dari laporan PIC dan satu dari generator.

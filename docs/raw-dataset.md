@@ -16,7 +16,6 @@ data/raw/raw_profile.json                      inventaris kecacatan hasil penguk
 Regenerasi (deterministik, seed 20261014):
 
 ```bash
-cd capstone-ds/project
 python src/generate_dataset.py
 ```
 
@@ -35,15 +34,15 @@ python src/generate_dataset.py
 
 | Kecacatan | Jumlah baris | Penanganan yang diharapkan |
 |---|---|---|
-| Teks duplikat persis | 4.252 | `drop_duplicates` setelah normalisasi dasar |
-| Duplikat setelah normalisasi (beda kapital/spasi) | 5.248 | Deduplikasi pada kolom ternormalisasi |
-| Teks kosong atau < 5 karakter | 368 | Dibuang (bukan pesan bermakna) |
-| Spasi di awal/akhir | 4.506 | `str.strip()` |
-| Spasi ganda | 1.874 | `re.sub(r"\s+", " ", ...)` |
-| Tab / newline / non-breaking space | 1.210 | Normalisasi whitespace + `unicodedata.normalize` |
-| Zero-width character | 508 | Dibuang |
-| Emoji | 1.645 | Dibuang untuk pelatihan; boleh disimpan di kolom terpisah |
-| HTML entity / tag (`&amp;`, `<br>`) | 693 | Di-unescape lalu tag dibuang |
+| Teks duplikat persis | 4.250 | `drop_duplicates` setelah normalisasi dasar |
+| Duplikat setelah normalisasi (beda kapital/spasi) | 5.242 | Deduplikasi pada kolom ternormalisasi |
+| Teks kosong atau < 5 karakter | 366 | Dibuang (bukan pesan bermakna) |
+| Spasi di awal/akhir | 4.495 | `str.strip()` |
+| Spasi ganda | 1.881 | `re.sub(r"\s+", " ", ...)` |
+| Tab / newline / non-breaking space | 1.211 | Normalisasi whitespace + `unicodedata.normalize` |
+| Zero-width character | 506 | Dibuang |
+| Emoji | 1.650 | Dibuang untuk pelatihan; boleh disimpan di kolom terpisah |
+| HTML entity / tag (`&amp;`, `<br>`) | 688 | Di-unescape lalu tag dibuang |
 | Huruf besar semua | 721 | Case folding |
 | Label kosong | 524 | Dibuang atau diisi setelah audit manual kecil |
 | Label tidak kanonik (kapital, spasi, typo, prefix `label_`) | 2.346 | Mapping ke 8 label kanonik |
@@ -59,16 +58,15 @@ Hasil pipeline yang sudah dijalankan (`reports/logs/cleaning_log.json`):
 
 ```
 16.000 baris mentah
--  368 teks < 5 karakter
+-  366 teks < 5 karakter
 -  413 label kosong / tidak dikenal
--4.654 duplikat persis
--  133 duplikat ternormalisasi
+-4.656 duplikat persis
+-  131 duplikat ternormalisasi
 -    1 teks < 5 karakter setelah normalisasi
 = 10.433 baris bersih, 8 kelas, rasio 1,016
 ```
 
-Milestone yang dicatat di laporan: **16.000 → 15.634 (buang teks tak bermakna) → 15.221 (label
-beres) → 10.561 (dedupe persis) → 10.433 (dedupe ternormalisasi) → split**.
+Milestone di log: **16.000, 15.634 setelah filter teks, 15.221 setelah filter label, 10.565 setelah deduplikasi persis, 10.434 setelah deduplikasi ternormalisasi, 10.433 setelah filter akhir.**
 
 ## 5. Urutan Pembersihan yang Benar
 
@@ -96,6 +94,6 @@ Kalimat yang bisa dipakai:
 
 > Data mentah berisi 16.000 baris dengan duplikasi, inkonsistensi penulisan, karakter tidak
 > terlihat, entitas HTML, serta label yang belum seragam. Setelah normalisasi dan deduplikasi,
-> tersisa kurang lebih 10.700 baris unik dan layak dianalisis. Tahapan assessing dan cleaning
+> tersisa 10.433 baris unik dan layak dianalisis. Tahapan assessing dan cleaning
 > didokumentasikan pada notebook analisis beserta jumlah baris sebelum dan sesudah setiap
 > langkah.

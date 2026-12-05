@@ -12,8 +12,7 @@ Diperbarui: 2 Desember 2026 · Cakupan AI: **opsi B — Intent Classification + 
 lihat bagian Struktur pada README.md
 ```
 
-Alur tahapan di `` dijelaskan di `STAGES.md`. Data mentah 16.000 baris adalah titik
-awal; semua angka di dokumen ini dihasilkan dari pipeline tersebut, bukan dari file lama.
+Urutan pipeline ada di `docs/pipeline.md`. Data mentah 16.000 baris menjadi sumber untuk cleaning, analisis, dan split.
 
 ## 1. Ringkasan
 
@@ -128,7 +127,7 @@ Aturan ini juga dipakai saat meninjau baris bertanda `ragu` pada `reports/logs/a
 
 ## 3. Metode Pembuatan Data Mentah
 
-1. Data mentah dibangkitkan skrip `src/generate_dataset.py` dari 273 pola kalimat yang
+1. Data mentah dibangkitkan skrip `src/generate_dataset.py` dari 288 pola kalimat yang
    disusun berdasarkan wawancara PIC 14 Oktober 2026 dan materi bisnis 2 November 2026 (hanya
    format nomor transaksi dan rentang nominal; data pribadi tidak dipakai).
 2. Kecacatan ditanam sengaja: duplikat, kapitalisasi tidak konsisten, spasi liar, emoji,
@@ -139,20 +138,18 @@ Aturan ini juga dipakai saat meninjau baris bertanda `ragu` pada `reports/logs/a
 Regenerasi seluruh pipeline:
 
 ```bash
-cd capstone-ds/project
 python src/generate_dataset.py
-python reports/logs/assessing.py
-python reports/logs/clean_dataset.py
-python reports/eda.py
-python data/split_dataset.py
-python reports/train_baseline.py
+python src/assessing.py
+python src/cleaning.py
+python src/eda.py
+python src/split.py
+python src/train_baseline.py
 ```
 
 ## 4. Pemisahan Data
 
 Split **per template**, bukan per baris: semua baris dari satu pola kalimat hanya ada di satu
-split. Verifikasi otomatis di `data/split_dataset.py` menolak proses bila ada
-template atau teks identik yang muncul di dua split.
+split. `src/split.py` mencatat irisan pasangan `intent` dan `template_id` serta teks identik untuk tiap pasangan split, dan menolak irisan train dengan test.
 
 | Split | Baris | Rasio |
 |---|---|---|
@@ -164,32 +161,14 @@ Hasil verifikasi: 0 template beririsan, 0 teks identik lintas split.
 
 ## 5. Hasil Pemodelan Baseline
 
-Dua model dibandingkan pada data uji yang template-nya ditahan
-(`reports/model_comparison.md`, `metrics.json`):
+Tiga model dibandingkan pada split validasi. Linear SVC karakter dipilih berdasarkan macro F1 validasi tertinggi, 0,8644. Pada split uji sintetis lama, akurasinya 0,7610 dan macro F1 0,7050. Split itu pernah dipakai untuk memilih model dengan aturan lama, jadi skornya hanya historis.
 
-| Model | Val macro F1 | Test accuracy | Test macro F1 |
-|---|---|---|---|
-| Logistic Regression (TF-IDF kata 1–2 gram) | 0.7850 | 0.7610 | 0.7518 |
-| Linear SVC (TF-IDF karakter 3–5 gram) | 0.8644 | 0.7610 | 0.7050 |
-| Logistic Regression (TF-IDF kata + karakter) | 0.8497 | 0.8196 | 0.8198 |
-
-Model terpilih: Linear SVC karakter. Performa per kelas pada data uji: `harga` 1.00, `layanan`
-0.89, `jam_operasional` 0.80, `status_pesanan` 0.80, `komplain` 0.79, `lokasi` 0.78,
-`pemesanan` 0.67, `sapaan_umum` 0.41 (F1).
-
-Kesalahan dominan: `sapaan_umum → status_pesanan` (47), `lokasi → pemesanan` (42),
-`layanan → jam_operasional` (40), `komplain → status_pesanan` (35). Semua pasangan ini memiliki
-kosakata beririsan (lihat `reports/tables/irisan_kosakata.csv`).
-
-Catatan penting: angka ini lebih rendah daripada uji cepat pada data sintetis yang belum
-melewati pipeline raw → cleaning, karena data mentah membawa typo dan variasi penulisan yang
-memang merusak kata kunci. Ini justru bukti bahwa tahap cleaning dan pemilihan fitur punya
-dampak nyata. Model final tetap milik Next-Gen AI Engineer; baseline ini pembanding.
+Lihat `reports/model_comparison.md`, `reports/metrics.json`, dan `reports/errors.csv`. Evaluasi independen perlu holdout baru yang tidak dipakai saat memilih model.
 
 ## 6. Keterbatasan
 
 1. Data sintetis, bukan riwayat WhatsApp nyata; tidak ada data pelanggan.
-2. Struktur kalimat terbatas pada 273 pola.
+2. Struktur kalimat terbatas pada 288 pola.
 3. Split per template membuat data uji lebih sulit — skor lebih rendah tetapi lebih jujur.
 4. Belum ada kelas pembatalan, ubah alamat, atau penawaran kerja sama.
 5. Tanpa harga sebagai fakta; semua baris bertanya, tidak menyatakan tarif.
@@ -211,7 +190,7 @@ dampak nyata. Model final tetap milik Next-Gen AI Engineer; baseline ini pemband
 |---|---|
 | Pemenuhan teknis (40%) | Pipeline 6 tahap, split anti-bocor, dua model dibandingkan, metrik terdokumentasi |
 | Ide dan inovasi (20%) | Data sintetis berlabel dengan aturan anotasi dan pipeline reproducible |
-| Dokumentasi (20%) | Dokumen ini + STAGES.md + laporan per tahap + kamus data |
+| Dokumentasi (20%) | Dokumen ini + `docs/pipeline.md` + laporan per tahap + kamus data |
 | Desain dan kemudahan (10%) | CSV siap pakai, skrip satu perintah per tahap |
 | Penyelesaian (10%) | Semua tahap berjalan dan terverifikasi, keterbatasan dinyatakan |
 
@@ -221,7 +200,7 @@ dampak nyata. Model final tetap milik Next-Gen AI Engineer; baseline ini pemband
 
 > **Sumber data.** Dataset intent chatbot merupakan data sintetis yang dibuat sendiri oleh tim
 > (Daniel Julian Caesar, Data Science Specialist) untuk Capstone A26-CS199. Data mentah
-> 16.000 baris dibangkitkan oleh `src/generate_dataset.py` dari 273 pola
+> 16.000 baris dibangkitkan oleh `src/generate_dataset.py` dari 288 pola
 > kalimat yang disusun berdasarkan wawancara PIC Cinta Laundry 14 Oktober 2026 dan data usaha
 > yang dikirim PIC 2 November 2026 (hanya format nomor transaksi dan rentang nominal; data
 > pribadi pelanggan tidak dipakai). Data mentah kemudian melalui tahap assessing, cleaning,

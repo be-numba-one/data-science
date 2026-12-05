@@ -9,6 +9,6 @@
 
 ## Implikasi untuk solusi
 
-1. Prioritas otomasi jatuh pada **lokasi** karena volumenya paling besar; jawaban untuk kategori ini bisa disiapkan sebagai knowledge base tetap.
+1. **Lokasi** bisa jadi contoh jawaban dari knowledge base. Selisih jumlah pesan antarkelas berasal dari template, jadi tidak menentukan prioritas bisnis.
 2. Kategori dengan irisan tinggi sebaiknya diberi aturan klarifikasi (menanyakan detail) daripada dipaksa menjawab, agar tidak salah arah.
 3. Karena tanda tanya jarang dipakai, pemrosesan teks tidak boleh bergantung pada tanda baca; normalisasi dan klasifikasi berbasis kata lebih tepat.

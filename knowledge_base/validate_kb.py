@@ -16,8 +16,12 @@ REQUIRED_PATHS = [
     "pembayaran.waktu_bayar",
     "alur_pesanan.cara_pesan",
     "alur_pesanan.status_pesanan",
+    "alur_pesanan.cara_cek_status",
+    "kebijakan.barang_hilang_tertukar",
+    "kebijakan.keterlambatan",
     "kebijakan.garansi_luntur",
     "kebijakan.prosedur_komplain",
+    "kebijakan.batas_waktu_komplain",
     "batasan_chatbot.topik_diteruskan_ke_admin",
 ]
 REQUIRED_SERVICE_FIELDS = ["harga", "durasi_hari", "aktif"]
@@ -29,22 +33,34 @@ def get(node: dict, path: str):
         node = node[key]
     return node
 
-def main() -> None:
+def main() -> int:
     kb = json.loads(KB.read_text(encoding="utf-8"))
 
     missing = [p for p in REQUIRED_PATHS if get(kb, p) in (None, "", [])]
-    services = kb.get("layanan", [])
+    services = kb.get("layanan")
+    if not isinstance(services, list) or not services or any(
+        not isinstance(service, dict) or not isinstance(service.get("nama"), str)
+        or not service["nama"].strip() for service in services
+    ):
+        print("Katalog layanan harus berisi minimal satu layanan bernama.")
+        return 1
     service_gaps = [
         {"layanan": s["nama"], "kurang": [f for f in REQUIRED_SERVICE_FIELDS if s.get(f) in (None, "", [])]}
         for s in services
     ]
     service_gaps = [g for g in service_gaps if g["kurang"]]
-    faq_missing = len(kb.get("faq", [])) == 0
+    faq = kb.get("faq")
+    faq_complete = isinstance(faq, list) and bool(faq) and all(
+        isinstance(entry, dict) and all(
+            isinstance(entry.get(key), str) and entry[key].strip()
+            for key in ("pertanyaan", "jawaban")
+        ) for entry in faq
+    )
 
     total_required = len(REQUIRED_PATHS) + len(services) * len(REQUIRED_SERVICE_FIELDS) + 1
     filled = (len(REQUIRED_PATHS) - len(missing)) + \
              (len(services) * len(REQUIRED_SERVICE_FIELDS) - sum(len(g["kurang"]) for g in service_gaps)) + \
-             (0 if faq_missing else 1)
+             int(faq_complete)
     pct = round(filled / total_required * 100, 1)
 
     print(f"KB: {KB.name}")
@@ -59,9 +75,14 @@ def main() -> None:
             print(f"  - {gap['layanan']}: {', '.join(gap['kurang'])}")
         if len(service_gaps) > 8:
             print(f"  ... dan {len(service_gaps) - 8} layanan lain")
-    print(f"\nFAQ: {'belum ada' if faq_missing else str(len(kb['faq'])) + ' entri'}")
-    print("\nKB belum boleh dipakai untuk RAG sampai field wajib terisi. "
-          "Isi hanya dari jawaban PIC, bukan tebakan.")
+    if faq_complete:
+        print(f"\nFAQ: {len(faq)} entri")
+    else:
+        print("\nFAQ belum lengkap: tiap entri perlu pertanyaan dan jawaban.")
+    if filled != total_required:
+        print("\nKB belum boleh dipakai untuk RAG sampai field wajib terisi. Isi hanya dari jawaban PIC.")
+        return 1
+    return 0
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

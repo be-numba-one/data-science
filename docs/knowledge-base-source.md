@@ -1,8 +1,7 @@
 # Hasil Form PIC — 3 Desember 2026
 
-Sumber: `Response_CintaLaundry.xlsx`, 1 respons, `nafisjauhari@gmail.com`, 2026-12-03 09:51.
-Status: persetujuan penggunaan data = Ya. Sudah masuk ke `knowledge_base/kb.json`
-(versi 0.2, kelengkapan 89,1% = 57/64 field wajib).
+Sumber: `Response_CintaLaundry.xlsx`, 1 respons, 2026-12-03 09:51.
+PIC menyetujui penggunaan jawaban untuk prototipe. Fakta yang terjawab sudah masuk ke `knowledge_base/kb.json`. Jalankan `python knowledge_base/validate_kb.py` untuk melihat cakupan field wajib terbaru.
 
 ## 1. Yang Sudah Terjawab
 
@@ -11,7 +10,7 @@ Status: persetujuan penggunaan data = Ya. Sudah masuk ke `knowledge_base/kb.json
 | Harga kiloan | 3 hari Rp6.000/kg, 2 hari Rp7.000/kg, 1 hari Rp9.000/kg, same day Rp12.000/kg |
 | Harga satuan | baju 3h Rp12.000; kemeja 1h Rp16.000, 2h Rp14.000, 3h Rp12.000; jaket/hoodie/sweater 1h Rp17.000, 2h Rp15.000, 3h Rp13.000; jas/almamater 3h Rp13.000; paket baju profesi 3h Rp13.000/set; jas tebal/jas pengantin 4h Rp20.000; celana bahan/jeans 3h Rp12.000 |
 | Layanan | cuci setrika, cuci lipat, satuan, setrika saja |
-| Minimal berat | 2 kg (setara Rp12.000 untuk paket tercepat-termurah 3 hari) |
+| Minimal berat | 2 kg untuk kiloan (Rp12.000 pada tarif 3 hari) |
 | Antar-jemput | gratis radius ±500 m; di luar itu ongkir Rp5.000, menyesuaikan jarak; minta lewat admin |
 | Jam | buka 08.00–22.00; tutup hari Minggu dan tanggal merah nasional |
 | Batas same day | pukul 13.00 — dikonfirmasi "ya betul" |
@@ -19,7 +18,7 @@ Status: persetujuan penggunaan data = Ya. Sudah masuk ke `knowledge_base/kb.json
 | Pemesanan | WhatsApp 0823-1807-2723; pickup konfirmasi ke admin |
 | Pembayaran | cash dan QRIS |
 | Kebijakan luntur | wajib lapor pakaian baru berwarna / pernah luntur; tidak tanggung jawab bila tidak dilaporkan, bahan susut, kusut, kerusakan sifat bahan |
-| Batas komplain | 24 jam setelah cucian diterima |
+| Batas komplain | 24 jam setelah cucian diterima, khusus kiloan; cara pengajuan belum dijelaskan |
 | Persetujuan data | Ya |
 
 ## 2. Yang Belum Terjawab (jangan diisi tebakan)
@@ -29,12 +28,13 @@ Status: persetujuan penggunaan data = Ya. Sudah masuk ke `knowledge_base/kb.json
 | `promosi.diskon`, `promosi.promo_aktif` | pertanyaan nomor 4 di bagian Harga tidak dijawab |
 | `kebijakan.barang_hilang_tertukar` | tidak dijawab |
 | `kebijakan.keterlambatan` | tidak dijawab |
+| `kebijakan.prosedur_komplain` | hanya batas waktu komplain untuk kiloan yang dijawab |
 | `alur_pesanan.cara_cek_status` | hanya nomor 1–3 dijawab, nomor 4 kosong |
 | `alur_pesanan.status_pesanan` | belum ada daftar status (mis. diterima, dicuci, selesai, diambil) |
 | `pembayaran.waktu_bayar` | belum jelas bayar di awal atau saat ambil |
 | `layanan`: cuci lipat, setrika saja | harga dan durasi belum disebut (hanya nama layanan) |
 | `layanan_belum_dijawab` | sepatu, tas, boneka, bedcover, selimut, sprei, handuk, karpet, gorden, kaos, kebaya, seragam |
-| `faq` | belum ada lima pertanyaan tersering |
+| `faq` | belum ada lima pertanyaan tersering; simpan tiap entri sebagai objek JSON dengan `pertanyaan` dan `jawaban` yang tidak kosong |
 | `profil_usaha.kota` | alamat belum menyebut kota/kecamatan |
 | `profil_usaha.kapasitas_per_hari_kg` | tidak ditanyakan |
 | `antar_jemput.jam_penjemputan_terakhir` | tidak ditanyakan |
@@ -51,10 +51,9 @@ Status: persetujuan penggunaan data = Ya. Sudah masuk ke `knowledge_base/kb.json
 ## 4. Pertanyaan Susulan untuk PIC (kirim satu pesan)
 
 1. Kalau pelanggan mau bayar, bayarnya di awal atau saat cucian diambil?
-2. Pelanggan bisa cek status pesanan sendiri atau harus tanya admin? Kalau harus tanya admin,
-   cukup sebut nomor nota?
-3. Harga cuci lipat dan setrika saja per kg berapa?
-4. Kalau pakaian hilang atau tertukar, dan kalau pengerjaan terlambat, aturannya bagaimana?
+2. Apa saja status pesanan dan urutannya? Pelanggan cek sendiri atau lewat admin? Data apa yang perlu disebut, misalnya nomor nota?
+3. Berapa tarif dan estimasi pengerjaan untuk cuci lipat dan setrika saja?
+4. Bagaimana cara pelanggan mengajukan komplain? Kalau pakaian hilang, tertukar, atau pengerjaan terlambat, bagaimana penanganannya?
 5. Ada diskon atau promo yang sedang berjalan?
 6. Lima pertanyaan yang paling sering ditanyakan pelanggan lewat WhatsApp apa saja, dan jawaban
    singkatnya?
@@ -66,6 +65,6 @@ Status: persetujuan penggunaan data = Ya. Sudah masuk ke `knowledge_base/kb.json
 | No | Aktivitas | Sebelum | Sesudah |
 |---|---|---|---|
 | 15 | Menerima respons Google Form | Menunggu PIC | Selesai |
-| 16 | Knowledge Base Preparation | Menunggu PIC | Draft (89,1%, FAQ dan 7 field belum) |
+| 16 | Knowledge Base Preparation | Menunggu PIC | Draft; cek daftar field wajib di validator |
 | 17 | Knowledge Base Validation | Menunggu PIC | Sebagian (dijalankan, tapi belum 100%) |
 | 18 | Insight and Recommendation | Menunggu PIC | Bisa dimulai: harga, jam, biaya ongkir, minimal order sudah nyata |

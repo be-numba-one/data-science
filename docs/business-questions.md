@@ -39,5 +39,5 @@ assessing/cleaning.
 
 - Data sintetis, bukan riwayat WhatsApp nyata. Tidak ada data pelanggan.
 - Satu pesan satu label; percakapan multi-giliran tidak dimodelkan.
-- Harga dan kebijakan belum dikonfirmasi PIC pada tahap ini, jadi tidak ada analisis harga.
+- Tarif dan sebagian kebijakan dari form PIC dipakai di KB. Dataset intent tidak menunjukkan frekuensi pertanyaan atau transaksi nyata.
 - Hasil analisis menggambarkan pola data simulasi, bukan klaim dampak bisnis nyata.

@@ -37,7 +37,7 @@
   },
   "implikasi_untuk_data_sintetis": [
     "Format nomor nota pada dataset intent mengikuti format transaksi asli (CIN + 11 digit).",
-    "Rentang nominal pesanan pada data dummy dikalibrasi dari nominal transaksi Oktober 2026.",
+    "Jumlah pesanan sintetis Oktober mengikuti jumlah transaksi PIC. Nominal tiap pesanan dihitung dari tarif simulasi, tanpa menyesuaikannya ke omzet PIC.",
     "Tidak ada harga satuan per layanan pada laporan omset, sehingga harga tetap harus dikonfirmasi ke PIC."
   ]
 }

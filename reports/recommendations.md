@@ -1,8 +1,6 @@
 # Temuan dan Rekomendasi
 
-Disusun dari hasil pipeline pada repositori ini dan fakta layanan yang dikonfirmasi PIC
-(3 Desember 2026). Angka pada bagian pesanan berasal dari `data/processed/dataset_orders.csv`
-yang dikalibrasi ke laporan transaksi PIC Oktober 2026.
+Fakta layanan berasal dari form PIC 3 Desember 2026. Angka `dataset_orders.csv` adalah simulasi; hanya jumlah baris Oktober yang mengikuti laporan PIC.
 
 ## 1. Ringkasan Angka
 
@@ -11,41 +9,30 @@ yang dikalibrasi ke laporan transaksi PIC Oktober 2026.
 | Transaksi acuan Oktober 2026 | 306 transaksi, Rp9.095.873 | laporan PIC |
 | Rata-rata transaksi acuan | Rp29.725 | laporan PIC |
 | Pesanan sintetis (Okt–Nov 2026) | 587 baris | `dataset_orders.csv` |
-| Median nilai pesanan | Rp27.000 | dataset pesanan |
-| Pesanan kena ongkir | 39,4% | dataset pesanan |
-| Pembayaran | tunai 53,5%, QRIS 46,5% | dataset pesanan |
-| Pesan pelanggan tanpa tanda tanya | 87% | EDA |
+| Median nilai pesanan | Rp35.000 | simulasi |
+| Pesanan kena ongkir | 40,2% | simulasi |
+| Pembayaran | tunai 53,2%, QRIS 46,8% | simulasi |
+| Pesan sintetis tanpa tanda tanya | 87% | EDA |
 | Panjang pesan | pesanan 10,5 kata, status 10,2 kata, sapaan 6,8 kata | EDA |
-| Baseline klasifikasi intent | macro F1 0,8198 | `metrics.json` |
+| Linear SVC | macro F1 validasi 0,8644; uji lama 0,7050 | `metrics.json` |
 
 ## 2. Rekomendasi
 
 ### R1. Validasi minimal 2 kg dan batas same day 13.00 sebelum pesanan dibuat
 
-Basis: kebijakan PIC menyebut minimal 2 kg dan pesanan same day hanya diterima sampai 13.00.
-Pada dataset pesanan, 1,4% pesanan memakai same day, sementara pesan pelanggan soal same day
-muncul di 8% template pemesanan.
+Basis: minimal 2 kg untuk kiloan; batas order same day pukul 13.00 pada hari operasional. Same day mencakup 15 dari 587 pesanan simulasi (2,6%), bukan pangsa penjualan nyata.
 
-Tindakan: form pesanan menolak berat di bawah 2 kg, dan opsi same day dinonaktifkan otomatis
-setelah pukul 13.00 dengan tawaran alternatif layanan 1 hari (Rp9.000/kg).
+Tindakan: tolak berat di bawah 2 kg untuk kiloan. Nonaktifkan same day setelah 13.00, hari Minggu, dan tanggal merah. Tawarkan layanan 1 hari (Rp9.000/kg) bila tersedia.
 
-### R2. Hitung ongkir otomatis, jangan serahkan ke tafsiran admin
+### R2. Tampilkan radius gratis dan konfirmasi ongkir di luar radius
 
-Basis: tarif gratis hanya dalam radius ±500 m, di luar itu Rp5.000 dan dapat menyesuaikan jarak.
-Pada dataset, 39,4% pesanan dikenai ongkir; komplain soal ongkir juga muncul sebagai pesan
-pelanggan ("kena ongkir lima ribu padahal rumah saya deket").
+Form PIC menyebut gratis sekitar 500 m; di luar itu Rp5.000 dan bisa menyesuaikan jarak.
+Tampilkan ketentuan tersebut dan minta konfirmasi admin sebelum menetapkan tarif di luar radius.
 
-Tindakan: simpan koordinat outlet, hitung jarak saat pesanan, tampilkan rincian ongkir pada
-ringkasan sebelum konfirmasi.
+### R3. Uji klarifikasi untuk intent harga dan layanan
 
-### R3. Prioritaskan otomasi jawaban untuk intent harga dan layanan
-
-Basis: irisan kosakata tertinggi ada pada pasangan `layanan~harga` (Jaccard 0,412), disusul
-`lokasi~harga` dan `lokasi~pemesanan` (0,263). Artinya pertanyaan harga dan layanan sering
-bercampur dalam satu kalimat, dan itu yang paling sering ditanyakan pelanggan baru.
-
-Tindakan: chatbot menjawab harga dan layanan dengan daftar tarif resmi, lalu menanyakan satu
-klarifikasi bila maksud bercampur. Daftar tarif lengkap sudah ada di `knowledge_base/kb.json`.
+Irisan kosakata terbesar pada data sintetis adalah `layanan~harga` (Jaccard 0,412). Gunakan pasangan ini untuk uji klarifikasi, bukan untuk menyimpulkan topik terpopuler.
+Jawab hanya tarif dan layanan yang sudah dikonfirmasi di `knowledge_base/kb.json`.
 
 ### R4. Wajibkan konfirmasi pakaian berwarna sebelum pesanan dikirim
 
@@ -69,10 +56,13 @@ mengklaim data sintetis sebagai data operasional.
 ## 3. Keterbatasan
 
 1. Data intent dan pesanan bersifat sintetis; pola bahasa mengikuti template, bukan percakapan nyata.
-2. Baseline model hanya pembanding (macro F1 0,8198 pada data uji dengan pola kalimat ditahan);
-   model produksi tetap milik tim Next-Gen AI Engineer.
-3. Knowledge base baru terisi 89,1% dari field wajib. Promo, harga cuci lipat dan setrika saja,
-   kebijakan pakaian hilang atau terlambat, cara cek status, dan FAQ masih menunggu PIC.
-4. Nilai pesanan sintetis berada pada rentang Rp10.000–Rp182.000; transaksi tertinggi PIC
-   Rp225.960 tidak seluruhnya tercakup.
+2. Linear SVC dipilih dari validasi. Skor 0,7050 berasal dari split uji lama yang pernah dipakai untuk seleksi; holdout independen belum ada.
+3. KB belum lolos validator. Tarif/durasi cuci lipat dan setrika saja, status, kebijakan komplain, dan FAQ masih menunggu PIC.
+4. Nilai pesanan sintetis Rp12.000–Rp182.000. Rentang dan omzetnya tidak mewakili transaksi asli.
 5. Dashboard belum terhubung ke aplikasi web tim.
+
+## 4. Tindak lanjut evaluasi teknis (Document.pdf, hlm. 3–4)
+
+- Pemilihan model sekarang hanya memakai validasi. Linear SVC menggantikan `logreg_union`; hasil uji lama bukan bukti generalisasi. Siapkan holdout baru berlabel dan jangan pakai untuk penyetelan.
+- Nama paket same day sudah sama di KB dan data pesanan. Notebook tidak lagi mencoba clone repo privat; lihat petunjuk unggah snapshot di README. Email PIC dihapus dari berkas aktif.
+- KB masih draf. Pertanyaan susulan ada di `docs/knowledge-base-source.md` §4. Pakai jam dari form PIC (08.00–22.00, tutup Minggu/tanggal merah) sebagai acuan sinkronisasi; tim AI dan Full-Stack masih perlu menyepakati kontrak API dan alur status.
